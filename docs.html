@@ -9,6 +9,7 @@
 <link rel="alternate" hreflang="en" href="https://lanruj.thinkopen.ro/docs.html" data-rel="docs.html">
 <link rel="alternate" hreflang="ro" href="https://lanruj.thinkopen.ro/lang/ro/documentatie.html" data-rel="lang/ro/documentatie.html">
 <link rel="alternate" hreflang="x-default" href="https://lanruj.thinkopen.ro/docs.html">
+<link rel="alternate" type="application/atom+xml" title="Lanruj news" href="news.xml">
 <meta name="theme-color" content="#fbf8f1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16202c" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
@@ -28,7 +29,7 @@
 <script>try{var t=localStorage.getItem("lanruj-tema");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=2e8adaec1c">
+<link rel="stylesheet" href="assets/css/style.css?v=10fb21f518">
 <script src="assets/js/main.js?v=5428f053cd" defer></script>
 </head>
 <body>
@@ -39,6 +40,7 @@
     <nav>
       <a href="index.html">Home</a>
       <a href="docs.html" aria-current="page">Docs</a>
+      <a href="news.html">News</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
       <a href="privacy.html">Privacy</a>
@@ -72,14 +74,15 @@
   </ol>
   <p>At every start, Lanruj adds itself to the applications menu, so after the first start you can open it from there. If you move the file, the menu entry follows it at the next start.</p>
   <h3>Flatpak</h3>
-  <p>Flatpak must be installed, with Flathub added. Most distributions have both; on Debian, run <code>sudo apt install flatpak</code> and follow the steps on <a href="https://flathub.org/setup">flathub.org/setup</a>. Then <a href="https://github.com/ThinkRoot99/Lanruj/releases/download/v0.5.0/lanruj.flatpak">download the Flatpak</a> and install it from a terminal, in the folder where you saved it:</p>
+  <p>Lanruj installs from the signed <a href="https://flatpak.thinkopen.ro/">ThinkOpen Flatpak repository</a>, which also brings its new versions. Flatpak must be installed, with Flathub added (the GNOME runtime Lanruj runs on comes from there). Most distributions have both; on Debian, run <code>sudo apt install flatpak</code> and follow the steps on <a href="https://flathub.org/setup">flathub.org/setup</a>. Then install Lanruj from a terminal:</p>
   <ul>
-    <li>for you only, without a password: <code>flatpak install --user lanruj.flatpak</code></li>
-    <li>for all users of the computer, with your administrator password: <code>flatpak install lanruj.flatpak</code></li>
+    <li>for you only, without a password: <code>flatpak install --user https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref</code></li>
+    <li>for all users of the computer, with your administrator password: <code>flatpak install https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref</code></li>
   </ul>
-  <p>Flatpak downloads the GNOME runtime from Flathub if it is missing. Double-clicking the file works only where GNOME Software is installed. If Lanruj does not appear in the applications menu after your first Flatpak installation for yourself, log out and back in; on Cinnamon (Linux Mint), pressing Ctrl+Alt+Esc is enough.</p>
+  <p>Where GNOME Software or Discover is installed, you can also open the <a href="https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref">install file</a> and press "Install". The repository is added by itself, as "thinkopen". If Lanruj does not appear in the applications menu after your first Flatpak installation for yourself, log out and back in; on Cinnamon (Linux Mint), pressing Ctrl+Alt+Esc is enough.</p>
   <h2 id="update">Updating</h2>
-  <p><strong>AppImage:</strong> download the new version, start it once, then delete the old file. <strong>Flatpak:</strong> download the new <code>lanruj.flatpak</code> and install it the same way as the first time. Your journal and your settings stay as they are.</p>
+  <p><strong>AppImage:</strong> download the new version, start it once, then delete the old file. <strong>Flatpak:</strong> new versions arrive by themselves from the repository: in GNOME Software, Discover, the Linux Mint Update Manager or with <code>flatpak update</code>. Your journal and your settings stay as they are.</p>
+  <p>If you installed Lanruj from the <code>lanruj.flatpak</code> file, up to version 0.5.0, that installation never hears about new versions. Uninstall it once, <em>without</em> <code>--delete-data</code> (<code>flatpak uninstall io.github.ThinkRoot99.Lanruj</code>), and install it from the repository as above. Your journal stays where it is.</p>
   <h2 id="uninstall">Uninstalling</h2>
   <p>Uninstalling removes the app, not your journal. If you turned them on, first turn off <em>Start with the computer</em> and <em>Remember the password on this computer</em> in Preferences, so nothing is left in your startup programs or in your keyring.</p>
   <p><strong>AppImage:</strong> delete the file, then its menu entry and icons:</p>
@@ -89,7 +92,7 @@
     <li><code>rm ~/.local/share/icons/hicolor/symbolic/apps/io.github.ThinkRoot99.Lanruj-symbolic.svg</code></li>
   </ul>
   <p>The settings stay in <code>~/.config/lanruj</code>, <code>~/.local/state/lanruj</code> and <code>~/.cache/lanruj</code>; delete these folders too if you do not want to keep them.</p>
-  <p><strong>Flatpak:</strong> run <code>flatpak uninstall --delete-data io.github.ThinkRoot99.Lanruj</code>, then <code>flatpak uninstall --unused</code> to remove the GNOME runtime if no other app needs it. If you installed Lanruj for you only, add <code>--user</code> to both commands.</p>
+  <p><strong>Flatpak:</strong> run <code>flatpak uninstall --delete-data io.github.ThinkRoot99.Lanruj</code>, then <code>flatpak uninstall --unused</code> to remove the GNOME runtime if no other app needs it. Remove the repository with <code>flatpak remote-delete thinkopen</code>. If you installed Lanruj for you only, add <code>--user</code> to all three commands.</p>
   <p><strong>Your journal</strong> stays in <code>~/.lanruj</code>, and the backups in <code>Documents/Lanruj - copii</code> or in the folder you chose. Delete them only if you are sure you no longer need what you wrote.</p>
   <h2 id="use">Using Lanruj</h2>
   <p>The first time you open Lanruj, it asks for the language, the paper, the font and whether to encrypt the journal. You can change all of them later in Preferences. The guide in the app (F1) explains everything step by step; here is the short version.</p>
@@ -132,6 +135,7 @@
         <ul>
           <li><a href="docs.html">Docs</a></li>
           <li><a href="keyboard-shortcuts.html">Keyboard shortcuts</a></li>
+          <li><a href="news.html">News</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="privacy.html">Privacy policy</a></li>

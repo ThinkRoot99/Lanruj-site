@@ -9,6 +9,7 @@
 <link rel="alternate" hreflang="en" href="https://lanruj.thinkopen.ro/docs.html" data-rel="../../docs.html">
 <link rel="alternate" hreflang="ro" href="https://lanruj.thinkopen.ro/lang/ro/documentatie.html" data-rel="documentatie.html">
 <link rel="alternate" hreflang="x-default" href="https://lanruj.thinkopen.ro/docs.html">
+<link rel="alternate" type="application/atom+xml" title="Noutăți Lanruj" href="noutati.xml">
 <meta name="theme-color" content="#fbf8f1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16202c" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
@@ -28,7 +29,7 @@
 <script>try{var t=localStorage.getItem("lanruj-tema");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="preload" href="../../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/style.css?v=2e8adaec1c">
+<link rel="stylesheet" href="../../assets/css/style.css?v=10fb21f518">
 <script src="../../assets/js/main.js?v=5428f053cd" defer></script>
 </head>
 <body>
@@ -39,6 +40,7 @@
     <nav>
       <a href="index.html">Acasă</a>
       <a href="documentatie.html" aria-current="page">Documentație</a>
+      <a href="noutati.html">Noutăți</a>
       <a href="despre.html">Despre</a>
       <a href="contact.html">Contact</a>
       <a href="confidentialitate.html">Confidențialitate</a>
@@ -72,14 +74,15 @@
   </ol>
   <p>La fiecare pornire, Lanruj se adaugă singur în meniul de aplicații, așa că după prima pornire îl poți deschide de acolo. Dacă muți fișierul, lansatorul din meniu îl urmează la pornirea următoare.</p>
   <h3>Flatpak</h3>
-  <p>Flatpak trebuie să fie instalat, iar Flathub adăugat. Cele mai multe distribuții le au pe amândouă; pe Debian, rulează <code>sudo apt install flatpak</code> și urmează pașii de pe <a href="https://flathub.org/setup">flathub.org/setup</a>. Apoi <a href="https://github.com/ThinkRoot99/Lanruj/releases/download/v0.5.0/lanruj.flatpak">descarcă pachetul Flatpak</a> și instalează-l din terminal, din dosarul în care l-ai salvat:</p>
+  <p>Lanruj se instalează din <a href="https://flatpak.thinkopen.ro/">depozitul Flatpak ThinkOpen</a>, semnat, de unde primește și versiunile noi. Flatpak trebuie să fie instalat, iar Flathub adăugat (de acolo vine mediul GNOME, pe care rulează Lanruj). Cele mai multe distribuții le au pe amândouă; pe Debian, rulează <code>sudo apt install flatpak</code> și urmează pașii de pe <a href="https://flathub.org/setup">flathub.org/setup</a>. Apoi instalează Lanruj din terminal:</p>
   <ul>
-    <li>doar pentru tine, fără parolă: <code>flatpak install --user lanruj.flatpak</code></li>
-    <li>pentru toți utilizatorii calculatorului, cu parola de administrator: <code>flatpak install lanruj.flatpak</code></li>
+    <li>doar pentru tine, fără parolă: <code>flatpak install --user https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref</code></li>
+    <li>pentru toți utilizatorii calculatorului, cu parola de administrator: <code>flatpak install https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref</code></li>
   </ul>
-  <p>Dacă mediul GNOME lipsește, Flatpak îl descarcă de pe Flathub. Dublul clic pe fișier merge doar unde e instalat GNOME Software. Dacă Lanruj nu apare în meniul de aplicații după prima ta instalare Flatpak doar pentru tine, ieși din sesiune și intră din nou; pe Cinnamon (Linux Mint) ajunge să apeși Ctrl+Alt+Esc.</p>
+  <p>Unde e instalat GNOME Software sau Discover, poți și să deschizi <a href="https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref">fișierul de instalare</a> și să apeși „Instalează”. Depozitul se adaugă singur, cu numele „thinkopen”. Dacă Lanruj nu apare în meniul de aplicații după prima ta instalare Flatpak doar pentru tine, ieși din sesiune și intră din nou; pe Cinnamon (Linux Mint) ajunge să apeși Ctrl+Alt+Esc.</p>
   <h2 id="actualizare">Actualizarea</h2>
-  <p><strong>AppImage:</strong> descarci versiunea nouă, o pornești o dată, apoi ștergi fișierul vechi. <strong>Flatpak:</strong> descarci noul <code>lanruj.flatpak</code> și îl instalezi la fel ca prima dată. Jurnalul și setările rămân neatinse.</p>
+  <p><strong>AppImage:</strong> descarci versiunea nouă, o pornești o dată, apoi ștergi fișierul vechi. <strong>Flatpak:</strong> versiunile noi vin singure, din depozit: în GNOME Software, Discover, Managerul de actualizări din Linux Mint sau cu <code>flatpak update</code>. Jurnalul și setările rămân neatinse.</p>
+  <p>Dacă ai instalat Lanruj din fișierul <code>lanruj.flatpak</code>, până la versiunea 0.5.0, instalarea aceea nu află de versiunile noi. Dezinstalează-l o dată, <em>fără</em> <code>--delete-data</code> (<code>flatpak uninstall io.github.ThinkRoot99.Lanruj</code>), și instalează-l din depozit, ca mai sus. Jurnalul rămâne la locul lui.</p>
   <h2 id="dezinstalare">Dezinstalarea</h2>
   <p>Dezinstalarea scoate aplicația, nu și jurnalul. Dacă le-ai pornit, oprește întâi din Setări <em>Pornește odată cu calculatorul</em> și <em>Ține minte parola pe acest calculator</em>, ca să nu rămână nimic în programele de pornire sau în portofelul de chei.</p>
   <p><strong>AppImage:</strong> ștergi fișierul, apoi lansatorul din meniu și iconițele:</p>
@@ -89,7 +92,7 @@
     <li><code>rm ~/.local/share/icons/hicolor/symbolic/apps/io.github.ThinkRoot99.Lanruj-symbolic.svg</code></li>
   </ul>
   <p>Setările rămân în <code>~/.config/lanruj</code>, <code>~/.local/state/lanruj</code> și <code>~/.cache/lanruj</code>; șterge și aceste dosare dacă nu vrei să le păstrezi.</p>
-  <p><strong>Flatpak:</strong> rulează <code>flatpak uninstall --delete-data io.github.ThinkRoot99.Lanruj</code>, apoi <code>flatpak uninstall --unused</code>, care scoate și mediul GNOME dacă nu-l mai folosește altă aplicație. Dacă ai instalat Lanruj doar pentru tine, adaugă <code>--user</code> la amândouă comenzile.</p>
+  <p><strong>Flatpak:</strong> rulează <code>flatpak uninstall --delete-data io.github.ThinkRoot99.Lanruj</code>, apoi <code>flatpak uninstall --unused</code>, care scoate și mediul GNOME dacă nu-l mai folosește altă aplicație. Depozitul îl scoți cu <code>flatpak remote-delete thinkopen</code>. Dacă ai instalat Lanruj doar pentru tine, adaugă <code>--user</code> la toate trei comenzile.</p>
   <p><strong>Jurnalul</strong> rămâne în <code>~/.lanruj</code>, iar copiile de siguranță în <code>Documente/Lanruj - copii</code> sau în dosarul ales de tine. Șterge-le doar dacă ești sigur că nu mai ai nevoie de ce ai scris.</p>
   <h2 id="folosire">Folosirea</h2>
   <p>Prima dată când deschizi Lanruj, te întreabă limba, hârtia, fontul și dacă vrei jurnalul criptat. Le poți schimba pe toate mai târziu, din Setări. Ghidul din aplicație (F1) explică totul pas cu pas; iată pe scurt.</p>
@@ -132,6 +135,7 @@
         <ul>
           <li><a href="documentatie.html">Documentație</a></li>
           <li><a href="scurtaturi-de-taste.html">Scurtături de taste</a></li>
+          <li><a href="noutati.html">Noutăți</a></li>
           <li><a href="despre.html">Despre</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="confidentialitate.html">Politica de confidențialitate</a></li>

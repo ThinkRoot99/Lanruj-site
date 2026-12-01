@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ro">
+  <title>Noutățile lui Lanruj</title>
+  <link href="https://lanruj.thinkopen.ro/lang/ro/noutati.html"/>
+  <link rel="self" href="https://lanruj.thinkopen.ro/lang/ro/noutati.xml"/>
+  <id>https://lanruj.thinkopen.ro/lang/ro/noutati.html</id>
+  <updated>2026-12-01T12:00:00Z</updated>
+  <author><name>Lanruj</name></author>
+  <entry>
+    <title>Lanruj 0.5.0 și depozitul Flatpak ThinkOpen</title>
+    <link href="https://lanruj.thinkopen.ro/lang/ro/noutati.html#lanruj-0-5-0"/>
+    <id>https://lanruj.thinkopen.ro/lang/ro/noutati.html#lanruj-0-5-0</id>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <content type="html">&lt;p&gt;Lanruj 0.5.0 aduce două lucruri cerute de cei care îl folosesc, iar Flatpak-ul are de acum un depozit al lui, din care se actualizează singur.&lt;/p&gt;
+&lt;h3&gt;Ce e nou în 0.5.0&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Scrii direct în pagină.&lt;/strong&gt; Câmpul de jos a dispărut: scrii pe rândul de după ultima intrare, ca în Jurnal, apeși Enter, iar cursorul trece pe rândul următor. Semnele, tastele și agrafa pentru poze merg ca înainte.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Textul din jurnal intră în Index.&lt;/strong&gt; Selectezi o propoziție sau un titlu din jurnal, apeși butonul cu calendarul (Ctrl+L) și alegi „Intrare nouă în Index”. Intrarea are titlul ei, pe care îl poți schimba oricând, și poate strânge mai multe locuri din jurnal; fiecare deschide jurnalul exact acolo.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;„Pomenită în jurnal” pe orice pagină:&lt;/strong&gt; zilele, planul săptămânii, luna și Planurile arată textele din jurnal legate de ele.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Depozitul Flatpak&lt;/h3&gt;
+&lt;p&gt;Până acum, Flatpak-ul venea ca un fișier, &lt;code&gt;lanruj.flatpak&lt;/code&gt;, pe care îl instalai din nou la fiecare versiune. De acum, Lanruj stă în &lt;a href=&quot;https://flatpak.thinkopen.ro/&quot;&gt;depozitul Flatpak ThinkOpen&lt;/a&gt;, semnat, iar versiunile noi vin singure: în GNOME Software, Discover, Managerul de actualizări din Linux Mint sau cu &lt;code&gt;flatpak update&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;Ce ai de făcut&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Ai Lanruj instalat ca Flatpak, din fișierul &lt;code&gt;lanruj.flatpak&lt;/code&gt;:&lt;/strong&gt; acela nu află de versiunile noi, așa că îl muți o dată pe depozit. Dezinstalezi aplicația, &lt;em&gt;fără&lt;/em&gt; &lt;code&gt;--delete-data&lt;/code&gt;, și o instalezi din depozit:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;flatpak uninstall io.github.ThinkRoot99.Lanruj
+flatpak install https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Dacă l-ai instalat doar pentru tine, adaugi &lt;code&gt;--user&lt;/code&gt; la amândouă comenzile. Jurnalul din &lt;code&gt;~/.lanruj&lt;/code&gt; și copiile de siguranță rămân neatinse.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Instalezi Lanruj acum:&lt;/strong&gt; apeși &lt;a href=&quot;https://lanruj.thinkopen.ro/lang/ro/index.html#descarca&quot;&gt;Instalează cu Flatpak&lt;/a&gt;, sau rulezi doar a doua comandă de mai sus.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Folosești AppImage-ul:&lt;/strong&gt; descarci &lt;a href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.5.0/Lanruj-0.5.0-x86_64.AppImage&quot;&gt;Lanruj 0.5.0&lt;/a&gt;, îl pornești o dată și ștergi fișierul vechi.&lt;/p&gt;</content>
+  </entry>
+</feed>

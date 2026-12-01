@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ro">
-  <title>Noutățile lui Lanruj</title>
-  <link href="https://lanruj.thinkopen.ro/lang/ro/noutati.html"/>
-  <link rel="self" href="https://lanruj.thinkopen.ro/lang/ro/noutati.xml"/>
-  <id>https://lanruj.thinkopen.ro/lang/ro/noutati.html</id>
+  <title>Știri despre Lanruj</title>
+  <link href="https://lanruj.thinkopen.ro/lang/ro/stiri.html"/>
+  <link rel="self" href="https://lanruj.thinkopen.ro/lang/ro/stiri.xml"/>
+  <id>https://lanruj.thinkopen.ro/lang/ro/stiri.html</id>
   <updated>2026-12-01T12:00:00Z</updated>
   <author><name>Lanruj</name></author>
   <entry>
     <title>Lanruj 0.5.0 și depozitul Flatpak ThinkOpen</title>
-    <link href="https://lanruj.thinkopen.ro/lang/ro/noutati.html#lanruj-0-5-0"/>
-    <id>https://lanruj.thinkopen.ro/lang/ro/noutati.html#lanruj-0-5-0</id>
+    <link href="https://lanruj.thinkopen.ro/lang/ro/stiri.html#lanruj-0-5-0"/>
+    <id>https://lanruj.thinkopen.ro/lang/ro/stiri.html#lanruj-0-5-0</id>
     <updated>2026-12-01T12:00:00Z</updated>
     <content type="html">&lt;p&gt;Lanruj 0.5.0 aduce două lucruri cerute de cei care îl folosesc, iar Flatpak-ul are de acum un depozit al lui, din care se actualizează singur.&lt;/p&gt;
 &lt;h3&gt;Ce e nou în 0.5.0&lt;/h3&gt;

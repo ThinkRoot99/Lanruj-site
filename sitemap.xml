@@ -28,13 +28,13 @@
     <loc>https://lanruj.thinkopen.ro/news.html</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lanruj.thinkopen.ro/news.html"/>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://lanruj.thinkopen.ro/lang/ro/noutati.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lanruj.thinkopen.ro/lang/ro/stiri.html"/>
   </url>
   <url>
-    <loc>https://lanruj.thinkopen.ro/lang/ro/noutati.html</loc>
+    <loc>https://lanruj.thinkopen.ro/lang/ro/stiri.html</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lanruj.thinkopen.ro/news.html"/>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://lanruj.thinkopen.ro/lang/ro/noutati.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lanruj.thinkopen.ro/lang/ro/stiri.html"/>
   </url>
   <url>
     <loc>https://lanruj.thinkopen.ro/keyboard-shortcuts.html</loc>

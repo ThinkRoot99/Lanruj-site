@@ -412,7 +412,7 @@ footer .legal.copy + .legal { margin-top: 6px; padding-top: 0; border-top: none;
   .notebook .caret { display: none; }
 }
 
-/* Noutățile: banda de pe prima pagină și pagina de știri */
+/* Știrile: banda de pe prima pagină și pagina de știri */
 .anunt { background: var(--paper-2); border-bottom: 1px solid var(--line); font-size: 0.95rem; }
 .anunt .wrap { padding-top: 9px; padding-bottom: 9px; }
 .anunt a { color: var(--ink); text-decoration: none; display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }

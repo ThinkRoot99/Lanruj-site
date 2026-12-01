@@ -66,14 +66,14 @@
 </div></header>
 <div class="wrap articol-figura"><figure class="shot"><img src="../../../assets/img/ro/depozit.svg" width="1280" height="800" fetchpriority="high" decoding="async" alt="Lanruj în magazinul de aplicații, semnat, cu versiunea nouă gata de instalat, și comanda flatpak update"></figure></div>
 <div class="wrap narrow prose articol-text">
-<p>Cele mai bune unelte sunt cele la care nu trebuie să te gândești. De astăzi, Lanruj se instalează din <a href="https://flatpak.thinkopen.ro/">depozitul Flatpak ThinkOpen</a> și se ține singur la zi, ca orice aplicație instalată din magazinul sistemului.</p>
+<p>Cele mai bune unelte sunt cele la care nu trebuie să te gândești. De astăzi, Lanruj se instalează din <a href="https://flatpak.thinkopen.ro/">depozitul Flatpak ThinkOpen</a> și se actualizează singur, ca orice program instalat din magazinul de aplicații al sistemului.</p>
 
 <h2>Ce primești</h2>
 <div class="avantaje">
   <div><h3>Actualizări care vin singure</h3><p>Fiecare versiune nouă apare în GNOME Software, în Discover sau în Managerul de actualizări din Linux Mint. Se descarcă doar ce s-a schimbat.</p></div>
-  <div><h3>Semnat</h3><p>Depozitul e semnat cu cheia ThinkOpen. Flatpak refuză orice pachet care nu poartă semnătura ei.</p></div>
-  <div><h3>Din sursa publică</h3><p>Fiecare versiune e construită din codul lui Lanruj de pe GitHub, din eticheta ei. Ce instalezi e exact ce poate citi oricine.</p></div>
-  <div><h3>Un singur loc</h3><p>Depozitul se numește ThinkOpen și va găzdui și celelalte aplicații ThinkOpen. Îl adaugi o dată, pentru toate.</p></div>
+  <div><h3>Semnat</h3><p>Depozitul e semnat cu cheia ThinkOpen. Flatpak refuză orice pachet care nu e semnat cu ea.</p></div>
+  <div><h3>Din sursa publică</h3><p>Fiecare versiune e construită din codul public al lui Lanruj, de pe GitHub. Ce instalezi e exact codul pe care îl poate citi oricine.</p></div>
+  <div><h3>Un singur loc</h3><p>Depozitul se numește ThinkOpen și va găzdui, cu timpul, toate aplicațiile ThinkOpen. Îl adaugi o singură dată, pentru toate.</p></div>
 </div>
 
 <h2>Instalare în câteva secunde</h2>
@@ -88,15 +88,15 @@
 <pre><code>flatpak remote-add --user --if-not-exists thinkopen https://flatpak.thinkopen.ro/thinkopen.flatpakrepo</code></pre>
 
 <h2>Ai instalat Lanruj din fișier?</h2>
-<p>Până la versiunea 0.5.0, Flatpak-ul venea ca un fișier, <code>lanruj.flatpak</code>. Instalările făcute așa nu știu de depozit, așa că le muți o singură dată. Dezinstalezi aplicația <em>fără</em> <code>--delete-data</code>, ca să-ți păstrezi setările, apoi o instalezi din depozit:</p>
+<p>Până la versiunea 0.5.0, Flatpak-ul venea ca un fișier, <code>lanruj.flatpak</code>. Instalările făcute din acest fișier nu știu de depozit, de aceea trebuie mutate o singură dată. Dezinstalezi aplicația <em>fără</em> <code>--delete-data</code>, ca să-ți păstrezi setările, apoi o instalezi din depozit:</p>
 <pre><code>flatpak uninstall io.github.ThinkRoot99.Lanruj
 flatpak install https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref</code></pre>
-<p>Dacă ai instalat-o doar pentru tine, adaugi <code>--user</code> la amândouă comenzile. Jurnalul din <code>~/.lanruj</code> și copiile de siguranță nu se ating: Lanruj le regăsește exact cum le-ai lăsat.</p>
+<p>Dacă ai instalat-o doar pentru tine, adaugi <code>--user</code> la amândouă comenzile. Jurnalul din <code>~/.lanruj</code> și copiile de siguranță nu se ating: Lanruj le găsește exact așa cum le-ai lăsat.</p>
 
 <h2>Semnătura, la vedere</h2>
-<p>Cheia se numește „ThinkOpen Flatpak” și e deja inclusă în fișierele de instalare, așa că nu ai nimic de adăugat de mână. Pentru cine vrea să verifice, amprenta ei este:</p>
+<p>Cheia se numește „ThinkOpen Flatpak” și e deja inclusă în fișierele de instalare, așa că nu ai nimic de adăugat de mână. Dacă vrei să o verifici, amprenta ei este:</p>
 <pre><code>53B6 167D BD79 B812 2F37  B488 6B01 D464 E5B9 BC0B</code></pre>
-<p>Cheia publică se descarcă de la <a href="https://flatpak.thinkopen.ro/thinkopen.gpg">flatpak.thinkopen.ro/thinkopen.gpg</a>.</p>
+<p>Cheia publică poate fi descărcată de la <a href="https://flatpak.thinkopen.ro/thinkopen.gpg">flatpak.thinkopen.ro/thinkopen.gpg</a>.</p>
 
 <h2>Dacă vrei să renunți</h2>
 <pre><code>flatpak uninstall io.github.ThinkRoot99.Lanruj
@@ -112,7 +112,7 @@ flatpak remote-delete thinkopen</code></pre>
       <div class="card-text">
         <p class="eyebrow">Versiune nouă</p>
         <h3>Lanruj 0.5.0: mai aproape de hârtie</h3>
-        <p>Scrii direct pe pagină, iar gândurile din jurnal își găsesc locul în Index. Două schimbări care se văd puțin și se simt în fiecare zi.</p>
+        <p>Scrii direct pe pagină, iar gândurile importante din jurnal ajung în Index. Două schimbări discrete, pe care le simți în fiecare zi.</p>
         <p class="card-meta"><time datetime="2026-12-01">1 decembrie 2026</time> · 2 minute de citit</p>
         <span class="card-link">Citește articolul <span aria-hidden="true">→</span></span>
       </div>

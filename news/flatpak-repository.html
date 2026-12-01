@@ -66,14 +66,14 @@
 </div></header>
 <div class="wrap articol-figura"><figure class="shot"><img src="../assets/img/en/depozit.svg" width="1280" height="800" fetchpriority="high" decoding="async" alt="Lanruj in the software centre, signed, with the new version ready to install, and the flatpak update command"></figure></div>
 <div class="wrap narrow prose articol-text">
-<p>The best tools are the ones you never have to think about. From today, Lanruj installs from the <a href="https://flatpak.thinkopen.ro/">ThinkOpen Flatpak repository</a> and keeps itself up to date, like any app from your system's software centre.</p>
+<p>The best tools are the ones you never have to think about. From today, Lanruj installs from the <a href="https://flatpak.thinkopen.ro/">ThinkOpen Flatpak repository</a> and updates itself, like any app from your system's software centre.</p>
 
 <h2>What you get</h2>
 <div class="avantaje">
   <div><h3>Updates that just arrive</h3><p>Every new version shows up in GNOME Software, in Discover or in the Linux Mint Update Manager. Only what changed is downloaded.</p></div>
-  <div><h3>Signed</h3><p>The repository is signed with the ThinkOpen key. Flatpak refuses any package that does not carry its signature.</p></div>
-  <div><h3>From the public source</h3><p>Each version is built from Lanruj's code on GitHub, from its tag. What you install is exactly what anyone can read.</p></div>
-  <div><h3>One place</h3><p>The repository is called ThinkOpen and will hold the other ThinkOpen apps too. Add it once, for all of them.</p></div>
+  <div><h3>Signed</h3><p>The repository is signed with the ThinkOpen key. Flatpak refuses any package that is not signed with it.</p></div>
+  <div><h3>From the public source</h3><p>Each version is built from Lanruj's public code on GitHub. What you install is exactly the code anyone can read.</p></div>
+  <div><h3>One place</h3><p>The repository is called ThinkOpen and will, in time, hold all the ThinkOpen apps. Add it once, for all of them.</p></div>
 </div>
 
 <h2>Installed in seconds</h2>
@@ -88,15 +88,15 @@
 <pre><code>flatpak remote-add --user --if-not-exists thinkopen https://flatpak.thinkopen.ro/thinkopen.flatpakrepo</code></pre>
 
 <h2>Installed Lanruj from the file?</h2>
-<p>Up to version 0.5.0, the Flatpak came as a file, <code>lanruj.flatpak</code>. Installations made that way do not know about the repository, so you move them once. Uninstall the app <em>without</em> <code>--delete-data</code>, to keep your settings, then install it from the repository:</p>
+<p>Up to version 0.5.0, the Flatpak came as a file, <code>lanruj.flatpak</code>. Installations made from that file do not know about the repository, so they need to be moved once. Uninstall the app <em>without</em> <code>--delete-data</code>, to keep your settings, then install it from the repository:</p>
 <pre><code>flatpak uninstall io.github.ThinkRoot99.Lanruj
 flatpak install https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref</code></pre>
 <p>If you installed it for you only, add <code>--user</code> to both commands. Your journal in <code>~/.lanruj</code> and your backups are not touched: Lanruj finds them exactly as you left them.</p>
 
 <h2>The signature, in plain sight</h2>
-<p>The key is called "ThinkOpen Flatpak" and is already included in the install files, so there is nothing to add by hand. For anyone who wants to check, its fingerprint is:</p>
+<p>The key is called "ThinkOpen Flatpak" and is already included in the install files, so there is nothing to add by hand. If you want to check it, its fingerprint is:</p>
 <pre><code>53B6 167D BD79 B812 2F37  B488 6B01 D464 E5B9 BC0B</code></pre>
-<p>The public key can be downloaded from <a href="https://flatpak.thinkopen.ro/thinkopen.gpg">flatpak.thinkopen.ro/thinkopen.gpg</a>.</p>
+<p>The public key is available at <a href="https://flatpak.thinkopen.ro/thinkopen.gpg">flatpak.thinkopen.ro/thinkopen.gpg</a>.</p>
 
 <h2>If you want to leave</h2>
 <pre><code>flatpak uninstall io.github.ThinkRoot99.Lanruj
@@ -112,8 +112,8 @@ flatpak remote-delete thinkopen</code></pre>
       <div class="card-text">
         <p class="eyebrow">New version</p>
         <h3>Lanruj 0.5.0: closer to paper</h3>
-        <p>Write straight on the page, and let the thoughts in your journal find their place in the Index. Two changes you barely see and feel every day.</p>
-        <p class="card-meta"><time datetime="2026-12-01">1 December 2026</time> · 2 min read</p>
+        <p>Write straight on the page, and let the important thoughts in your journal go into the Index. Two quiet changes you will feel every day.</p>
+        <p class="card-meta"><time datetime="2026-12-01">1 December 2026</time> · 3 min read</p>
         <span class="card-link">Read the article <span aria-hidden="true">→</span></span>
       </div>
     </a>

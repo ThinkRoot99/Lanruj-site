@@ -12,31 +12,31 @@
     <link href="https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-5-0.html"/>
     <id>https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-5-0.html</id>
     <updated>2026-12-01T12:00:00Z</updated>
-    <summary>Scrii direct pe pagină, iar gândurile din jurnal își găsesc locul în Index. Două schimbări care se văd puțin și se simt în fiecare zi.</summary>
-    <content type="html">&lt;p&gt;Un caiet bun nu îți cere nimic: îl deschizi și scrii. Lanruj 0.5.0 duce aplicația mai aproape de ideea asta, cu două schimbări pornite chiar de la cei care îl folosesc.&lt;/p&gt;
+    <summary>Scrii direct pe pagină, iar gândurile importante din jurnal ajung în Index. Două schimbări discrete, pe care le simți în fiecare zi.</summary>
+    <content type="html">&lt;p&gt;Un caiet bun nu îți cere nimic: îl deschizi și scrii. Lanruj 0.5.0 se apropie și mai mult de ideea asta, prin două schimbări care au pornit chiar de la cei care îl folosesc.&lt;/p&gt;
 
 &lt;h2&gt;Scrii acolo unde privești&lt;/h2&gt;
-&lt;p&gt;Câmpul de jos a dispărut. Rândul pe care scrii stă acum chiar pe pagină, după ultima intrare, și arată ca restul hârtiei. Scrii, apeși Enter, iar intrarea își ia locul, în timp ce cursorul te așteaptă pe rândul următor, ca pe o foaie.&lt;/p&gt;
-&lt;p&gt;Restul a rămas cum îl știi: semnele de la început (&lt;code&gt;.&lt;/code&gt; sarcină, &lt;code&gt;o&lt;/code&gt; eveniment, &lt;code&gt;-&lt;/code&gt; notă), săgețile, Tab pentru notițe sub o intrare, agrafa pentru poze și tastele Vim. Ideea a venit de la Billy, într-un comentariu despre Lanruj.&lt;/p&gt;
+&lt;p&gt;Câmpul de jos a dispărut. Rândul pe care scrii stă acum chiar pe pagină, după ultima intrare, și arată la fel ca restul paginii. Scrii, apeși Enter, iar intrarea apare la locul ei, în timp ce cursorul te așteaptă pe rândul următor, ca pe o foaie de hârtie.&lt;/p&gt;
+&lt;p&gt;Restul a rămas așa cum îl știi: semnele de la început (&lt;code&gt;.&lt;/code&gt; sarcină, &lt;code&gt;o&lt;/code&gt; eveniment, &lt;code&gt;-&lt;/code&gt; notă), săgețile, Tab pentru notițe sub o intrare, agrafa pentru poze și tastele Vim. Ideea a venit de la Billy, într-un comentariu despre Lanruj.&lt;/p&gt;
 
 &lt;h2&gt;Jurnalul își găsește locul în Index&lt;/h2&gt;
 &lt;figure class=&quot;shot&quot;&gt;&lt;img src=&quot;https://lanruj.thinkopen.ro/assets/img/ro/index-jurnal-1280.webp&quot; srcset=&quot;../../../assets/img/ro/index-jurnal-640.webp 640w, ../../../assets/img/ro/index-jurnal-960.webp 960w, ../../../assets/img/ro/index-jurnal-1280.webp 1280w&quot; sizes=&quot;(max-width: 880px) calc(100vw - 40px), 720px&quot; width=&quot;1280&quot; height=&quot;800&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; alt=&quot;Indexul: sub intrarea „Excursie la Viena” apare locul din jurnal care vorbește despre ea&quot;&gt;&lt;/figure&gt;
-&lt;p&gt;Uneori, cea mai bună frază a zilei e în jurnal. Acum o poți păstra acolo unde o regăsești. Selectezi textul, apeși butonul cu calendarul (Ctrl+L) și alegi „Intrare nouă în Index”, sau o intrare care există deja.&lt;/p&gt;
+&lt;p&gt;Uneori, cel mai frumos gând al zilei e scris în jurnal. Acum îl poți trece și în Index, ca să-l găsești ușor oricând. Selectezi textul, apeși butonul cu calendarul (Ctrl+L) și alegi „Intrare nouă în Index” sau o intrare care există deja.&lt;/p&gt;
 &lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Titlul e al tău.&lt;/strong&gt; Intrarea pornește cu textul selectat, iar din Index îl schimbi oricând în ceva scurt, cum ar fi „Concediu în Grecia”. Jurnalul rămâne exact cum l-ai scris.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;O intrare, mai multe amintiri.&lt;/strong&gt; Ca în indexul unui caiet de hârtie, o intrare strânge toate locurile din jurnal care vorbesc despre ea.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Un clic și ești acolo.&lt;/strong&gt; Fiecare loc deschide jurnalul exact în ziua și în rândul acela, cu textul selectat.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Titlul e al tău.&lt;/strong&gt; Intrarea primește ca titlu textul selectat, pe care îl poți schimba oricând din Index cu ceva mai scurt, de exemplu „Concediu în Grecia”. Jurnalul rămâne exact așa cum l-ai scris.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;O intrare, mai multe amintiri.&lt;/strong&gt; Ca în indexul unui caiet de hârtie, o singură intrare adună toate locurile din jurnal care vorbesc despre același lucru.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Un clic și ești acolo.&lt;/strong&gt; Oricare dintre aceste locuri deschide jurnalul exact în ziua și pe rândul respectiv, cu textul selectat.&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;h2&gt;Totul se leagă&lt;/h2&gt;
-&lt;p&gt;Zilele, planul săptămânii, luna și Planurile arată acum textele din jurnal legate de ele, la „Pomenită în jurnal”. Iar ce legaseși deja de Index în versiunile de dinainte nu se pierde: apare în Index, gata să devină intrare cu un singur clic.&lt;/p&gt;
+&lt;p&gt;Zilele, planul săptămânii, luna și Planurile arată acum textele din jurnal legate de ele, la „Pomenită în jurnal”. Iar textele pe care le legaseși de Index în versiunile anterioare nu se pierd: apar în Index, gata să devină intrări cu un singur clic.&lt;/p&gt;
 
 &lt;h2&gt;Instalează Lanruj 0.5.0&lt;/h2&gt;
 &lt;div class=&quot;optiuni&quot;&gt;
   &lt;div class=&quot;optiune recomandat&quot;&gt;
     &lt;p class=&quot;eyebrow&quot;&gt;Recomandat&lt;/p&gt;
     &lt;h3&gt;Flatpak&lt;/h3&gt;
-    &lt;p&gt;Din depozitul ThinkOpen, semnat. Versiunile următoare vin singure, odată cu restul aplicațiilor tale.&lt;/p&gt;
+    &lt;p&gt;Se instalează din depozitul semnat ThinkOpen. Versiunile noi vin singure, odată cu actualizările celorlalte aplicații.&lt;/p&gt;
     &lt;p&gt;&lt;a class=&quot;button primary&quot; href=&quot;https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref&quot;&gt;Instalează cu Flatpak&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Preferi terminalul? Comenzile sunt în &lt;a href=&quot;https://lanruj.thinkopen.ro/lang/ro/stiri/depozitul-flatpak.html&quot;&gt;articolul despre depozit&lt;/a&gt;.&lt;/p&gt;
   &lt;/div&gt;
@@ -45,17 +45,17 @@
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Îl descarci, îi dai drept de rulare și îl deschizi. Se adaugă singur în meniul de aplicații.&lt;/p&gt;
     &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.5.0/Lanruj-0.5.0-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
-    &lt;p class=&quot;mic&quot;&gt;Merge pe Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch și mai noi.&lt;/p&gt;
+    &lt;p class=&quot;mic&quot;&gt;Merge pe Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch și pe distribuțiile mai noi.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;
 
 &lt;h2&gt;Ai deja Lanruj?&lt;/h2&gt;
 &lt;ul&gt;
   &lt;li&gt;&lt;strong&gt;Flatpak instalat din depozit:&lt;/strong&gt; nu ai nimic de făcut. Versiunea nouă apare în Managerul de actualizări, în GNOME Software sau cu &lt;code&gt;flatpak update&lt;/code&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Flatpak instalat din fișierul &lt;code&gt;lanruj.flatpak&lt;/code&gt;:&lt;/strong&gt; îl muți o singură dată pe depozit și de atunci primești singur fiecare versiune. Pașii sunt în &lt;a href=&quot;https://lanruj.thinkopen.ro/lang/ro/stiri/depozitul-flatpak.html&quot;&gt;articolul despre depozit&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Flatpak instalat din fișierul &lt;code&gt;lanruj.flatpak&lt;/code&gt;:&lt;/strong&gt; îl treci o singură dată pe depozit, iar de atunci primești automat fiecare versiune. Pașii sunt în &lt;a href=&quot;https://lanruj.thinkopen.ro/lang/ro/stiri/depozitul-flatpak.html&quot;&gt;articolul despre depozit&lt;/a&gt;.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; descarci 0.5.0, îl pornești o dată și ștergi fișierul vechi.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Jurnalul tău din &lt;code&gt;~/.lanruj&lt;/code&gt; rămâne neatins, oricum ai actualiza. Toate schimbările, una câte una, sunt în &lt;a href=&quot;https://github.com/ThinkRoot99/Lanruj/blob/main/CHANGELOG.md&quot;&gt;CHANGELOG&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;Jurnalul tău din &lt;code&gt;~/.lanruj&lt;/code&gt; rămâne neatins, oricum ai actualiza. Lista completă a schimbărilor e în &lt;a href=&quot;https://github.com/ThinkRoot99/Lanruj/blob/main/CHANGELOG.md&quot;&gt;CHANGELOG&lt;/a&gt;.&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Lanruj are acum depozitul lui</title>
@@ -63,14 +63,14 @@
     <id>https://lanruj.thinkopen.ro/lang/ro/stiri/depozitul-flatpak.html</id>
     <updated>2026-12-01T12:00:00Z</updated>
     <summary>Depozitul Flatpak ThinkOpen aduce fiecare versiune nouă direct în magazinul tău de aplicații, semnată și construită din sursa publică. Îl adaugi o dată, apoi nu te mai gândești la el.</summary>
-    <content type="html">&lt;p&gt;Cele mai bune unelte sunt cele la care nu trebuie să te gândești. De astăzi, Lanruj se instalează din &lt;a href=&quot;https://flatpak.thinkopen.ro/&quot;&gt;depozitul Flatpak ThinkOpen&lt;/a&gt; și se ține singur la zi, ca orice aplicație instalată din magazinul sistemului.&lt;/p&gt;
+    <content type="html">&lt;p&gt;Cele mai bune unelte sunt cele la care nu trebuie să te gândești. De astăzi, Lanruj se instalează din &lt;a href=&quot;https://flatpak.thinkopen.ro/&quot;&gt;depozitul Flatpak ThinkOpen&lt;/a&gt; și se actualizează singur, ca orice program instalat din magazinul de aplicații al sistemului.&lt;/p&gt;
 
 &lt;h2&gt;Ce primești&lt;/h2&gt;
 &lt;div class=&quot;avantaje&quot;&gt;
   &lt;div&gt;&lt;h3&gt;Actualizări care vin singure&lt;/h3&gt;&lt;p&gt;Fiecare versiune nouă apare în GNOME Software, în Discover sau în Managerul de actualizări din Linux Mint. Se descarcă doar ce s-a schimbat.&lt;/p&gt;&lt;/div&gt;
-  &lt;div&gt;&lt;h3&gt;Semnat&lt;/h3&gt;&lt;p&gt;Depozitul e semnat cu cheia ThinkOpen. Flatpak refuză orice pachet care nu poartă semnătura ei.&lt;/p&gt;&lt;/div&gt;
-  &lt;div&gt;&lt;h3&gt;Din sursa publică&lt;/h3&gt;&lt;p&gt;Fiecare versiune e construită din codul lui Lanruj de pe GitHub, din eticheta ei. Ce instalezi e exact ce poate citi oricine.&lt;/p&gt;&lt;/div&gt;
-  &lt;div&gt;&lt;h3&gt;Un singur loc&lt;/h3&gt;&lt;p&gt;Depozitul se numește ThinkOpen și va găzdui și celelalte aplicații ThinkOpen. Îl adaugi o dată, pentru toate.&lt;/p&gt;&lt;/div&gt;
+  &lt;div&gt;&lt;h3&gt;Semnat&lt;/h3&gt;&lt;p&gt;Depozitul e semnat cu cheia ThinkOpen. Flatpak refuză orice pachet care nu e semnat cu ea.&lt;/p&gt;&lt;/div&gt;
+  &lt;div&gt;&lt;h3&gt;Din sursa publică&lt;/h3&gt;&lt;p&gt;Fiecare versiune e construită din codul public al lui Lanruj, de pe GitHub. Ce instalezi e exact codul pe care îl poate citi oricine.&lt;/p&gt;&lt;/div&gt;
+  &lt;div&gt;&lt;h3&gt;Un singur loc&lt;/h3&gt;&lt;p&gt;Depozitul se numește ThinkOpen și va găzdui, cu timpul, toate aplicațiile ThinkOpen. Îl adaugi o singură dată, pentru toate.&lt;/p&gt;&lt;/div&gt;
 &lt;/div&gt;
 
 &lt;h2&gt;Instalare în câteva secunde&lt;/h2&gt;
@@ -85,15 +85,15 @@
 &lt;pre&gt;&lt;code&gt;flatpak remote-add --user --if-not-exists thinkopen https://flatpak.thinkopen.ro/thinkopen.flatpakrepo&lt;/code&gt;&lt;/pre&gt;
 
 &lt;h2&gt;Ai instalat Lanruj din fișier?&lt;/h2&gt;
-&lt;p&gt;Până la versiunea 0.5.0, Flatpak-ul venea ca un fișier, &lt;code&gt;lanruj.flatpak&lt;/code&gt;. Instalările făcute așa nu știu de depozit, așa că le muți o singură dată. Dezinstalezi aplicația &lt;em&gt;fără&lt;/em&gt; &lt;code&gt;--delete-data&lt;/code&gt;, ca să-ți păstrezi setările, apoi o instalezi din depozit:&lt;/p&gt;
+&lt;p&gt;Până la versiunea 0.5.0, Flatpak-ul venea ca un fișier, &lt;code&gt;lanruj.flatpak&lt;/code&gt;. Instalările făcute din acest fișier nu știu de depozit, de aceea trebuie mutate o singură dată. Dezinstalezi aplicația &lt;em&gt;fără&lt;/em&gt; &lt;code&gt;--delete-data&lt;/code&gt;, ca să-ți păstrezi setările, apoi o instalezi din depozit:&lt;/p&gt;
 &lt;pre&gt;&lt;code&gt;flatpak uninstall io.github.ThinkRoot99.Lanruj
 flatpak install https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Dacă ai instalat-o doar pentru tine, adaugi &lt;code&gt;--user&lt;/code&gt; la amândouă comenzile. Jurnalul din &lt;code&gt;~/.lanruj&lt;/code&gt; și copiile de siguranță nu se ating: Lanruj le regăsește exact cum le-ai lăsat.&lt;/p&gt;
+&lt;p&gt;Dacă ai instalat-o doar pentru tine, adaugi &lt;code&gt;--user&lt;/code&gt; la amândouă comenzile. Jurnalul din &lt;code&gt;~/.lanruj&lt;/code&gt; și copiile de siguranță nu se ating: Lanruj le găsește exact așa cum le-ai lăsat.&lt;/p&gt;
 
 &lt;h2&gt;Semnătura, la vedere&lt;/h2&gt;
-&lt;p&gt;Cheia se numește „ThinkOpen Flatpak” și e deja inclusă în fișierele de instalare, așa că nu ai nimic de adăugat de mână. Pentru cine vrea să verifice, amprenta ei este:&lt;/p&gt;
+&lt;p&gt;Cheia se numește „ThinkOpen Flatpak” și e deja inclusă în fișierele de instalare, așa că nu ai nimic de adăugat de mână. Dacă vrei să o verifici, amprenta ei este:&lt;/p&gt;
 &lt;pre&gt;&lt;code&gt;53B6 167D BD79 B812 2F37  B488 6B01 D464 E5B9 BC0B&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Cheia publică se descarcă de la &lt;a href=&quot;https://flatpak.thinkopen.ro/thinkopen.gpg&quot;&gt;flatpak.thinkopen.ro/thinkopen.gpg&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Cheia publică poate fi descărcată de la &lt;a href=&quot;https://flatpak.thinkopen.ro/thinkopen.gpg&quot;&gt;flatpak.thinkopen.ro/thinkopen.gpg&lt;/a&gt;.&lt;/p&gt;
 
 &lt;h2&gt;Dacă vrei să renunți&lt;/h2&gt;
 &lt;pre&gt;&lt;code&gt;flatpak uninstall io.github.ThinkRoot99.Lanruj

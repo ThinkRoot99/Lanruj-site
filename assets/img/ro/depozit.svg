@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 800" width="1280" height="800" font-family="Inter, Cantarell, 'Noto Sans', system-ui, sans-serif">
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="1.6" fill="#d9cfb8"/></pattern>
+    <filter id="umbra" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#1f3a5f" flood-opacity="0.16"/></filter>
+  </defs>
+  <rect width="1280" height="800" fill="#f6efe0"/>
+  <rect width="1280" height="800" fill="url(#dots)"/>
+  <!-- fereastra magazinului de aplicații -->
+  <g filter="url(#umbra)">
+    <rect x="200" y="110" width="880" height="470" rx="22" fill="#fffdf8" stroke="#e2d7bf" stroke-width="2"/>
+  </g>
+  <path d="M200 132 a22 22 0 0 1 22 -22 h836 a22 22 0 0 1 22 22 v38 h-880 z" fill="#efe5cf"/>
+  <circle cx="236" cy="140" r="7" fill="#e2d7bf"/><circle cx="258" cy="140" r="7" fill="#e2d7bf"/><circle cx="280" cy="140" r="7" fill="#e2d7bf"/>
+  <text x="640" y="147" text-anchor="middle" font-size="20" font-weight="700" fill="#5f6b7a">Aplicații · Actualizări</text>
+  <line x1="200" y1="170" x2="1080" y2="170" stroke="#e2d7bf" stroke-width="2"/>
+  <!-- Lanruj -->
+  <svg x="250" y="215" width="150" height="150" viewBox="0 0 128 128">
+  <defs>
+    <pattern id="ic-puncte" width="10" height="10" patternUnits="userSpaceOnUse" x="25" y="17"><circle cx="5" cy="5" r="1" fill="#d9cfb8"/></pattern>
+    <clipPath id="ic-pagina"><rect x="20" y="12" width="80" height="100" rx="8"/></clipPath>
+    <g id="ic-penita">
+      <path d="M0 0 L-10 -22 Q-11.5 -27 -10 -34 H0 Z" fill="#3b6fb6"/>
+      <path d="M0 0 L10 -22 Q11.5 -27 10 -34 H0 Z" fill="#1d4580"/>
+      <path d="M0 -3 V-19" stroke="#f6efe0" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="0" cy="-21" r="3" fill="#f6efe0"/>
+      <rect x="-12" y="-40" width="24" height="7" rx="2" fill="#c88a0a"/>
+      <path d="M-12 -38 a2 2 0 0 1 2 -2 H0 V-33 H-10 a2 2 0 0 1 -2 -2z" fill="#e5a50a"/>
+      <rect x="-12" y="-58" width="24" height="17" rx="4" fill="#e5a50a"/>
+      <path d="M0 -58 H8 a4 4 0 0 1 4 4 V-45 a4 4 0 0 1 -4 4 H0z" fill="#c88a0a"/>
+    </g>
+  </defs>
+  <!-- grosimea teancului de foi -->
+  <rect x="20" y="16" width="80" height="102" rx="8" fill="#c9bb98"/>
+  <rect x="20" y="14" width="80" height="101" rx="8" fill="#e3d8bf"/>
+  <!-- pagina -->
+  <rect x="20" y="12" width="80" height="100" rx="8" fill="#f6efe0"/>
+  <rect x="20" y="12" width="80" height="100" rx="8" fill="url(#ic-puncte)"/>
+  <!-- semnele Bullet Journal: sarcină, eveniment, notă -->
+  <circle cx="34" cy="36" r="4" fill="#1c3d6b"/>
+  <path d="M45 36 q6 -5 12 0 t12 0 t10 0" fill="none" stroke="#1c3d6b" stroke-opacity=".55" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="34" cy="56" r="3.6" fill="none" stroke="#1c3d6b" stroke-width="2.4"/>
+  <path d="M45 56 q6 -5 12 0 t12 0" fill="none" stroke="#1c3d6b" stroke-opacity=".55" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M30 76 h8" stroke="#1c3d6b" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M45 76 q6 -5 12 0 t12 0 q4 3 7 2" fill="none" stroke="#1c3d6b" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- umbra peniței pe pagină -->
+  <g clip-path="url(#ic-pagina)"><path transform="translate(80 84) rotate(40)" d="M0 0 L10 -22 Q11.5 -27 10 -33 H12 V-54 a4 4 0 0 0 -4 -4 H-8 a4 4 0 0 0 -4 4 V-33 H-10 Q-11.5 -27 -10 -22 Z" fill="#3d2f10" opacity=".16"/></g>
+  <!-- penița -->
+  <use href="#ic-penita" transform="translate(76 78) rotate(40)"/>
+</svg>
+  <text x="430" y="262" font-size="46" font-weight="800" fill="#1f3a5f">Lanruj</text>
+  <text x="432" y="300" font-size="21" fill="#5f6b7a">ThinkOpen · flatpak.thinkopen.ro</text>
+  <g transform="translate(432 322)">
+    <rect width="112" height="36" rx="18" fill="#e7f2e1" stroke="#7bb069" stroke-width="1.5"/>
+    <path d="M16 18.5 l6 6 l11 -12" fill="none" stroke="#3f7f2f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="40" y="24" font-size="17" font-weight="700" fill="#3f7f2f">Semnat</text>
+  </g>
+  <g transform="translate(830 238)">
+    <rect width="200" height="58" rx="29" fill="#1f3a5f"/>
+    <text x="100" y="37" text-anchor="middle" font-size="21" font-weight="700" fill="#fbf8f1">Actualizează</text>
+  </g>
+  <line x1="250" y1="410" x2="1030" y2="410" stroke="#e2d7bf" stroke-width="2"/>
+  <text x="250" y="458" font-size="24" font-weight="800" fill="#1f3a5f">Versiune nouă: 0.5.0</text>
+  <text x="250" y="496" font-size="20" fill="#5f6b7a">Scrisul direct în pagină și jurnalul în Index</text>
+  <rect x="250" y="524" width="780" height="10" rx="5" fill="#efe5cf"/>
+  <rect x="250" y="524" width="560" height="10" rx="5" fill="#c98a12"/>
+  <!-- terminalul -->
+  <g filter="url(#umbra)" transform="rotate(-1.2 900 660)">
+    <rect x="560" y="600" width="560" height="120" rx="16" fill="#1f2a37"/>
+    <text x="592" y="650" font-family="'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="22" fill="#9fb6d6">$ <tspan fill="#f6efe0">flatpak update</tspan></text>
+    <text x="592" y="692" font-family="'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="22" fill="#8fd39b">✓ <tspan fill="#f6efe0">Lanruj 0.5.0 instalat</tspan></text>
+  </g>
+</svg>

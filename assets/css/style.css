@@ -418,7 +418,6 @@ footer .legal.copy + .legal { margin-top: 6px; padding-top: 0; border-top: none;
 .anunt a { color: var(--ink); text-decoration: none; display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
 .anunt a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .anunt-nou { background: var(--ochre); color: #fff; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; }
-.page-head .flux { white-space: nowrap; }
 .stiri .stire { padding-bottom: 2em; margin-bottom: 2em; border-bottom: 1px solid var(--line); }
 .stiri .stire:last-child { border-bottom: 0; }
 .stiri .stire h2 { margin-top: 0.2em; }

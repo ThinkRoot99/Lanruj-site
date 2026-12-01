@@ -7,25 +7,72 @@
   <updated>2026-12-01T12:00:00Z</updated>
   <author><name>Lanruj</name></author>
   <entry>
-    <title>Lanruj 0.5.0 and the ThinkOpen Flatpak repository</title>
+    <title>Lanruj 0.5.0: write straight on the page, and the journal goes into the Index</title>
     <link href="https://lanruj.thinkopen.ro/news.html#lanruj-0-5-0"/>
     <id>https://lanruj.thinkopen.ro/news.html#lanruj-0-5-0</id>
     <updated>2026-12-01T12:00:00Z</updated>
-    <content type="html">&lt;p&gt;Lanruj 0.5.0 brings two things its users asked for, and the Flatpak now has a repository of its own, from which it updates by itself.&lt;/p&gt;
-&lt;h3&gt;What&#x27;s new in 0.5.0&lt;/h3&gt;
+    <content type="html">&lt;p&gt;Version 0.5.0 brings two things Lanruj users asked for: writing straight on the page, without the field at the bottom, and a link between the journal and the Index.&lt;/p&gt;
+&lt;h3&gt;What&#x27;s new&lt;/h3&gt;
 &lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Write straight on the page.&lt;/strong&gt; The field at the bottom is gone: you write on the line after the last entry, as in the Journal, press Enter, and the cursor moves to the next line. The signs, the keys and the paperclip for pictures work as before.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Journal text in the Index.&lt;/strong&gt; Select a sentence or a heading in the journal, press the calendar button (Ctrl+L) and choose &quot;New Index entry&quot;. The entry has its own title, which you can change at any time, and can gather several places from the journal; each one opens the journal at that exact place.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;&quot;Mentioned in the journal&quot; on every page:&lt;/strong&gt; days, the week plan, the month and the future log show the journal texts linked to them.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Write straight on the page.&lt;/strong&gt; The field at the bottom is gone. You write on the line after the last entry, which looks like the text in the Journal, press Enter, and the entry appears while the cursor moves to the next line. The signs at the start (&lt;code&gt;.&lt;/code&gt; task, &lt;code&gt;o&lt;/code&gt; event, &lt;code&gt;-&lt;/code&gt; note), the ↑ ↓ keys, Tab for notes, the paperclip for pictures and the Vim keys work as before. The idea came from Billy, in a comment about Lanruj.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Journal text in the Index.&lt;/strong&gt; Select a sentence or a heading in the journal, press the calendar button (Ctrl+L) and, under Index, choose &quot;New Index entry&quot; or an entry that already exists. The entry starts with the selected text as its title, which you can change from the Index at any time without changing the journal. One entry can gather several places from the journal: they show under its title in the Index and on its page, and clicking one opens the journal at that exact place, with the text selected.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&quot;Mentioned in the journal&quot; on every page.&lt;/strong&gt; Days, the week plan, the month and the future log show the journal texts linked to them.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;The Flatpak repository&lt;/h3&gt;
-&lt;p&gt;Until now, the Flatpak came as a file, &lt;code&gt;lanruj.flatpak&lt;/code&gt;, which you installed again for every version. From now on, Lanruj lives in the signed &lt;a href=&quot;https://flatpak.thinkopen.ro/&quot;&gt;ThinkOpen Flatpak repository&lt;/a&gt;, and new versions arrive by themselves: in GNOME Software, Discover, the Linux Mint Update Manager or with &lt;code&gt;flatpak update&lt;/code&gt;.&lt;/p&gt;
-&lt;h3&gt;What to do&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;You have Lanruj as a Flatpak, installed from the &lt;code&gt;lanruj.flatpak&lt;/code&gt; file:&lt;/strong&gt; that installation never hears about new versions, so move it to the repository once. Uninstall the app, &lt;em&gt;without&lt;/em&gt; &lt;code&gt;--delete-data&lt;/code&gt;, and install it from the repository:&lt;/p&gt;
+&lt;p&gt;Text linked to the Index before this version now shows in the Index under &quot;From the journal, not yet an entry&quot;, with a button that makes it one.&lt;/p&gt;
+&lt;h3&gt;How to install Lanruj 0.5.0&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;As a Flatpak&lt;/strong&gt;, from the &lt;a href=&quot;https://flatpak.thinkopen.ro/&quot;&gt;ThinkOpen repository&lt;/a&gt;, which also brings the next versions by itself:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;flatpak install --user https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Without &lt;code&gt;--user&lt;/code&gt;, it is installed for all users of the computer and asks for your administrator password. Where GNOME Software or Discover is installed, pressing &lt;a href=&quot;https://lanruj.thinkopen.ro/index.html#download&quot;&gt;Install with Flatpak&lt;/a&gt; is enough. All the details are in the news about the &lt;a href=&quot;https://lanruj.thinkopen.ro/news.html#depozit-flatpak&quot;&gt;Flatpak repository&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;As an AppImage&lt;/strong&gt;, a single file that carries everything it needs:&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;&lt;a href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.5.0/Lanruj-0.5.0-x86_64.AppImage&quot;&gt;Download Lanruj 0.5.0&lt;/a&gt; and put it where you want to keep it.&lt;/li&gt;
+  &lt;li&gt;Make it executable: right-click it, Properties, Permissions, and allow running it as a program (or, in a terminal, &lt;code&gt;chmod +x Lanruj-0.5.0-x86_64.AppImage&lt;/code&gt;).&lt;/li&gt;
+  &lt;li&gt;Double-click it. It adds itself to the applications menu.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3&gt;If you already have Lanruj&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; download 0.5.0, start it once and delete the old file. &lt;strong&gt;Flatpak installed from the &lt;code&gt;lanruj.flatpak&lt;/code&gt; file:&lt;/strong&gt; that installation does not get new versions by itself; move it to the repository once, as described in the &lt;a href=&quot;https://lanruj.thinkopen.ro/news.html#depozit-flatpak&quot;&gt;news about the repository&lt;/a&gt;. Your journal in &lt;code&gt;~/.lanruj&lt;/code&gt; stays untouched in every case.&lt;/p&gt;
+&lt;p&gt;The full list of changes is in the &lt;a href=&quot;https://github.com/ThinkRoot99/Lanruj/blob/main/CHANGELOG.md&quot;&gt;CHANGELOG&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>The ThinkOpen Flatpak repository: Lanruj updates by itself</title>
+    <link href="https://lanruj.thinkopen.ro/news.html#depozit-flatpak"/>
+    <id>https://lanruj.thinkopen.ro/news.html#depozit-flatpak</id>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <content type="html">&lt;p&gt;Lanruj now has a Flatpak repository of its own, at &lt;a href=&quot;https://flatpak.thinkopen.ro/&quot;&gt;flatpak.thinkopen.ro&lt;/a&gt;. You add it once, and new versions arrive by themselves, like any app from Flathub.&lt;/p&gt;
+&lt;h3&gt;What it is&lt;/h3&gt;
+&lt;p&gt;Until now, the Flatpak came as a file, &lt;code&gt;lanruj.flatpak&lt;/code&gt;, which you downloaded and installed again for every version. The repository replaces it:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Automatic updates.&lt;/strong&gt; New versions show up in GNOME Software, Discover or the Linux Mint Update Manager and install with &lt;code&gt;flatpak update&lt;/code&gt;, together with your other apps. Only what changed is downloaded.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Signed.&lt;/strong&gt; The repository is signed with a ThinkOpen key; Flatpak refuses anything not signed with it.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Built from the public source&lt;/strong&gt; of Lanruj on GitHub, from each version&#x27;s tag.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;The GNOME runtime&lt;/strong&gt; Lanruj runs on still comes from Flathub, as for any Flatpak app.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;For all ThinkOpen projects.&lt;/strong&gt; The repository is called &quot;ThinkOpen&quot;: it holds Lanruj now, and the other apps will appear there later.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;What you need&lt;/h3&gt;
+&lt;p&gt;Flatpak installed, with Flathub added. Most distributions have both; on Debian, run &lt;code&gt;sudo apt install flatpak&lt;/code&gt; and follow the steps on &lt;a href=&quot;https://flathub.org/setup&quot;&gt;flathub.org/setup&lt;/a&gt;.&lt;/p&gt;
+&lt;h3&gt;Installing Lanruj from the repository&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;With one click:&lt;/strong&gt; where GNOME Software or Discover is installed, press &lt;a href=&quot;https://lanruj.thinkopen.ro/index.html#download&quot;&gt;Install with Flatpak&lt;/a&gt; and confirm.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;From a terminal&lt;/strong&gt;, for you only, without a password:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;flatpak install --user https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Or for all users of the computer, with your administrator password:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;flatpak install https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The command adds the repository by itself, as &lt;code&gt;thinkopen&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;Only the repository&lt;/h3&gt;
+&lt;p&gt;To see the ThinkOpen apps in your software centre without installing anything yet:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;flatpak remote-add --user --if-not-exists thinkopen https://flatpak.thinkopen.ro/thinkopen.flatpakrepo&lt;/code&gt;&lt;/pre&gt;
+&lt;h3&gt;If you installed Lanruj from the &lt;code&gt;lanruj.flatpak&lt;/code&gt; file&lt;/h3&gt;
+&lt;p&gt;Installations made from the file, up to version 0.5.0, do not know about the repository and do not get new versions. Move them once: uninstall the app, &lt;em&gt;without&lt;/em&gt; &lt;code&gt;--delete-data&lt;/code&gt; so your settings stay, then install it from the repository.&lt;/p&gt;
 &lt;pre&gt;&lt;code&gt;flatpak uninstall io.github.ThinkRoot99.Lanruj
 flatpak install https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;If you installed it for you only, add &lt;code&gt;--user&lt;/code&gt; to both commands. Your journal in &lt;code&gt;~/.lanruj&lt;/code&gt; and your backups stay untouched.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;You are installing Lanruj now:&lt;/strong&gt; press &lt;a href=&quot;https://lanruj.thinkopen.ro/index.html#download&quot;&gt;Install with Flatpak&lt;/a&gt;, or run only the second command above.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;You use the AppImage:&lt;/strong&gt; download &lt;a href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.5.0/Lanruj-0.5.0-x86_64.AppImage&quot;&gt;Lanruj 0.5.0&lt;/a&gt;, start it once and delete the old file.&lt;/p&gt;</content>
+&lt;p&gt;If you installed it for you only, add &lt;code&gt;--user&lt;/code&gt; to both commands. Your journal in &lt;code&gt;~/.lanruj&lt;/code&gt; and your backups stay untouched; after installing, Lanruj finds them as before.&lt;/p&gt;
+&lt;h3&gt;The signature&lt;/h3&gt;
+&lt;p&gt;The key is called &quot;ThinkOpen Flatpak&quot; and is already in the install files, so you do not need to add it by hand. If you want to check it, its fingerprint is:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;53B6 167D BD79 B812 2F37  B488 6B01 D464 E5B9 BC0B&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The public key can be downloaded from &lt;a href=&quot;https://flatpak.thinkopen.ro/thinkopen.gpg&quot;&gt;flatpak.thinkopen.ro/thinkopen.gpg&lt;/a&gt;.&lt;/p&gt;
+&lt;h3&gt;Uninstalling&lt;/h3&gt;
+&lt;pre&gt;&lt;code&gt;flatpak uninstall io.github.ThinkRoot99.Lanruj
+flatpak remote-delete thinkopen&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The first command removes the app, the second the repository. If you installed for you only, add &lt;code&gt;--user&lt;/code&gt;. Your journal stays in &lt;code&gt;~/.lanruj&lt;/code&gt; until you delete it yourself.&lt;/p&gt;
+&lt;p&gt;The AppImage stays on the &lt;a href=&quot;https://github.com/ThinkRoot99/Lanruj/releases&quot;&gt;GitHub releases page&lt;/a&gt;, for those who prefer a single file without Flatpak.&lt;/p&gt;</content>
   </entry>
 </feed>

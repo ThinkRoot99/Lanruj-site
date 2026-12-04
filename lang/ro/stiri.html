@@ -29,29 +29,18 @@
 <script>try{var t=localStorage.getItem("lanruj-tema");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="preload" href="../../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/style.css?v=51f2819d5f">
-<script src="../../assets/js/main.js?v=5428f053cd" defer></script>
+<link rel="stylesheet" href="../../assets/css/style.css?v=883cc16762">
+<script src="../../assets/js/main.js?v=b2bae038a2" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Sari la conținut</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="../../assets/img/lanruj.svg" alt="" width="34" height="34"> Lanruj</a>
-    <nav>
-      <a href="index.html">Acasă</a>
-      <a href="stiri.html" aria-current="page">Știri</a>
-      <a href="documentatie.html">Documentație</a>
-      <a href="despre.html">Despre</a>
-      <a href="contact.html">Contact</a>
-      <a href="confidentialitate.html">Confidențialitate</a>
-    </nav>
-    <button class="theme" type="button" aria-label="Zi sau noapte"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
-    <label class="lang-pick">
-      <select id="lang" aria-label="Limba">
-        <option value="en">English</option>
-        <option value="ro">Română</option>
-      </select>
-    </label>
+    <nav aria-label="Principal"><a href="documentatie.html">Documentație</a><a href="stiri.html" aria-current="page">Știri</a></nav>
+    <a class="limba" href="../../news.html?lang=en" hreflang="en" lang="en">English</a>
+    <button class="theme" type="button" aria-label="Zi sau noapte"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    <a class="button primary mic" href="index.html#descarca">Descarcă</a>
   </div>
 </header>
 
@@ -63,18 +52,38 @@
 </div></section>
 <section class="stiri-lista"><div class="wrap">
   <div class="grila-stiri">
+    <a class="card-stire reveal" href="stiri/lanruj-0-6-2.html">
+      <figure class="card-poza"><img src="../../assets/img/ro/butonul-azi-1280.webp" srcset="../../assets/img/ro/butonul-azi-640.webp 640w, ../../assets/img/ro/butonul-azi-960.webp 960w, ../../assets/img/ro/butonul-azi-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 860px" width="1280" height="800" loading="lazy" decoding="async" alt="Monitorizarea din Lanruj 0.6.2, deschisă la o lună trecută, cu butonul „Azi” în bara de sus"></figure>
+      <div class="card-text">
+        <p class="eyebrow">Versiune nouă</p>
+        <h3>Lanruj 0.6.2: „Azi” te lasă unde ești</h3>
+        <p>Butonul „Azi” nu te mai trimite la Pagina zilei: îți arată ziua de azi în secțiunea în care te afli.</p>
+        <p class="card-meta"><time datetime="2026-12-04">4 decembrie 2026</time> · 1 minut de citit</p>
+        <span class="card-link">Citește articolul <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+    <a class="card-stire reveal" href="stiri/lanruj-0-6-1.html">
+      <figure class="card-poza"><img src="../../assets/img/ro/nume-activitati-1280.webp" srcset="../../assets/img/ro/nume-activitati-640.webp 640w, ../../assets/img/ro/nume-activitati-960.webp 960w, ../../assets/img/ro/nume-activitati-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 860px" width="1280" height="800" loading="lazy" decoding="async" alt="Monitorizarea din Lanruj 0.6.1: numele „Culcare ora 23” e scris pe două rânduri, iar toate numele se văd întregi"></figure>
+      <div class="card-text">
+        <p class="eyebrow">Versiune nouă</p>
+        <h3>Lanruj 0.6.1: numele lungi se văd întregi</h3>
+        <p>O corectură mică în Monitorizare: numele activităților nu mai apar tăiate când unul dintre ele e mai lung.</p>
+        <p class="card-meta"><time datetime="2026-12-04">4 decembrie 2026</time> · 1 minut de citit</p>
+        <span class="card-link">Citește articolul <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
     <a class="card-stire reveal" href="stiri/lanruj-0-6-0.html">
-      <figure class="card-poza"><img src="../../assets/img/ro/monitorizare-1280.webp" srcset="../../assets/img/ro/monitorizare-640.webp 640w, ../../assets/img/ro/monitorizare-960.webp 960w, ../../assets/img/ro/monitorizare-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 860px" width="1280" height="800" loading="lazy" decoding="async" alt="Monitorizarea din Lanruj 0.6.0: activitățile lunii, grupate în file, și cât de des a fost făcută fiecare"></figure>
+      <figure class="card-poza"><picture><source media="(max-width: 620px)" srcset="../../assets/img/ro/monitorizare-mic.webp"><img src="../../assets/img/ro/monitorizare-1280.webp" srcset="../../assets/img/ro/monitorizare-640.webp 640w, ../../assets/img/ro/monitorizare-960.webp 960w, ../../assets/img/ro/monitorizare-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 860px" width="1280" height="800" loading="lazy" decoding="async" alt="Monitorizarea din Lanruj 0.6.0: activitățile lunii, grupate în file, și cât de des a fost făcută fiecare"></picture></figure>
       <div class="card-text">
         <p class="eyebrow">Versiune nouă</p>
         <h3>Lanruj 0.6.0: Monitorizarea, pe măsura ta</h3>
-        <p>Activitățile tale se editează, se mută și se grupează în file, iar lunile arată totalul orelor dormite. AppImage-ul te poate anunța când apare o versiune nouă.</p>
+        <p>Activitățile tale se editează, se mută și se grupează în file, iar lunile arată totalul orelor dormite. AppImage-&#8288;ul te poate anunța când apare o versiune nouă.</p>
         <p class="card-meta"><time datetime="2026-12-04">4 decembrie 2026</time> · 2 minute de citit</p>
         <span class="card-link">Citește articolul <span aria-hidden="true">→</span></span>
       </div>
     </a>
     <a class="card-stire reveal" href="stiri/lanruj-0-5-0.html">
-      <figure class="card-poza"><img src="../../assets/img/ro/scris-in-pagina-1280.webp" srcset="../../assets/img/ro/scris-in-pagina-640.webp 640w, ../../assets/img/ro/scris-in-pagina-960.webp 960w, ../../assets/img/ro/scris-in-pagina-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 860px" width="1280" height="800" loading="lazy" decoding="async" alt="Lanruj 0.5.0: pagina zilei, cu rândul de scris direct sub ultima intrare"></figure>
+      <figure class="card-poza"><picture><source media="(max-width: 620px)" srcset="../../assets/img/ro/scris-in-pagina-mic.webp"><img src="../../assets/img/ro/scris-in-pagina-1280.webp" srcset="../../assets/img/ro/scris-in-pagina-640.webp 640w, ../../assets/img/ro/scris-in-pagina-960.webp 960w, ../../assets/img/ro/scris-in-pagina-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 860px" width="1280" height="800" loading="lazy" decoding="async" alt="Lanruj 0.5.0: pagina zilei, cu rândul de scris direct sub ultima intrare"></picture></figure>
       <div class="card-text">
         <p class="eyebrow">Versiune nouă</p>
         <h3>Lanruj 0.5.0: mai aproape de hârtie</h3>
@@ -99,35 +108,9 @@
 
 <footer>
   <div class="wrap">
-    <div class="cols">
-      <div>
-        <a class="brand" href="index.html"><img src="../../assets/img/lanruj.svg" alt="" width="28" height="28"> Lanruj</a>
-        <p>Jurnal de tip „bullet journal” pentru Linux.</p>
-        <p class="sign">construit de Claude AI, testat de ThinkRoot</p>
-      </div>
-      <div>
-        <h4>Aplicația</h4>
-        <ul>
-          <li><a href="index.html#caracteristici">Caracteristici</a></li>
-          <li><a href="index.html#intrebari">Întrebări</a></li>
-          <li><a href="index.html#descarca">Descarcă</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Proiectul</h4>
-        <ul>
-          <li><a href="stiri.html">Știri</a></li>
-          <li><a href="documentatie.html">Documentație</a></li>
-          <li><a href="scurtaturi-de-taste.html">Scurtături de taste</a></li>
-          <li><a href="despre.html">Despre</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="confidentialitate.html">Politica de confidențialitate</a></li>
-          <li><a href="stiri.xml">RSS</a></li>
-        </ul>
-      </div>
-    </div>
-    <p class="legal copy"><span class="copyleft" role="img" aria-label="Copyleft">©</span> 2026 Lanruj</p>
-    <p class="legal">Lanruj este un program liber, sub licența GPL-3.0-or-later. Bullet Journal este o metodă creată de Ryder Carroll; Lanruj este o aplicație independentă și nu are legătură cu metoda sau cu autorul ei.</p>
+    <nav aria-label="Subsol"><a href="documentatie.html">Documentație</a><a href="stiri.html">Știri</a><a href="despre.html">Despre</a><a href="contact.html">Contact</a><a href="confidentialitate.html">Confidențialitate</a><a href="https://github.com/ThinkRoot99/Lanruj">Codul sursă</a><a href="stiri.xml">RSS</a></nav>
+    <p class="sign">construit de Claude AI, testat de ThinkRoot</p>
+    <p class="legal"><span class="copyleft" role="img" aria-label="Copyleft">©</span> 2026 Lanruj. Lanruj este un program liber, sub licența GPL-3.0-or-later. Bullet Journal este o metodă creată de Ryder Carroll; Lanruj este o aplicație independentă și nu are legătură cu metoda sau cu autorul ei.</p>
   </div>
 </footer>
 

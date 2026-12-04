@@ -1,5 +1,5 @@
-// Lanruj - site: limba aleasă, bara de sus, apariția secțiunilor, zi/noapte, data de azi,
-// caietul care se scrie și capturile mari. Fără cookie-uri; în browser rămân doar limba și zi/noapte.
+// Lanruj - site: limba aleasă, zi/noapte, apariția știrilor și capturile mari.
+// Fără cookie-uri; în browser rămân doar limba și zi/noapte.
 (function () {
   var root = document.documentElement;
   root.classList.remove("no-js");
@@ -19,21 +19,12 @@
     location.replace(pageFor(saved));
     return;
   }
-  var pick = document.getElementById("lang");
-  if (pick) {
-    pick.value = here;
-    pick.addEventListener("change", function () {
-      try { localStorage.setItem(KEY, pick.value); } catch (e) {}
-      var to = pageFor(pick.value);
-      if (to) location.href = to + (pick.value === "en" ? "?lang=en" : "");
+  var other = document.querySelector("a.limba");
+  if (other) {
+    other.addEventListener("click", function () {
+      try { localStorage.setItem(KEY, other.getAttribute("hreflang")); } catch (e) {}
     });
   }
-
-  // Bara de sus primește o umbră după ce pagina e derulată.
-  var top = document.querySelector(".top");
-  function onScroll() { if (top) top.classList.toggle("scrolled", window.scrollY > 8); }
-  window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
 
   // Secțiunile apar ușor când ajung pe ecran.
   var items = document.querySelectorAll(".reveal");
@@ -52,20 +43,19 @@
   }
 
   var ro = root.lang === "ro";
-  var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   // ---- Zi / noapte: după sistem sau ales cu butonul; alegerea rămâne doar în browserul vizitatorului ----
   var THEME = "lanruj-tema";
   var darkSys = window.matchMedia("(prefers-color-scheme: dark)");
   function current() { return root.getAttribute("data-theme") || (darkSys.matches ? "dark" : "light"); }
   function syncPictures() {
-    // Capturile de noapte au <source media="(prefers-color-scheme: dark)">; le potrivim cu alegerea.
+    // Capturile de noapte au <source data-dark>; data-w e lățimea ecranului pentru care sunt făcute.
     var t = root.getAttribute("data-theme");
-    document.querySelectorAll('source[data-dark]').forEach(function (s) {
-      s.media = t === "dark" ? "all" : t === "light" ? "not all" : "(prefers-color-scheme: dark)";
+    document.querySelectorAll("source[data-dark]").forEach(function (s) {
+      var w = s.getAttribute("data-w");
+      s.media = t === "dark" ? (w || "all") : t === "light" ? "not all" : (w ? w + " and " : "") + "(prefers-color-scheme: dark)";
     });
   }
-  document.querySelectorAll('source[media="(prefers-color-scheme: dark)"]').forEach(function (s) { s.setAttribute("data-dark", ""); });
   syncPictures();
   var btn = document.querySelector(".theme");
   if (btn) {
@@ -81,78 +71,6 @@
       try { localStorage.setItem(THEME, next); } catch (e) {}
       syncPictures(); label();
     });
-  }
-
-  // ---- Data de azi, scrisă de mână, cu un salut după oră ----
-  var today = document.querySelector(".today");
-  if (today) {
-    var d = new Date(), h = d.getHours();
-    var hello = h >= 5 && h < 11 ? (ro ? "Bună dimineața!" : "Good morning!")
-              : h >= 11 && h < 18 ? (ro ? "Bună ziua!" : "Good afternoon!")
-              : (ro ? "Bună seara!" : "Good evening!");
-    var date = d.toLocaleDateString(ro ? "ro-RO" : "en-GB", { weekday: "long", day: "numeric", month: "long" });
-    today.innerHTML = "";
-    today.appendChild(document.createTextNode((ro ? "Azi e " : "Today is ") + date + "."));
-    var small = document.createElement("small");
-    small.textContent = hello + (ro ? " Pagina ta te așteaptă." : " Your page is waiting.");
-    today.appendChild(small);
-  }
-
-  // ---- Caietul care se scrie: scrii, bifezi, muți pe mâine ----
-  var book = document.querySelector(".notebook");
-  if (book) {
-    var list = book.querySelector("ol"), field = book.querySelector(".field");
-    var hint = field.textContent;
-    var steps = ro
-      ? [[".", "•", "Cumpără pâine"], ["o", "○", "10:00 Dentist"], ["-", "–", "Autobuzul a întârziat"], [".", "•", "Sună-l pe Andrei"]]
-      : [[".", "•", "Buy bread"], ["o", "○", "10:00 Dentist"], ["-", "–", "The bus was late"], [".", "•", "Call Andrei"]];
-    var tomorrow = ro ? "pe mâine" : "to tomorrow";
-    function line(sign, text) {
-      var li = document.createElement("li");
-      li.innerHTML = '<span class="sg"></span><span class="tx"></span><span class="tag"></span>';
-      li.querySelector(".sg").textContent = sign;
-      li.querySelector(".tx").textContent = text;
-      li.querySelector(".tag").textContent = "> " + tomorrow;
-      return li;
-    }
-    function finalState() {
-      list.innerHTML = "";
-      steps.forEach(function (s) { list.appendChild(line(s[1], s[2])); });
-      list.children[0].classList.add("done"); list.children[0].querySelector(".sg").textContent = "×";
-      list.children[3].classList.add("moved"); list.children[3].querySelector(".sg").textContent = ">";
-    }
-    if (calm) { finalState(); }
-    else {
-      var wait = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
-      var typeIn = async function (txt) {
-        field.classList.add("typing"); field.textContent = "";
-        var caret = document.createElement("span"); caret.className = "caret";
-        for (var i = 0; i < txt.length; i++) { field.textContent = txt.slice(0, i + 1); field.appendChild(caret); await wait(55 + Math.random() * 45); }
-        await wait(350);
-      };
-      var run = async function () {
-        for (;;) {
-          list.innerHTML = ""; field.textContent = hint; field.classList.remove("typing");
-          await wait(900);
-          for (var k = 0; k < steps.length; k++) {
-            await typeIn(steps[k][0] + " " + steps[k][2]);
-            list.appendChild(line(steps[k][1], steps[k][2]));
-            field.textContent = hint; field.classList.remove("typing");
-            await wait(500);
-          }
-          await wait(700);
-          var first = list.children[0]; first.querySelector(".sg").textContent = "×"; first.classList.add("done");
-          await wait(1300);
-          var last = list.children[3]; last.querySelector(".sg").textContent = ">"; last.classList.add("moved");
-          await wait(4200);
-        }
-      };
-      // Pornește abia când caietul ajunge pe ecran.
-      if ("IntersectionObserver" in window) {
-        var started = false;
-        new IntersectionObserver(function (en, obs) { if (en[0].isIntersecting && !started) { started = true; obs.disconnect(); run(); } }, { threshold: 0.3 }).observe(book);
-      } else { run(); }
-    }
   }
 
   // ---- Capturile, mari: clic pe una o deschide; săgeți între ele, Esc închide ----
@@ -171,7 +89,7 @@
       at = (i + shots.length) % shots.length;
       var img = shots[at];
       big.src = img.currentSrc || img.src;
-      big.src = big.src.replace(/-(640|960)\.webp$/, "-1280.webp");
+      big.src = big.src.replace(/-(640|960|mic)\.webp$/, "-1280.webp");
       big.alt = img.alt; cap.textContent = img.alt;
     }
     shots.forEach(function (img, i) {

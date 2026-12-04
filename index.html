@@ -29,235 +29,133 @@
 <script>try{var t=localStorage.getItem("lanruj-tema");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=51f2819d5f">
-<script src="assets/js/main.js?v=5428f053cd" defer></script>
+<link rel="stylesheet" href="assets/css/style.css?v=883cc16762">
+<script src="assets/js/main.js?v=b2bae038a2" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Lanruj", "operatingSystem": "Linux", "applicationCategory": "ProductivityApplication", "description": "Lanruj is an open-source bullet journal app for Linux, for taking notes and organising your time and routines. Your notes stay in Markdown files on your computer, with optional encryption.", "url": "https://lanruj.thinkopen.ro/", "image": "https://lanruj.thinkopen.ro/assets/img/og-en.jpg", "license": "https://www.gnu.org/licenses/gpl-3.0.html", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": ["en", "ro"]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="assets/img/lanruj.svg" alt="" width="34" height="34"> Lanruj</a>
-    <nav>
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="news.html">News</a>
-      <a href="docs.html">Docs</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
-    <button class="theme" type="button" aria-label="Light or dark"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
-    <label class="lang-pick">
-      <select id="lang" aria-label="Language">
-        <option value="en">English</option>
-        <option value="ro">Română</option>
-      </select>
-    </label>
+    <nav aria-label="Main"><a href="docs.html">Docs</a><a href="news.html">News</a></nav>
+    <a class="limba" href="lang/ro/index.html" hreflang="ro" lang="ro">Română</a>
+    <button class="theme" type="button" aria-label="Light or dark"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    <a class="button primary mic" href="#download">Download</a>
   </div>
 </header>
 
 <main id="main">
-
 <section class="hero">
   <div class="wrap">
-    <div class="reveal">
-      <p class="today"></p>
-      <h1>A <span class="ink">bullet journal<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 13 C 60 4, 140 18, 200 9 S 280 6, 297 11"/></svg></span> app for Linux</h1>
-      <p class="lead">Lanruj is an open-source bullet journal app for taking notes and organising your time and routines.</p>
-      <div class="actions">
-        <a class="button primary" href="#download">Download Lanruj</a>
-        <a class="button" href="#features">Take a look</a>
-      </div>
-      <ul class="badges">
-        <li>Free and open source</li>
-        <li>No account needed</li>
-        <li>Works offline</li>
-      </ul>
-    </div>
-    <div class="hero-shot reveal">
-      <figure class="shot">
-        <picture>
-          <source type="image/webp" srcset="assets/img/en/zi-noapte-640.webp 640w, assets/img/en/zi-noapte-960.webp 960w, assets/img/en/zi-noapte-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 720px" media="(prefers-color-scheme: dark)">
-          <img src="assets/img/en/zi-1280.webp" srcset="assets/img/en/zi-640.webp 640w, assets/img/en/zi-960.webp 960w, assets/img/en/zi-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 720px" width="1280" height="800" fetchpriority="high" decoding="async" alt="Lanruj showing yesterday and today side by side, with tasks, events, notes, colours and pictures">
-        </picture>
-      </figure>
-      <p class="note" aria-hidden="true">yesterday and today, side by side<svg viewBox="0 0 70 50"><path d="M4 46 C 20 30, 34 18, 62 8 M50 6 L63 8 L56 19"/></svg></p>
+    <h1>Your days deserve<br>a good notebook</h1>
+    <p class="lead">Lanruj is a bullet journal app for Linux. Write your day in a few lines, then choose each evening what is worth carrying forward.</p>
+    <a class="button primary" href="#download">Download Lanruj</a>
+    <p class="sure">Free and open source. No account.</p>
+    <div class="fereastra"><picture><source data-w="(max-width: 620px)" media="(max-width: 620px) and (prefers-color-scheme: dark)" data-dark srcset="assets/img/en/acasa-telefon-noapte.webp"><source media="(max-width: 620px)" srcset="assets/img/en/acasa-telefon.webp"><source data-w="(max-width: 900px)" media="(max-width: 900px) and (prefers-color-scheme: dark)" data-dark srcset="assets/img/en/acasa-tableta-noapte.webp"><source media="(max-width: 900px)" srcset="assets/img/en/acasa-tableta.webp"><source data-dark media="(prefers-color-scheme: dark)" srcset="assets/img/en/acasa-aplicatia-mica-noapte.webp 1180w, assets/img/en/acasa-aplicatia-noapte.webp 2360w" sizes="1080px"><img src="assets/img/en/acasa-aplicatia.webp" srcset="assets/img/en/acasa-aplicatia-mica.webp 1180w, assets/img/en/acasa-aplicatia.webp 2360w" sizes="1080px" width="2360" height="1440" fetchpriority="high" decoding="async" alt="Lanruj with the journal open at today, like a notebook"></picture></div>
+  </div>
+</section>
+
+<section class="zi" id="features">
+  <div class="wrap">
+    <h2>Start the day with a line and end it with a clear mind</h2>
+    <div class="momente">
+      <article class="moment">
+        <p class="cand">In the morning</p>
+        <h3>Write down what matters today</h3>
+        <p>Tasks, events and thoughts, one line each.</p>
+        <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="assets/img/en/acasa-dimineata-noapte.webp"><img src="assets/img/en/acasa-dimineata.webp" width="836" height="1000" loading="lazy" decoding="async" alt="The day page, with tasks, events and a picture"></picture>
+      </article>
+      <article class="moment">
+        <p class="cand">In the evening</p>
+        <h3>Decide what carries over</h3>
+        <p>Lanruj shows you the unfinished tasks one by one. Move them to tomorrow, schedule them or let them go.</p>
+        <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="assets/img/en/acasa-seara-noapte.webp"><img src="assets/img/en/acasa-seara.webp" width="834" height="1010" loading="lazy" decoding="async" alt="Migration: for each task left, choose Tomorrow, Schedule, Drop or Keep"></picture>
+      </article>
+      <article class="moment">
+        <p class="cand">Before bed</p>
+        <h3>Tell the story of your day</h3>
+        <p>The journal gives you a whole page for everything that does not fit on one line.</p>
+        <picture><source data-w="(max-width: 620px)" media="(max-width: 620px) and (prefers-color-scheme: dark)" data-dark srcset="assets/img/en/acasa-jurnal-mic-noapte.webp"><source media="(max-width: 620px)" srcset="assets/img/en/acasa-jurnal-mic.webp"><source data-dark media="(prefers-color-scheme: dark)" srcset="assets/img/en/acasa-jurnal-noapte.webp"><img src="assets/img/en/acasa-jurnal.webp" width="1336" height="1120" loading="lazy" decoding="async" alt="A journal page with a handwritten title, times and highlighted text"></picture>
+      </article>
+      <article class="moment">
+        <p class="cand">At the end of the month</p>
+        <h3>See how it adds up</h3>
+        <p>Water, books, sport, sleep: track whatever you like.</p>
+        <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="assets/img/en/acasa-luna-noapte.webp"><img src="assets/img/en/acasa-luna.webp" width="836" height="1000" loading="lazy" decoding="async" alt="Monthly totals for each tracked activity"></picture>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="demo" aria-labelledby="demo-title">
+<section class="al-tau">
   <div class="wrap">
-    <div class="demo-text reveal">
-      <p class="eyebrow">The method, in a few seconds</p>
-      <h2 id="demo-title">Write it down, tick it off, move it on</h2>
-      <p>You write short lines in the field at the bottom of the page. The first sign tells Lanruj what kind of line it is. When a task is done, you tick it; in the evening, what is left moves on to tomorrow.</p>
-      <ul class="legend">
-        <li><b>•</b> a task</li>
-        <li><b>○</b> an event</li>
-        <li><b>–</b> a note</li>
-        <li><b>×</b> done</li>
-        <li><b>&gt;</b> moved on</li>
-      </ul>
+    <div>
+      <h2>Your journal stays with you</h2>
+      <p>Everything you write stays on your computer, in simple files you can still open ten years from now. Turn on encryption and only you can read them.</p>
     </div>
-    <div class="notebook reveal" role="img" aria-label="An animated notebook page: tasks, an event and a note are written, one task is ticked off and another moves to tomorrow">
-      <h3>Today</h3>
-      <ol></ol>
-      <div class="field">Write here: . task, o event, - note</div>
-    </div>
+<pre class="file" tabindex="0" role="region" aria-label="Example of a journal file"><i>2026/11/2026-11-21.md</i>
+
+<b># Saturday, 21 November 2026</b>
+
+- o 11:00 Farmers' market with mum
+- [ ] Wash the car
+- [x] Buy the train tickets
+- [&gt;] Fix the kitchen shelf
+
+<i>Day: 4/5</i></pre>
   </div>
 </section>
 
-<section id="features">
+<section class="doua">
   <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">Features</p>
-      <h2>Everything a paper journal does, and a little more</h2>
-      <p>Lanruj follows the bullet journal method: quick lines for tasks, events and notes, collections for the bigger things, and a moment every evening to decide what really matters.</p>
+    <div>
+      <h2>Made to suit you</h2>
+      <p>Find out more in the <a href="docs.html">docs</a>.</p>
     </div>
-
-    <article class="feature reveal">
-      <div class="feature-text">
-        <h3>Day, week, month and future log</h3>
-        <p>The week page shows your plan next to each day of the week. The month page holds the calendar and the month's tasks. The future log keeps what's coming later, and at the start of each month its entries move into place on their own.</p>
-      </div>
-      <figure class="shot"><img src="assets/img/en/saptamana-1280.webp" srcset="assets/img/en/saptamana-640.webp 640w, assets/img/en/saptamana-960.webp 960w, assets/img/en/saptamana-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 720px" width="1280" height="800" loading="lazy" decoding="async" alt="The week page: the week plan on the left, each day of the week on the right"></figure>
-    </article>
-
-    <article class="feature flip reveal">
-      <div class="feature-text">
-        <h3>Index, tags and search</h3>
-        <p>Bigger things, such as a trip or a project, get a line in the index and a page of their own, which also appears on the days they cover. Tags group your days automatically, and search finds anything, with or without accents.</p>
-      </div>
-      <figure class="shot"><img src="assets/img/en/index-1280.webp" srcset="assets/img/en/index-640.webp 640w, assets/img/en/index-960.webp 960w, assets/img/en/index-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 720px" width="1280" height="800" loading="lazy" decoding="async" alt="The index with a trip and a project, and the automatic list of months and tags"></figure>
-    </article>
-
-    <article class="feature reveal">
-      <div class="feature-text">
-        <h3>Migration, the heart of the method</h3>
-        <p>In the evening, Lanruj takes you through your unfinished tasks one by one: move a task to today, schedule it for another day or month, drop it or leave it as it is. A task postponed several times gets a gentle question: is it still worth it?</p>
-        <div class="mini" aria-hidden="true">
-          <div class="page">
-            <div class="label">Yesterday</div>
-            <ul>
-              <li><span class="s">×</span><span>Call grandma</span></li>
-              <li class="moving"><span class="s"></span><span>Fix the shelf</span></li>
-            </ul>
-          </div>
-          <div class="page">
-            <div class="label">Today</div>
-            <ul>
-              <li><span class="s">○</span><span>11:00 Market</span></li>
-              <li class="arrived"><span class="s">•</span><span>Fix the shelf</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <figure class="shot"><img src="assets/img/en/migrare-1280.webp" srcset="assets/img/en/migrare-640.webp 640w, assets/img/en/migrare-960.webp 960w, assets/img/en/migrare-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 720px" width="1280" height="800" loading="lazy" decoding="async" alt="The migration panel offering Tomorrow, Schedule, Drop and Keep for an unfinished task"></figure>
-    </article>
-
-        <article class="feature flip reveal">
-      <div class="feature-text">
-        <h3>A journal for writing at length</h3>
-        <p>Besides the quick lines of the bullet journal, every day has a notebook page for what happened and what you think. Give any line its own font and size, add headings and subheadings, lists and colours, start each entry with the time, and link a word or a whole paragraph to a task, an event or a note. The entry you linked shows a small sign that leads back to the journal.</p>
-      </div>
-      <figure class="shot"><img src="assets/img/en/jurnal-1280.webp" srcset="assets/img/en/jurnal-640.webp 640w, assets/img/en/jurnal-960.webp 960w, assets/img/en/jurnal-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 720px" width="1280" height="800" loading="lazy" decoding="async" alt="The journal page: a heading in a handwriting font, entries with their time, bold and highlighted text, a list and a link to an entry"></figure>
-    </article>
-
-    <article class="feature reveal">
-      <div class="feature-text">
-        <h3>Tracking, month by month</h3>
-        <p>Keep an eye on what you do every day: your own activities (ticked, counted or timed), grouped in tabs, how long you slept, with the total and a chart of the month, and your work days, with overtime and notes. Each month also prints on A4 sheets, ready to fill in by hand.</p>
-      </div>
-      <figure class="shot"><img src="assets/img/en/monitorizare-1280.webp" srcset="assets/img/en/monitorizare-640.webp 640w, assets/img/en/monitorizare-960.webp 960w, assets/img/en/monitorizare-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 720px" width="1280" height="800" loading="lazy" decoding="async" alt="Tracking: a table of daily activities on the left and, on the right, how often each one was done this month"></figure>
-    </article>
-
-    <ul class="cards">
-      <li class="reveal"><span class="ic">✦</span><h3>Notes on the notebook</h3><p>Ideas jotted down in a hurry, like small slips of paper stuck on the notebook. They stay on every page until you delete them or move them where they belong.</p></li>
-      <li class="reveal"><span class="ic">⌕</span><h3>Search everywhere</h3><p>Search the pages, the journal, the notes, Tracking and the Index. Capitals and accents don't matter; a phrase in quotes is found exactly, and a word with a minus in front is left out.</p></li>
-      <li class="reveal"><span class="ic">Aa</span><h3>Fonts and a gentle start</h3><p>Seven fonts built into the app, from handwriting to typewriter, and a first start in three steps: language, then paper and font, then encryption if you want it.</p></li>
-      <li class="reveal"><span class="ic">⛶</span><h3>Only the pages</h3><p>Full screen keeps only the notebook pages, without the sidebar, the header or the window borders, so nothing distracts you while you write.</p></li>
-      <li class="reveal"><span class="ic">✎</span><h3>Colours, links and pictures</h3><p>Coloured text and highlighting, links that open with a single click, and pictures under an entry or in a gallery.</p></li>
-      <li class="reveal"><span class="ic">⎙</span><h3>PDF, print and zip</h3><p>Export a page exactly as it looks, several days at once, or the whole journal as an archive, password-protected if you wish.</p></li>
-      <li class="reveal"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><h3>Lock and encryption</h3><p>Lock the app with a password or a 4-digit PIN, and it locks itself when the screen locks. Every file can also be encrypted, with a recovery key just in case.</p></li>
-      <li class="reveal"><span class="ic">⌨</span><h3>Built for the keyboard</h3><p>Every action has a keyboard shortcut, and there is an optional Vim-style key scheme: j, k, x, dd and more.</p></li>
-      <li class="reveal"><span class="ic">◌</span><h3>Your paper</h3><p>Dotted, squared, lined or blank paper, five paper colours, a dark mode and the text size that suits you.</p></li>
-      <li class="reveal"><span class="ic">↻</span><h3>Automatic backups</h3><p>Once a day or once a week, the whole journal is saved as a zip archive in a folder of your choice, and the oldest copies are removed.</p></li>
-      <li class="reveal"><span class="ic">◎</span><h3>In your language</h3><p>The app speaks English and Romanian: choose your language at the first start and change it any time.</p></li>
-      <li class="reveal"><span class="ic">☁</span><h3>No account, no cloud</h3><p>Lanruj works offline and never sends your notes anywhere. Nothing is collected, nothing is tracked.</p></li>
+    <ul class="lista">
+      <li>Dotted, squared or lined paper</li>
+      <li>Seven fonts, two of them handwritten</li>
+      <li>Search across your whole journal</li>
+      <li>Pages for the week and the month</li>
+      <li>Password or PIN</li>
+      <li>Automatic backups</li>
+      <li>Printing and PDF</li>
+      <li>Keyboard shortcuts</li>
     </ul>
   </div>
 </section>
 
-<section id="yours" class="yours">
+<section class="doua faq" id="faq">
   <div class="wrap">
-    <div class="reveal">
-      <p class="eyebrow">Your notes</p>
-      <h2>Your journal stays with you</h2>
-      <p>The app is open source and your notes are saved in Markdown, so they will always be yours. Sync them between your computers with Syncthing and have them at hand everywhere. Turn on encryption, and nobody but you can read them.</p>
-    </div>
-<pre class="file reveal" aria-label="An example day file"><span class="name">2026/11/2026-11-21.md</span>
-<span class="h"># Saturday, 21 November 2026</span>
-
-- o 11:00 Farmers' market with mum
-- [ ] Wash the car
-- [ ] <span class="k">!</span> Try grandma's ==apple pie recipe==
-- [x] Book the train tickets
-- [&gt;] Fix the kitchen shelf ^sh01
-  - the screws are in the drawer
-
-<span class="m">Tags: home</span>
-<span class="m">Day: 4/5</span></pre>
-  </div>
-</section>
-
-<section id="faq" class="faq">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">Questions</p>
-      <h2>Frequently asked questions</h2>
-    </div>
-    <div class="reveal">
+    <h2>Questions</h2>
+    <div>
       <details>
         <summary>Is Lanruj free?</summary>
         <p>Yes. Lanruj is free and open source, released under the GPL-3.0-or-later licence. There are no ads, no subscriptions and no paid features.</p>
-      </details>
-      <details>
-        <summary>Where are my notes stored?</summary>
-        <p>In a folder on your computer, as Markdown files: one file per day, plus files for the weeks, the months, the future log, the index, the journal and Tracking. Pictures sit next to the day they belong to.</p>
       </details>
       <details>
         <summary>Can I use it on more than one computer?</summary>
         <p>Yes. Share the journal folder between your computers with Syncthing, and only the files that changed are sent.</p>
       </details>
       <details>
-        <summary>Can I open my notes with other apps?</summary>
-        <p>Yes, as long as encryption is off. The files are plain Markdown, so you can read them in Obsidian, Typora or any text editor.</p>
-      </details>
-      <details>
         <summary>What happens if I forget my password?</summary>
         <p>When you turn on encryption, Lanruj gives you a recovery key. With it you can open your journal and choose a new password. Without the password and the recovery key, nobody can read the journal, not even you.</p>
-      </details>
-      <details>
-        <summary>Which Linux distributions does it run on?</summary>
-        <p>Lanruj comes as an AppImage and as a Flatpak, which run on Debian 13, Ubuntu 24.04, Linux Mint 22 or newer, Fedora, openSUSE, Arch and other recent distributions. The <a href="docs.html#install">docs</a> show how to install either of them.</p>
       </details>
     </div>
   </div>
 </section>
 
-<section id="download" class="cta">
-  <div class="wrap reveal">
+<section class="final" id="download">
+  <div class="wrap">
     <img src="assets/img/lanruj.svg" alt="" width="88" height="88">
-    <h2>Download Lanruj</h2>
-    <p>Lanruj runs on Debian 13, Ubuntu 24.04, Linux Mint 22 or newer, Fedora, openSUSE, Arch and other recent distributions. Pick the AppImage, a single file you just run, or the Flatpak; the <a href="docs.html#install">docs</a> explain both.</p>
-    <div class="actions">
+    <h2>Start with today</h2>
+    <p>It works on Debian 13, Ubuntu 24.04, Linux Mint 22 or newer, Fedora, openSUSE, Arch and other recent distributions.</p>
+    <div class="butoane">
+      <a class="button primary" href="https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref">Install with Flatpak</a>
       <a class="button primary" href="https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.2/Lanruj-0.6.2-x86_64.AppImage">Download the AppImage</a>
-      <a class="button" href="https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref">Install with Flatpak</a>
-      <a class="button" href="https://github.com/ThinkRoot99/Lanruj">View the source code</a>
     </div>
-    <p class="trust">Free and open source · No account needed · Works offline</p>
+    <p class="sure">The steps for each are in the <a href="docs.html#install">docs</a>.</p>
   </div>
 </section>
 
@@ -265,35 +163,9 @@
 
 <footer>
   <div class="wrap">
-    <div class="cols">
-      <div>
-        <a class="brand" href="index.html"><img src="assets/img/lanruj.svg" alt="" width="28" height="28"> Lanruj</a>
-        <p>A bullet journal app for Linux.</p>
-        <p class="sign">built by Claude AI, tested by ThinkRoot</p>
-      </div>
-      <div>
-        <h4>App</h4>
-        <ul>
-          <li><a href="index.html#features">Features</a></li>
-          <li><a href="index.html#faq">Questions</a></li>
-          <li><a href="index.html#download">Download</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Project</h4>
-        <ul>
-          <li><a href="news.html">News</a></li>
-          <li><a href="docs.html">Docs</a></li>
-          <li><a href="keyboard-shortcuts.html">Keyboard shortcuts</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="privacy.html">Privacy policy</a></li>
-          <li><a href="news.xml">RSS</a></li>
-        </ul>
-      </div>
-    </div>
-    <p class="legal copy"><span class="copyleft" role="img" aria-label="Copyleft">©</span> 2026 Lanruj</p>
-    <p class="legal">Lanruj is free software, released under the GPL-3.0-or-later licence. Bullet Journal is a method created by Ryder Carroll; Lanruj is an independent app and is not affiliated with it or its creator.</p>
+    <nav aria-label="Footer"><a href="docs.html">Docs</a><a href="news.html">News</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="https://github.com/ThinkRoot99/Lanruj">Source code</a><a href="news.xml">RSS</a></nav>
+    <p class="sign">built by Claude AI, tested by ThinkRoot</p>
+    <p class="legal"><span class="copyleft" role="img" aria-label="Copyleft">©</span> 2026 Lanruj. Lanruj is free software, released under the GPL-3.0-or-later licence. Bullet Journal is a method created by Ryder Carroll; Lanruj is an independent app and is not affiliated with it or its creator.</p>
   </div>
 </footer>
 

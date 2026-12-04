@@ -29,29 +29,18 @@
 <script>try{var t=localStorage.getItem("lanruj-tema");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=51f2819d5f">
-<script src="assets/js/main.js?v=5428f053cd" defer></script>
+<link rel="stylesheet" href="assets/css/style.css?v=883cc16762">
+<script src="assets/js/main.js?v=b2bae038a2" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="assets/img/lanruj.svg" alt="" width="34" height="34"> Lanruj</a>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="news.html">News</a>
-      <a href="docs.html">Docs</a>
-      <a href="about.html" aria-current="page">About</a>
-      <a href="contact.html">Contact</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
-    <button class="theme" type="button" aria-label="Light or dark"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
-    <label class="lang-pick">
-      <select id="lang" aria-label="Language">
-        <option value="en">English</option>
-        <option value="ro">Română</option>
-      </select>
-    </label>
+    <nav aria-label="Main"><a href="docs.html">Docs</a><a href="news.html">News</a></nav>
+    <a class="limba" href="lang/ro/despre.html" hreflang="ro" lang="ro">Română</a>
+    <button class="theme" type="button" aria-label="Light or dark"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    <a class="button primary mic" href="index.html#download">Download</a>
   </div>
 </header>
 
@@ -82,35 +71,9 @@
 
 <footer>
   <div class="wrap">
-    <div class="cols">
-      <div>
-        <a class="brand" href="index.html"><img src="assets/img/lanruj.svg" alt="" width="28" height="28"> Lanruj</a>
-        <p>A bullet journal app for Linux.</p>
-        <p class="sign">built by Claude AI, tested by ThinkRoot</p>
-      </div>
-      <div>
-        <h4>App</h4>
-        <ul>
-          <li><a href="index.html#features">Features</a></li>
-          <li><a href="index.html#faq">Questions</a></li>
-          <li><a href="index.html#download">Download</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Project</h4>
-        <ul>
-          <li><a href="news.html">News</a></li>
-          <li><a href="docs.html">Docs</a></li>
-          <li><a href="keyboard-shortcuts.html">Keyboard shortcuts</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="privacy.html">Privacy policy</a></li>
-          <li><a href="news.xml">RSS</a></li>
-        </ul>
-      </div>
-    </div>
-    <p class="legal copy"><span class="copyleft" role="img" aria-label="Copyleft">©</span> 2026 Lanruj</p>
-    <p class="legal">Lanruj is free software, released under the GPL-3.0-or-later licence. Bullet Journal is a method created by Ryder Carroll; Lanruj is an independent app and is not affiliated with it or its creator.</p>
+    <nav aria-label="Footer"><a href="docs.html">Docs</a><a href="news.html">News</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="https://github.com/ThinkRoot99/Lanruj">Source code</a><a href="news.xml">RSS</a></nav>
+    <p class="sign">built by Claude AI, tested by ThinkRoot</p>
+    <p class="legal"><span class="copyleft" role="img" aria-label="Copyleft">©</span> 2026 Lanruj. Lanruj is free software, released under the GPL-3.0-or-later licence. Bullet Journal is a method created by Ryder Carroll; Lanruj is an independent app and is not affiliated with it or its creator.</p>
   </div>
 </footer>
 

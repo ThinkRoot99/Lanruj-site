@@ -29,235 +29,133 @@
 <script>try{var t=localStorage.getItem("lanruj-tema");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="preload" href="../../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/style.css?v=51f2819d5f">
-<script src="../../assets/js/main.js?v=5428f053cd" defer></script>
+<link rel="stylesheet" href="../../assets/css/style.css?v=883cc16762">
+<script src="../../assets/js/main.js?v=b2bae038a2" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Lanruj", "operatingSystem": "Linux", "applicationCategory": "ProductivityApplication", "description": "Lanruj este o aplicație open source de tip „bullet journal” pentru Linux, pentru notițe și pentru organizarea timpului și a rutinelor. Notițele rămân în fișiere Markdown pe calculatorul tău, cu criptare opțională.", "url": "https://lanruj.thinkopen.ro/lang/ro/", "image": "https://lanruj.thinkopen.ro/assets/img/og-ro.jpg", "license": "https://www.gnu.org/licenses/gpl-3.0.html", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": ["en", "ro"]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Sari la conținut</a>
-
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="../../assets/img/lanruj.svg" alt="" width="34" height="34"> Lanruj</a>
-    <nav>
-      <a href="index.html" aria-current="page">Acasă</a>
-      <a href="stiri.html">Știri</a>
-      <a href="documentatie.html">Documentație</a>
-      <a href="despre.html">Despre</a>
-      <a href="contact.html">Contact</a>
-      <a href="confidentialitate.html">Confidențialitate</a>
-    </nav>
-    <button class="theme" type="button" aria-label="Zi sau noapte"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
-    <label class="lang-pick">
-      <select id="lang" aria-label="Limba">
-        <option value="en">English</option>
-        <option value="ro">Română</option>
-      </select>
-    </label>
+    <nav aria-label="Principal"><a href="documentatie.html">Documentație</a><a href="stiri.html">Știri</a></nav>
+    <a class="limba" href="../../index.html?lang=en" hreflang="en" lang="en">English</a>
+    <button class="theme" type="button" aria-label="Zi sau noapte"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    <a class="button primary mic" href="#descarca">Descarcă</a>
   </div>
 </header>
 
 <main id="main">
-
 <section class="hero">
   <div class="wrap">
-    <div class="reveal">
-      <p class="today"></p>
-      <h1>Jurnal de tip <span class="ink">„bullet journal”<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 13 C 60 4, 140 18, 200 9 S 280 6, 297 11"/></svg></span> pentru Linux</h1>
-      <p class="lead">Lanruj este o aplicație open source de tip „bullet journal”, pentru notițe și pentru organizarea timpului și a rutinelor.</p>
-      <div class="actions">
-        <a class="button primary" href="#descarca">Descarcă Lanruj</a>
-        <a class="button" href="#caracteristici">Aruncă o privire</a>
-      </div>
-      <ul class="badges">
-        <li>Liber și open source</li>
-        <li>Fără cont</li>
-        <li>Funcționează și fără internet</li>
-      </ul>
-    </div>
-    <div class="hero-shot reveal">
-      <figure class="shot">
-        <picture>
-          <source type="image/webp" srcset="../../assets/img/ro/zi-noapte-640.webp 640w, ../../assets/img/ro/zi-noapte-960.webp 960w, ../../assets/img/ro/zi-noapte-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 720px" media="(prefers-color-scheme: dark)">
-          <img src="../../assets/img/ro/zi-1280.webp" srcset="../../assets/img/ro/zi-640.webp 640w, ../../assets/img/ro/zi-960.webp 960w, ../../assets/img/ro/zi-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 720px" width="1280" height="800" fetchpriority="high" decoding="async" alt="Lanruj cu ziua de ieri și cea de azi alăturate, cu sarcini, evenimente, notițe, culori și poze">
-        </picture>
-      </figure>
-      <p class="note" aria-hidden="true">ieri și azi, alături<svg viewBox="0 0 70 50"><path d="M4 46 C 20 30, 34 18, 62 8 M50 6 L63 8 L56 19"/></svg></p>
+    <h1>Zilele tale merită<br>un caiet bun</h1>
+    <p class="lead">Lanruj este un jurnal de tip „bullet journal” pentru Linux. Îți notezi ziua în câteva rânduri, iar seara alegi ce merită dus mai departe.</p>
+    <a class="button primary" href="#descarca">Descarcă Lanruj</a>
+    <p class="sure">Gratuit și open source. Fără cont.</p>
+    <div class="fereastra"><picture><source data-w="(max-width: 620px)" media="(max-width: 620px) and (prefers-color-scheme: dark)" data-dark srcset="../../assets/img/ro/acasa-telefon-noapte.webp"><source media="(max-width: 620px)" srcset="../../assets/img/ro/acasa-telefon.webp"><source data-w="(max-width: 900px)" media="(max-width: 900px) and (prefers-color-scheme: dark)" data-dark srcset="../../assets/img/ro/acasa-tableta-noapte.webp"><source media="(max-width: 900px)" srcset="../../assets/img/ro/acasa-tableta.webp"><source data-dark media="(prefers-color-scheme: dark)" srcset="../../assets/img/ro/acasa-aplicatia-mica-noapte.webp 1180w, ../../assets/img/ro/acasa-aplicatia-noapte.webp 2360w" sizes="1080px"><img src="../../assets/img/ro/acasa-aplicatia.webp" srcset="../../assets/img/ro/acasa-aplicatia-mica.webp 1180w, ../../assets/img/ro/acasa-aplicatia.webp 2360w" sizes="1080px" width="2360" height="1440" fetchpriority="high" decoding="async" alt="Lanruj, cu jurnalul deschis la ziua de azi, ca un caiet"></picture></div>
+  </div>
+</section>
+
+<section class="zi" id="caracteristici">
+  <div class="wrap">
+    <h2>O zi cu Lanruj începe cu un rând și se încheie cu mintea liberă</h2>
+    <div class="momente">
+      <article class="moment">
+        <p class="cand">Dimineața</p>
+        <h3>Scrii ce contează azi</h3>
+        <p>Sarcini, întâlniri și gânduri, fiecare pe rândul ei.</p>
+        <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="../../assets/img/ro/acasa-dimineata-noapte.webp"><img src="../../assets/img/ro/acasa-dimineata.webp" width="836" height="1000" loading="lazy" decoding="async" alt="Pagina zilei, cu sarcini, evenimente și o poză"></picture>
+      </article>
+      <article class="moment">
+        <p class="cand">Seara</p>
+        <h3>Hotărăști ce merge mai departe</h3>
+        <p>Lanruj îți arată pe rând sarcinile neterminate. Le muți pe mâine, le programezi sau renunți la ele.</p>
+        <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="../../assets/img/ro/acasa-seara-noapte.webp"><img src="../../assets/img/ro/acasa-seara.webp" width="834" height="1010" loading="lazy" decoding="async" alt="Migrarea: pentru fiecare sarcină rămasă alegi Mâine, Programează, Renunț sau O las"></picture>
+      </article>
+      <article class="moment">
+        <p class="cand">Înainte de culcare</p>
+        <h3>Povestești ziua pe îndelete</h3>
+        <p>Jurnalul îți dă o pagină întreagă pentru tot ce nu încape într-un rând.</p>
+        <picture><source data-w="(max-width: 620px)" media="(max-width: 620px) and (prefers-color-scheme: dark)" data-dark srcset="../../assets/img/ro/acasa-jurnal-mic-noapte.webp"><source media="(max-width: 620px)" srcset="../../assets/img/ro/acasa-jurnal-mic.webp"><source data-dark media="(prefers-color-scheme: dark)" srcset="../../assets/img/ro/acasa-jurnal-noapte.webp"><img src="../../assets/img/ro/acasa-jurnal.webp" width="1336" height="1120" loading="lazy" decoding="async" alt="O pagină de jurnal, cu titlu scris de mână, ore și text evidențiat"></picture>
+      </article>
+      <article class="moment">
+        <p class="cand">La sfârșitul lunii</p>
+        <h3>Vezi cât ai adunat</h3>
+        <p>Apă, cărți, sport, somn: urmărești ce vrei tu.</p>
+        <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="../../assets/img/ro/acasa-luna-noapte.webp"><img src="../../assets/img/ro/acasa-luna.webp" width="836" height="1000" loading="lazy" decoding="async" alt="Totalurile lunii pentru fiecare activitate urmărită"></picture>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="demo" aria-labelledby="demo-title">
+<section class="al-tau">
   <div class="wrap">
-    <div class="demo-text reveal">
-      <p class="eyebrow">Metoda, în câteva secunde</p>
-      <h2 id="demo-title">Scrii, bifezi, muți mai departe</h2>
-      <p>Scrii rânduri scurte în câmpul din josul paginii. Primul semn îi spune lui Lanruj ce fel de rând este. Când o sarcină e gata, o bifezi; seara, ce a rămas trece pe mâine.</p>
-      <ul class="legend">
-        <li><b>•</b> o sarcină</li>
-        <li><b>○</b> un eveniment</li>
-        <li><b>–</b> o notiță</li>
-        <li><b>×</b> făcută</li>
-        <li><b>&gt;</b> mutată</li>
-      </ul>
+    <div>
+      <h2>Jurnalul rămâne la tine</h2>
+      <p>Tot ce scrii stă pe calculatorul tău, în fișiere simple, pe care le poți deschide și peste zece ani. Dacă pornești criptarea, le poți citi doar tu.</p>
     </div>
-    <div class="notebook reveal" role="img" aria-label="O pagină de caiet animată: se scriu sarcini, un eveniment și o notiță, o sarcină e bifată, iar alta trece pe mâine">
-      <h3>Azi</h3>
-      <ol></ol>
-      <div class="field">Scrie aici: . sarcină, o eveniment, - notiță</div>
-    </div>
+<pre class="file" tabindex="0" role="region" aria-label="Exemplu de fișier din jurnal"><i>2026/11/2026-11-21.md</i>
+
+<b># Sâmbătă, 21 noiembrie 2026</b>
+
+- o 11:00 Piața cu mama
+- [ ] Spală mașina
+- [x] Cumpără biletele de tren
+- [&gt;] Repară raftul din bucătărie
+
+<i>Ziua: 4/5</i></pre>
   </div>
 </section>
 
-<section id="caracteristici">
+<section class="doua">
   <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">Caracteristici</p>
-      <h2>Tot ce face un jurnal pe hârtie și puțin mai mult</h2>
-      <p>Lanruj urmează metoda „bullet journal”: rânduri scurte pentru sarcini, evenimente și notițe, pagini separate pentru lucrurile mai mari și un moment, în fiecare seară, în care hotărăști ce contează cu adevărat.</p>
+    <div>
+      <h2>Făcut după felul tău</h2>
+      <p>Află mai multe din <a href="documentatie.html">documentație</a>.</p>
     </div>
-
-    <article class="feature reveal">
-      <div class="feature-text">
-        <h3>Ziua, săptămâna, luna și Planurile</h3>
-        <p>Pagina săptămânii îți arată planul alături de fiecare zi a săptămânii. Pagina lunii cuprinde calendarul și sarcinile lunii. În Planuri notezi ce urmează mai târziu, iar la începutul fiecărei luni intrările se mută singure la locul lor.</p>
-      </div>
-      <figure class="shot"><img src="../../assets/img/ro/saptamana-1280.webp" srcset="../../assets/img/ro/saptamana-640.webp 640w, ../../assets/img/ro/saptamana-960.webp 960w, ../../assets/img/ro/saptamana-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 720px" width="1280" height="800" loading="lazy" decoding="async" alt="Pagina săptămânii: planul săptămânii în stânga, fiecare zi a săptămânii în dreapta"></figure>
-    </article>
-
-    <article class="feature flip reveal">
-      <div class="feature-text">
-        <h3>Index, etichete și căutare</h3>
-        <p>Lucrurile mai mari, cum ar fi o călătorie sau un proiect, primesc un rând în Index și o pagină a lor, care apare și în zilele la care se referă. Etichetele grupează automat zilele, iar căutarea găsește orice, cu sau fără diacritice.</p>
-      </div>
-      <figure class="shot"><img src="../../assets/img/ro/index-1280.webp" srcset="../../assets/img/ro/index-640.webp 640w, ../../assets/img/ro/index-960.webp 960w, ../../assets/img/ro/index-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 720px" width="1280" height="800" loading="lazy" decoding="async" alt="Indexul cu o călătorie și un proiect, plus lista automată a lunilor și a etichetelor"></figure>
-    </article>
-
-    <article class="feature reveal">
-      <div class="feature-text">
-        <h3>Migrarea, inima metodei</h3>
-        <p>Seara, Lanruj îți arată una câte una sarcinile neterminate. Pe fiecare o poți muta pe ziua de azi, o poți programa pentru altă zi sau lună, poți renunța la ea sau o poți lăsa cum este. Pentru o sarcină amânată de mai multe ori, Lanruj te întreabă: mai merită?</p>
-        <div class="mini" aria-hidden="true">
-          <div class="page">
-            <div class="label">Ieri</div>
-            <ul>
-              <li><span class="s">×</span><span>Sună-o pe bunica</span></li>
-              <li class="moving"><span class="s"></span><span>Repară raftul</span></li>
-            </ul>
-          </div>
-          <div class="page">
-            <div class="label">Azi</div>
-            <ul>
-              <li><span class="s">○</span><span>11:00 Piața</span></li>
-              <li class="arrived"><span class="s">•</span><span>Repară raftul</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <figure class="shot"><img src="../../assets/img/ro/migrare-1280.webp" srcset="../../assets/img/ro/migrare-640.webp 640w, ../../assets/img/ro/migrare-960.webp 960w, ../../assets/img/ro/migrare-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 720px" width="1280" height="800" loading="lazy" decoding="async" alt="Fereastra de migrare, cu variantele Mâine, Programează, Renunț și O las pentru o sarcină neterminată"></figure>
-    </article>
-
-        <article class="feature flip reveal">
-      <div class="feature-text">
-        <h3>Un jurnal în care scrii pe larg</h3>
-        <p>Pe lângă rândurile scurte ale metodei, fiecare zi are o pagină de caiet pentru ce ai trăit și ce gândești. Fiecare rând poate avea fontul și mărimea lui; pui titluri și subtitluri, liste și culori, începi fiecare scriere cu ora ei și legi un cuvânt sau un paragraf întreg de o sarcină, un eveniment sau o notiță. Rândul legat primește un semn mic, care te duce înapoi în jurnal.</p>
-      </div>
-      <figure class="shot"><img src="../../assets/img/ro/jurnal-1280.webp" srcset="../../assets/img/ro/jurnal-640.webp 640w, ../../assets/img/ro/jurnal-960.webp 960w, ../../assets/img/ro/jurnal-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 720px" width="1280" height="800" loading="lazy" decoding="async" alt="Pagina jurnalului: un titlu scris de mână, scrieri cu ora lor, text îngroșat și evidențiat, o listă și o legătură spre un rând"></figure>
-    </article>
-
-    <article class="feature reveal">
-      <div class="feature-text">
-        <h3>Monitorizarea, lună de lună</h3>
-        <p>Urmărești ce faci zi de zi: activitățile tale (bifate, numărate sau cronometrate), grupate în file, cât ai dormit, cu totalul și graficul lunii, și zilele de serviciu, cu orele suplimentare și notele lor. Fiecare lună se poate tipări pe foi A4, de completat de mână.</p>
-      </div>
-      <figure class="shot"><img src="../../assets/img/ro/monitorizare-1280.webp" srcset="../../assets/img/ro/monitorizare-640.webp 640w, ../../assets/img/ro/monitorizare-960.webp 960w, ../../assets/img/ro/monitorizare-1280.webp 1280w" sizes="(max-width: 880px) calc(100vw - 40px), 720px" width="1280" height="800" loading="lazy" decoding="async" alt="Monitorizarea: tabelul activităților pe zile, în stânga, și, în dreapta, cât de des a fost făcută fiecare în luna aceasta"></figure>
-    </article>
-
-    <ul class="cards">
-      <li class="reveal"><span class="ic">✦</span><h3>Bilete pe caiet</h3><p>Idei notate în grabă, ca niște foi mici lipite pe caiet. Rămân pe fiecare pagină până le ștergi sau le muți unde le e locul.</p></li>
-      <li class="reveal"><span class="ic">⌕</span><h3>Căutare peste tot</h3><p>Caută în pagini, în jurnal, în bilete, în Monitorizare și în Index. Literele mari și diacriticele nu contează; o expresie între ghilimele se caută exact, iar un cuvânt cu minus în față e lăsat deoparte.</p></li>
-      <li class="reveal"><span class="ic">Aa</span><h3>Fonturi și un început ușor</h3><p>Șapte fonturi incluse, de la scris de mână la mașină de scris, și o primă pornire în trei pași: limba, hârtia și fontul, apoi criptarea, dacă o vrei.</p></li>
-      <li class="reveal"><span class="ic">⛶</span><h3>Doar paginile</h3><p>Pe ecran complet rămân doar paginile caietului, fără bara laterală, fără antet și fără marginile ferestrei, ca nimic să nu te distragă când scrii.</p></li>
-      <li class="reveal"><span class="ic">✎</span><h3>Culori, legături și poze</h3><p>Text colorat și evidențiat, legături care se deschid cu un singur clic și poze sub un rând sau într-o galerie.</p></li>
-      <li class="reveal"><span class="ic">⎙</span><h3>PDF, tipărire și zip</h3><p>Exporți o pagină exact cum arată, mai multe zile deodată sau tot jurnalul ca arhivă, protejată cu parolă, dacă vrei.</p></li>
-      <li class="reveal"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><h3>Blocare și criptare</h3><p>Blochezi aplicația cu o parolă sau cu un PIN de 4 cifre, iar ea se blochează singură odată cu ecranul. Opțional, fiecare fișier poate fi criptat, cu o cheie de recuperare pentru siguranță.</p></li>
-      <li class="reveal"><span class="ic">⌨</span><h3>Gândit pentru tastatură</h3><p>Fiecare acțiune are o scurtătură de taste și, dacă vrei, poți folosi o schemă de taste în stil Vim: j, k, x, dd și altele.</p></li>
-      <li class="reveal"><span class="ic">◌</span><h3>Hârtia ta</h3><p>Hârtie cu puncte, cu pătrățele, liniată sau albă, în cinci culori, un mod întunecat și mărimea de text care ți se potrivește.</p></li>
-      <li class="reveal"><span class="ic">↻</span><h3>Copii de siguranță automate</h3><p>O dată pe zi sau o dată pe săptămână, întregul jurnal este salvat ca arhivă zip într-un dosar ales de tine, iar copiile cele mai vechi sunt șterse.</p></li>
-      <li class="reveal"><span class="ic">◎</span><h3>În limba ta</h3><p>Aplicația este în engleză și în română: alegi limba la prima pornire și o poți schimba oricând.</p></li>
-      <li class="reveal"><span class="ic">☁</span><h3>Fără cont, fără cloud</h3><p>Lanruj merge fără internet și nu trimite nicăieri notițele tale. Nu adună date și nu te urmărește.</p></li>
+    <ul class="lista">
+      <li>Hârtie cu puncte, pătrățele sau linii</li>
+      <li>Șapte fonturi, două cu scris de mână</li>
+      <li>Căutare în tot jurnalul</li>
+      <li>Pagini pentru săptămână și pentru lună</li>
+      <li>Parolă sau PIN</li>
+      <li>Copii de siguranță automate</li>
+      <li>Tipărire și PDF</li>
+      <li>Scurtături de taste</li>
     </ul>
   </div>
 </section>
 
-<section id="notitele-tale" class="yours">
+<section class="doua faq" id="intrebari">
   <div class="wrap">
-    <div class="reveal">
-      <p class="eyebrow">Notițele tale</p>
-      <h2>Jurnalul rămâne la tine</h2>
-      <p>Aplicația este open source, iar notițele sunt păstrate în fișiere Markdown, așa că vor fi mereu ale tale. Le poți sincroniza între calculatoare cu Syncthing, ca să le ai la îndemână peste tot. Cu criptarea pornită, nimeni în afară de tine nu le poate citi.</p>
-    </div>
-<pre class="file reveal" aria-label="Exemplu de fișier al unei zile"><span class="name">2026/11/2026-11-21.md</span>
-<span class="h"># Sâmbătă, 21 noiembrie 2026</span>
-
-- o 11:00 Piața cu mama
-- [ ] Spală mașina
-- [ ] <span class="k">!</span> Încearcă ==rețeta de plăcintă== a bunicii
-- [x] Cumpără biletele de tren
-- [&gt;] Repară raftul din bucătărie ^sh01
-  - șuruburile sunt în sertar
-
-<span class="m">Etichete: casă</span>
-<span class="m">Ziua: 4/5</span></pre>
-  </div>
-</section>
-
-<section id="intrebari" class="faq">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">Întrebări</p>
-      <h2>Întrebări frecvente</h2>
-    </div>
-    <div class="reveal">
+    <h2>Întrebări</h2>
+    <div>
       <details>
         <summary>Lanruj este gratuit?</summary>
         <p>Da. Lanruj este liber și open source, sub licența GPL-3.0-or-later. Nu are reclame, abonamente sau funcții plătite.</p>
-      </details>
-      <details>
-        <summary>Unde sunt salvate notițele mele?</summary>
-        <p>Într-un dosar de pe calculatorul tău, ca fișiere Markdown: câte un fișier pentru fiecare zi, plus fișiere pentru săptămâni, luni, Planuri, index, jurnal și Monitorizare. Pozele stau lângă ziua căreia îi aparțin.</p>
       </details>
       <details>
         <summary>Îl pot folosi pe mai multe calculatoare?</summary>
         <p>Da. Sincronizează dosarul jurnalului între calculatoare cu Syncthing; se trimit doar fișierele care s-au schimbat.</p>
       </details>
       <details>
-        <summary>Îmi pot deschide notițele cu alte aplicații?</summary>
-        <p>Da, cât timp criptarea este oprită. Fișierele sunt în format Markdown obișnuit, deci le poți citi în Obsidian, Typora sau în orice editor de text.</p>
-      </details>
-      <details>
         <summary>Ce se întâmplă dacă îmi uit parola?</summary>
         <p>Când pornești criptarea, Lanruj îți dă o cheie de recuperare. Cu ea îți poți deschide jurnalul și poți alege o parolă nouă. Fără parolă și fără cheia de recuperare, nimeni nu mai poate citi jurnalul, nici măcar tu.</p>
-      </details>
-      <details>
-        <summary>Pe ce distribuții Linux funcționează?</summary>
-        <p>Lanruj vine ca AppImage și ca Flatpak, care merg pe Debian 13, pe Ubuntu 24.04 și Linux Mint 22 sau mai noi, pe Fedora, openSUSE, Arch și alte distribuții recente. <a href="documentatie.html#instalare">Documentația</a> arată cum îl instalezi pe oricare dintre ele.</p>
       </details>
     </div>
   </div>
 </section>
 
-<section id="descarca" class="cta">
-  <div class="wrap reveal">
+<section class="final" id="descarca">
+  <div class="wrap">
     <img src="../../assets/img/lanruj.svg" alt="" width="88" height="88">
-    <h2>Descarcă Lanruj</h2>
-    <p>Lanruj merge pe Debian 13, pe Ubuntu 24.04 și Linux Mint 22 sau mai noi, pe Fedora, openSUSE, Arch și alte distribuții recente. Alege AppImage-ul, un singur fișier pe care doar îl pornești, sau pachetul Flatpak; <a href="documentatie.html#instalare">documentația</a> le explică pe amândouă.</p>
-    <div class="actions">
+    <h2>Începe cu ziua de azi</h2>
+    <p>Merge pe Debian 13, Ubuntu 24.04 și Linux Mint 22 sau mai noi, pe Fedora, openSUSE, Arch și alte distribuții recente.</p>
+    <div class="butoane">
+      <a class="button primary" href="https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref">Instalează cu Flatpak</a>
       <a class="button primary" href="https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.2/Lanruj-0.6.2-x86_64.AppImage">Descarcă AppImage</a>
-      <a class="button" href="https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref">Instalează cu Flatpak</a>
-      <a class="button" href="https://github.com/ThinkRoot99/Lanruj">Codul sursă</a>
     </div>
-    <p class="trust">Liber și open source · Fără cont · Funcționează și fără internet</p>
+    <p class="sure">Pașii pentru fiecare sunt în <a href="documentatie.html#instalare">documentație</a>.</p>
   </div>
 </section>
 
@@ -265,35 +163,9 @@
 
 <footer>
   <div class="wrap">
-    <div class="cols">
-      <div>
-        <a class="brand" href="index.html"><img src="../../assets/img/lanruj.svg" alt="" width="28" height="28"> Lanruj</a>
-        <p>Jurnal de tip „bullet journal” pentru Linux.</p>
-        <p class="sign">construit de Claude AI, testat de ThinkRoot</p>
-      </div>
-      <div>
-        <h4>Aplicația</h4>
-        <ul>
-          <li><a href="index.html#caracteristici">Caracteristici</a></li>
-          <li><a href="index.html#intrebari">Întrebări</a></li>
-          <li><a href="index.html#descarca">Descarcă</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Proiectul</h4>
-        <ul>
-          <li><a href="stiri.html">Știri</a></li>
-          <li><a href="documentatie.html">Documentație</a></li>
-          <li><a href="scurtaturi-de-taste.html">Scurtături de taste</a></li>
-          <li><a href="despre.html">Despre</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="confidentialitate.html">Politica de confidențialitate</a></li>
-          <li><a href="stiri.xml">RSS</a></li>
-        </ul>
-      </div>
-    </div>
-    <p class="legal copy"><span class="copyleft" role="img" aria-label="Copyleft">©</span> 2026 Lanruj</p>
-    <p class="legal">Lanruj este un program liber, sub licența GPL-3.0-or-later. Bullet Journal este o metodă creată de Ryder Carroll; Lanruj este o aplicație independentă și nu are legătură cu metoda sau cu autorul ei.</p>
+    <nav aria-label="Subsol"><a href="documentatie.html">Documentație</a><a href="stiri.html">Știri</a><a href="despre.html">Despre</a><a href="contact.html">Contact</a><a href="confidentialitate.html">Confidențialitate</a><a href="https://github.com/ThinkRoot99/Lanruj">Codul sursă</a><a href="stiri.xml">RSS</a></nav>
+    <p class="sign">construit de Claude AI, testat de ThinkRoot</p>
+    <p class="legal"><span class="copyleft" role="img" aria-label="Copyleft">©</span> 2026 Lanruj. Lanruj este un program liber, sub licența GPL-3.0-or-later. Bullet Journal este o metodă creată de Ryder Carroll; Lanruj este o aplicație independentă și nu are legătură cu metoda sau cu autorul ei.</p>
   </div>
 </footer>
 

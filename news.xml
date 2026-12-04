@@ -8,6 +8,40 @@
   <updated>2026-12-04T12:00:00Z</updated>
   <author><name>Lanruj</name></author>
   <entry>
+    <title>Lanruj 0.6.2: Today keeps you where you are</title>
+    <link href="https://lanruj.thinkopen.ro/news/lanruj-0-6-2.html"/>
+    <id>https://lanruj.thinkopen.ro/news/lanruj-0-6-2.html</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>The Today button no longer sends you to the day page: it shows you today in the section you are in.</summary>
+    <content type="html">&lt;p&gt;Until now, the Today button always opened the day page, even when you were in the Journal or in Tracking. From 0.6.2 on, you stay in the section you are in:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;in the Journal&lt;/strong&gt;, it opens today&#x27;s page;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;in Week&lt;/strong&gt;, it opens this week;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;in Month and in Tracking&lt;/strong&gt;, it opens this month.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The Alt+Home shortcut does the same. When you are already at today, the button is not shown.&lt;/p&gt;
+
+&lt;h2&gt;How to get the new version&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Flatpak:&lt;/strong&gt; it arrives together with the updates for your other apps.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; if you allowed it to look for new versions, Lanruj tells you and updates itself when you ask it to. Otherwise, download the AppImage from the &lt;a href=&quot;https://lanruj.thinkopen.ro/index.html#download&quot;&gt;home page&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Lanruj 0.6.1: long names, shown in full</title>
+    <link href="https://lanruj.thinkopen.ro/news/lanruj-0-6-1.html"/>
+    <id>https://lanruj.thinkopen.ro/news/lanruj-0-6-1.html</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>A small fix in Tracking: activity names are no longer cut off when one of them is long.</summary>
+    <content type="html">&lt;p&gt;In Lanruj 0.6.0, a single activity with a longer name, such as &quot;In bed by 11&quot;, was enough to cut off the names above the columns. Long names now take two lines, and every name is shown in full.&lt;/p&gt;
+
+&lt;h2&gt;How to get the new version&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Flatpak:&lt;/strong&gt; it arrives together with the updates for your other apps.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; if you allowed it to look for new versions, Lanruj tells you and updates itself when you ask it to. Otherwise, download the AppImage from the &lt;a href=&quot;https://lanruj.thinkopen.ro/index.html#download&quot;&gt;home page&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
     <title>Lanruj 0.6.0: Tracking, made to fit you</title>
     <link href="https://lanruj.thinkopen.ro/news/lanruj-0-6-0.html"/>
     <id>https://lanruj.thinkopen.ro/news/lanruj-0-6-0.html</id>
@@ -34,11 +68,6 @@
 &lt;p&gt;If you allow it, Lanruj checks once a day whether a new version is out. When there is one, it tells you and, only when you ask, downloads it, checks it and puts it in place of the old one. Until you say &quot;yes&quot;, it does not connect to anything. The Flatpak version is updated together with your other apps and does not need this check.&lt;/p&gt;
 
 &lt;h2&gt;Install Lanruj&lt;/h2&gt;
-&lt;p&gt;Two small versions have come out since, and the buttons below install the latest one:&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;0.6.1&lt;/strong&gt; fixes the activity names, which were cut off when one of them was long.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;0.6.2&lt;/strong&gt; keeps you in the section you are in when you press &quot;Today&quot;: in Tracking, for example, it opens this month instead of the day page.&lt;/li&gt;
-&lt;/ul&gt;
 &lt;div class=&quot;optiuni&quot;&gt;
   &lt;div class=&quot;optiune recomandat&quot;&gt;
     &lt;p class=&quot;eyebrow&quot;&gt;Recommended&lt;/p&gt;
@@ -60,7 +89,7 @@
 &lt;ul&gt;
   &lt;li&gt;&lt;strong&gt;Flatpak installed from the repository:&lt;/strong&gt; nothing to do. The new version shows up in your Update Manager, in GNOME Software or with &lt;code&gt;flatpak update&lt;/code&gt;.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Flatpak installed from the &lt;code&gt;lanruj.flatpak&lt;/code&gt; file, before the repository:&lt;/strong&gt; move it to the repository once. The steps are in the &lt;a href=&quot;https://lanruj.thinkopen.ro/news/flatpak-repository.html&quot;&gt;article about the repository&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; download the new version, start it once and delete the old file. From 0.6.0 on, Lanruj can do this for you.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; download the new version, start it once and delete the old file. From the next version on, Lanruj can do this for you.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Everything you have recorded so far stays as it is. The full list of changes is in the &lt;a href=&quot;https://github.com/ThinkRoot99/Lanruj/blob/main/CHANGELOG.md&quot;&gt;CHANGELOG&lt;/a&gt;.&lt;/p&gt;</content>
   </entry>
@@ -88,7 +117,7 @@
 &lt;h2&gt;Everything connects&lt;/h2&gt;
 &lt;p&gt;Days, the week plan, the month and the future log now show the journal texts linked to them, under &quot;Mentioned in the journal&quot;. And the texts you had linked to the Index in earlier versions are not lost: they show in the Index, ready to become entries with a single click.&lt;/p&gt;
 
-&lt;h2&gt;Install Lanruj 0.5.0&lt;/h2&gt;
+&lt;h2&gt;Install Lanruj&lt;/h2&gt;
 &lt;div class=&quot;optiuni&quot;&gt;
   &lt;div class=&quot;optiune recomandat&quot;&gt;
     &lt;p class=&quot;eyebrow&quot;&gt;Recommended&lt;/p&gt;
@@ -110,7 +139,7 @@
 &lt;ul&gt;
   &lt;li&gt;&lt;strong&gt;Flatpak installed from the repository:&lt;/strong&gt; nothing to do. The new version shows up in your Update Manager, in GNOME Software or with &lt;code&gt;flatpak update&lt;/code&gt;.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Flatpak installed from the &lt;code&gt;lanruj.flatpak&lt;/code&gt; file:&lt;/strong&gt; move it to the repository once, and from then on every version reaches you automatically. The steps are in the &lt;a href=&quot;https://lanruj.thinkopen.ro/news/flatpak-repository.html&quot;&gt;article about the repository&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; download 0.5.0, start it once and delete the old file.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; download the new version, start it once and delete the old file.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Your journal in &lt;code&gt;~/.lanruj&lt;/code&gt; stays untouched, however you update. The full list of changes is in the &lt;a href=&quot;https://github.com/ThinkRoot99/Lanruj/blob/main/CHANGELOG.md&quot;&gt;CHANGELOG&lt;/a&gt;.&lt;/p&gt;</content>
   </entry>

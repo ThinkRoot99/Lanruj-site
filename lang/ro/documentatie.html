@@ -29,29 +29,18 @@
 <script>try{var t=localStorage.getItem("lanruj-tema");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="preload" href="../../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/style.css?v=51f2819d5f">
-<script src="../../assets/js/main.js?v=5428f053cd" defer></script>
+<link rel="stylesheet" href="../../assets/css/style.css?v=883cc16762">
+<script src="../../assets/js/main.js?v=b2bae038a2" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Sari la conținut</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="../../assets/img/lanruj.svg" alt="" width="34" height="34"> Lanruj</a>
-    <nav>
-      <a href="index.html">Acasă</a>
-      <a href="stiri.html">Știri</a>
-      <a href="documentatie.html" aria-current="page">Documentație</a>
-      <a href="despre.html">Despre</a>
-      <a href="contact.html">Contact</a>
-      <a href="confidentialitate.html">Confidențialitate</a>
-    </nav>
-    <button class="theme" type="button" aria-label="Zi sau noapte"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
-    <label class="lang-pick">
-      <select id="lang" aria-label="Limba">
-        <option value="en">English</option>
-        <option value="ro">Română</option>
-      </select>
-    </label>
+    <nav aria-label="Principal"><a href="documentatie.html" aria-current="page">Documentație</a><a href="stiri.html">Știri</a></nav>
+    <a class="limba" href="../../docs.html?lang=en" hreflang="en" lang="en">English</a>
+    <button class="theme" type="button" aria-label="Zi sau noapte"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    <a class="button primary mic" href="index.html#descarca">Descarcă</a>
   </div>
 </header>
 
@@ -66,9 +55,9 @@
   <h2 id="instalare">Instalarea</h2>
   <p>Lanruj vine ca AppImage și ca Flatpak. Amândouă merg pe Debian 13, pe Ubuntu 24.04 și Linux Mint 22 sau mai noi, pe Fedora, openSUSE Leap 16, Arch și alte distribuții cel puțin la fel de noi. Ai nevoie doar de unul dintre ele.</p>
   <h3>AppImage</h3>
-  <p>AppImage-ul e un singur fișier care are în el tot ce-i trebuie; nu mai trebuie instalat nimic altceva.</p>
+  <p>AppImage-&#8288;ul e un singur fișier care are în el tot ce-i trebuie; nu mai trebuie instalat nimic altceva.</p>
   <ol>
-    <li><a href="https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.2/Lanruj-0.6.2-x86_64.AppImage">Descarcă AppImage-ul</a> și pune-l unde vrei să-l păstrezi, de exemplu într-un dosar numit <code>Aplicații</code> din dosarul tău personal.</li>
+    <li><a href="https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.2/Lanruj-0.6.2-x86_64.AppImage">Descarcă AppImage-&#8288;ul</a> și pune-l unde vrei să-l păstrezi, de exemplu într-un dosar numit <code>Aplicații</code> din dosarul tău personal.</li>
     <li>Dă-i drept de rulare: clic dreapta pe el, Proprietăți, apoi Permisiuni, și bifează că poate fi rulat ca program. Din terminal, același lucru se face cu <code>chmod +x Lanruj-0.6.2-x86_64.AppImage</code>.</li>
     <li>Deschide-l cu dublu clic.</li>
   </ol>
@@ -116,35 +105,9 @@
 
 <footer>
   <div class="wrap">
-    <div class="cols">
-      <div>
-        <a class="brand" href="index.html"><img src="../../assets/img/lanruj.svg" alt="" width="28" height="28"> Lanruj</a>
-        <p>Jurnal de tip „bullet journal” pentru Linux.</p>
-        <p class="sign">construit de Claude AI, testat de ThinkRoot</p>
-      </div>
-      <div>
-        <h4>Aplicația</h4>
-        <ul>
-          <li><a href="index.html#caracteristici">Caracteristici</a></li>
-          <li><a href="index.html#intrebari">Întrebări</a></li>
-          <li><a href="index.html#descarca">Descarcă</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Proiectul</h4>
-        <ul>
-          <li><a href="stiri.html">Știri</a></li>
-          <li><a href="documentatie.html">Documentație</a></li>
-          <li><a href="scurtaturi-de-taste.html">Scurtături de taste</a></li>
-          <li><a href="despre.html">Despre</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="confidentialitate.html">Politica de confidențialitate</a></li>
-          <li><a href="stiri.xml">RSS</a></li>
-        </ul>
-      </div>
-    </div>
-    <p class="legal copy"><span class="copyleft" role="img" aria-label="Copyleft">©</span> 2026 Lanruj</p>
-    <p class="legal">Lanruj este un program liber, sub licența GPL-3.0-or-later. Bullet Journal este o metodă creată de Ryder Carroll; Lanruj este o aplicație independentă și nu are legătură cu metoda sau cu autorul ei.</p>
+    <nav aria-label="Subsol"><a href="documentatie.html">Documentație</a><a href="stiri.html">Știri</a><a href="despre.html">Despre</a><a href="contact.html">Contact</a><a href="confidentialitate.html">Confidențialitate</a><a href="https://github.com/ThinkRoot99/Lanruj">Codul sursă</a><a href="stiri.xml">RSS</a></nav>
+    <p class="sign">construit de Claude AI, testat de ThinkRoot</p>
+    <p class="legal"><span class="copyleft" role="img" aria-label="Copyleft">©</span> 2026 Lanruj. Lanruj este un program liber, sub licența GPL-3.0-or-later. Bullet Journal este o metodă creată de Ryder Carroll; Lanruj este o aplicație independentă și nu are legătură cu metoda sau cu autorul ei.</p>
   </div>
 </footer>
 

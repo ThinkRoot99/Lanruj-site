@@ -8,6 +8,40 @@
   <updated>2026-12-04T12:00:00Z</updated>
   <author><name>Lanruj</name></author>
   <entry>
+    <title>Lanruj 0.6.2: „Azi” te lasă unde ești</title>
+    <link href="https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-6-2.html"/>
+    <id>https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-6-2.html</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>Butonul „Azi” nu te mai trimite la Pagina zilei: îți arată ziua de azi în secțiunea în care te afli.</summary>
+    <content type="html">&lt;p&gt;Până acum, butonul „Azi” deschidea mereu Pagina zilei, chiar dacă erai în Jurnal sau în Monitorizare. Începând cu versiunea 0.6.2, rămâi în secțiunea în care ești:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;în Jurnal&lt;/strong&gt; se deschide pagina de azi;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;în Pagina săptămânii&lt;/strong&gt; se deschide săptămâna aceasta;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;în Pagina lunii și în Monitorizare&lt;/strong&gt; se deschide luna aceasta.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Scurtătura Alt+Home face același lucru. Când ești deja la ziua de azi, butonul nu mai apare.&lt;/p&gt;
+
+&lt;h2&gt;Cum treci la versiunea nouă&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Flatpak:&lt;/strong&gt; vine odată cu actualizările celorlalte aplicații.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; dacă i-ai dat voie să caute versiuni noi, Lanruj te anunță și se actualizează la cererea ta. Altfel, descarci AppImage-ul de pe &lt;a href=&quot;https://lanruj.thinkopen.ro/lang/ro/index.html#descarca&quot;&gt;prima pagină&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Lanruj 0.6.1: numele lungi se văd întregi</title>
+    <link href="https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-6-1.html"/>
+    <id>https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-6-1.html</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>O corectură mică în Monitorizare: numele activităților nu mai apar tăiate când unul dintre ele e mai lung.</summary>
+    <content type="html">&lt;p&gt;În Lanruj 0.6.0, o singură activitate cu un nume mai lung, de exemplu „Culcare ora 23”, era de ajuns ca numele de deasupra coloanelor să apară tăiate. Acum numele lungi se scriu pe două rânduri și toate se văd întregi.&lt;/p&gt;
+
+&lt;h2&gt;Cum treci la versiunea nouă&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Flatpak:&lt;/strong&gt; vine odată cu actualizările celorlalte aplicații.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; dacă i-ai dat voie să caute versiuni noi, Lanruj te anunță și se actualizează la cererea ta. Altfel, descarci AppImage-ul de pe &lt;a href=&quot;https://lanruj.thinkopen.ro/lang/ro/index.html#descarca&quot;&gt;prima pagină&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
     <title>Lanruj 0.6.0: Monitorizarea, pe măsura ta</title>
     <link href="https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-6-0.html"/>
     <id>https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-6-0.html</id>
@@ -34,11 +68,6 @@
 &lt;p&gt;Dacă îi dai voie, Lanruj verifică o dată pe zi dacă a apărut o versiune nouă. Când apare, te anunță și, doar la cererea ta, o descarcă, o verifică și o pune în locul celei vechi. Până nu spui „da”, nu se conectează nicăieri. Versiunea Flatpak se actualizează odată cu celelalte aplicații și nu are nevoie de această verificare.&lt;/p&gt;
 
 &lt;h2&gt;Instalează Lanruj&lt;/h2&gt;
-&lt;p&gt;Între timp au apărut două versiuni mici, iar butoanele de mai jos o instalează pe cea mai nouă:&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;0.6.1&lt;/strong&gt; repară numele activităților, care se vedeau tăiate când unul dintre ele era mai lung.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;0.6.2&lt;/strong&gt; te lasă în secțiunea în care ești când apeși „Azi”: în Monitorizare, de exemplu, se deschide luna aceasta, nu pagina zilei.&lt;/li&gt;
-&lt;/ul&gt;
 &lt;div class=&quot;optiuni&quot;&gt;
   &lt;div class=&quot;optiune recomandat&quot;&gt;
     &lt;p class=&quot;eyebrow&quot;&gt;Recomandat&lt;/p&gt;
@@ -60,7 +89,7 @@
 &lt;ul&gt;
   &lt;li&gt;&lt;strong&gt;Flatpak instalat din depozit:&lt;/strong&gt; nu ai nimic de făcut. Versiunea nouă apare în Managerul de actualizări, în GNOME Software sau cu &lt;code&gt;flatpak update&lt;/code&gt;.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Flatpak instalat din fișierul &lt;code&gt;lanruj.flatpak&lt;/code&gt;, înainte de depozit:&lt;/strong&gt; îl treci o singură dată pe depozit. Pașii sunt în &lt;a href=&quot;https://lanruj.thinkopen.ro/lang/ro/stiri/depozitul-flatpak.html&quot;&gt;articolul despre depozit&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; descarci versiunea nouă, o pornești o dată și ștergi fișierul vechi. De la 0.6.0 înainte, Lanruj o poate face în locul tău.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; descarci versiunea nouă, o pornești o dată și ștergi fișierul vechi. De la versiunea următoare, Lanruj o poate face în locul tău.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Activitățile notate până acum rămân așa cum sunt. Lista completă a schimbărilor e în &lt;a href=&quot;https://github.com/ThinkRoot99/Lanruj/blob/main/CHANGELOG.md&quot;&gt;CHANGELOG&lt;/a&gt;.&lt;/p&gt;</content>
   </entry>
@@ -88,7 +117,7 @@
 &lt;h2&gt;Totul se leagă&lt;/h2&gt;
 &lt;p&gt;Zilele, planul săptămânii, luna și Planurile arată acum textele din jurnal legate de ele, la „Pomenită în jurnal”. Iar textele pe care le legaseși de Index în versiunile anterioare nu se pierd: apar în Index, gata să devină intrări cu un singur clic.&lt;/p&gt;
 
-&lt;h2&gt;Instalează Lanruj 0.5.0&lt;/h2&gt;
+&lt;h2&gt;Instalează Lanruj&lt;/h2&gt;
 &lt;div class=&quot;optiuni&quot;&gt;
   &lt;div class=&quot;optiune recomandat&quot;&gt;
     &lt;p class=&quot;eyebrow&quot;&gt;Recomandat&lt;/p&gt;
@@ -110,7 +139,7 @@
 &lt;ul&gt;
   &lt;li&gt;&lt;strong&gt;Flatpak instalat din depozit:&lt;/strong&gt; nu ai nimic de făcut. Versiunea nouă apare în Managerul de actualizări, în GNOME Software sau cu &lt;code&gt;flatpak update&lt;/code&gt;.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Flatpak instalat din fișierul &lt;code&gt;lanruj.flatpak&lt;/code&gt;:&lt;/strong&gt; îl treci o singură dată pe depozit, iar de atunci primești automat fiecare versiune. Pașii sunt în &lt;a href=&quot;https://lanruj.thinkopen.ro/lang/ro/stiri/depozitul-flatpak.html&quot;&gt;articolul despre depozit&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; descarci 0.5.0, îl pornești o dată și ștergi fișierul vechi.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; descarci versiunea nouă, o pornești o dată și ștergi fișierul vechi.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Jurnalul tău din &lt;code&gt;~/.lanruj&lt;/code&gt; rămâne neatins, oricum ai actualiza. Lista completă a schimbărilor e în &lt;a href=&quot;https://github.com/ThinkRoot99/Lanruj/blob/main/CHANGELOG.md&quot;&gt;CHANGELOG&lt;/a&gt;.&lt;/p&gt;</content>
   </entry>

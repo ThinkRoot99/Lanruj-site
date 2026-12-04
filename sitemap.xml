@@ -85,6 +85,30 @@
     <xhtml:link rel="alternate" hreflang="ro" href="https://lanruj.thinkopen.ro/lang/ro/confidentialitate.html"/>
   </url>
   <url>
+    <loc>https://lanruj.thinkopen.ro/news/lanruj-0-6-2.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lanruj.thinkopen.ro/news/lanruj-0-6-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-6-2.html"/>
+  </url>
+  <url>
+    <loc>https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-6-2.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lanruj.thinkopen.ro/news/lanruj-0-6-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-6-2.html"/>
+  </url>
+  <url>
+    <loc>https://lanruj.thinkopen.ro/news/lanruj-0-6-1.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lanruj.thinkopen.ro/news/lanruj-0-6-1.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-6-1.html"/>
+  </url>
+  <url>
+    <loc>https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-6-1.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lanruj.thinkopen.ro/news/lanruj-0-6-1.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-6-1.html"/>
+  </url>
+  <url>
     <loc>https://lanruj.thinkopen.ro/news/lanruj-0-6-0.html</loc>
     <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lanruj.thinkopen.ro/news/lanruj-0-6-0.html"/>

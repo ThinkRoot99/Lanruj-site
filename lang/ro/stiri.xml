@@ -33,7 +33,8 @@
 &lt;h2&gt;AppImage-ul știe de versiunile noi&lt;/h2&gt;
 &lt;p&gt;Dacă îi dai voie, Lanruj verifică o dată pe zi dacă a apărut o versiune nouă. Când apare, te anunță și, doar la cererea ta, o descarcă, o verifică și o pune în locul celei vechi. Până nu spui „da”, nu se conectează nicăieri. Versiunea Flatpak se actualizează odată cu celelalte aplicații și nu are nevoie de această verificare.&lt;/p&gt;
 
-&lt;h2&gt;Instalează Lanruj 0.6.0&lt;/h2&gt;
+&lt;h2&gt;Instalează Lanruj&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Actualizare:&lt;/strong&gt; versiunea 0.6.1, apărută în aceeași zi, repară numele activităților, care se vedeau tăiate când unul dintre ele era mai lung. Butoanele de mai jos instalează versiunea cea mai nouă.&lt;/p&gt;
 &lt;div class=&quot;optiuni&quot;&gt;
   &lt;div class=&quot;optiune recomandat&quot;&gt;
     &lt;p class=&quot;eyebrow&quot;&gt;Recomandat&lt;/p&gt;
@@ -46,7 +47,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;Un singur fișier&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Îl descarci, îi dai drept de rulare și îl deschizi. Se adaugă singur în meniul de aplicații.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.0/Lanruj-0.6.0-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.1/Lanruj-0.6.1-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Merge pe Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch și pe distribuțiile mai noi.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;
@@ -55,7 +56,7 @@
 &lt;ul&gt;
   &lt;li&gt;&lt;strong&gt;Flatpak instalat din depozit:&lt;/strong&gt; nu ai nimic de făcut. Versiunea nouă apare în Managerul de actualizări, în GNOME Software sau cu &lt;code&gt;flatpak update&lt;/code&gt;.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Flatpak instalat din fișierul &lt;code&gt;lanruj.flatpak&lt;/code&gt;, înainte de depozit:&lt;/strong&gt; îl treci o singură dată pe depozit. Pașii sunt în &lt;a href=&quot;https://lanruj.thinkopen.ro/lang/ro/stiri/depozitul-flatpak.html&quot;&gt;articolul despre depozit&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; descarci 0.6.0, îl pornești o dată și ștergi fișierul vechi. De la versiunea următoare, Lanruj o poate face în locul tău.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; descarci versiunea nouă, o pornești o dată și ștergi fișierul vechi. De la 0.6.0 înainte, Lanruj o poate face în locul tău.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Activitățile notate până acum rămân așa cum sunt. Lista completă a schimbărilor e în &lt;a href=&quot;https://github.com/ThinkRoot99/Lanruj/blob/main/CHANGELOG.md&quot;&gt;CHANGELOG&lt;/a&gt;.&lt;/p&gt;</content>
   </entry>
@@ -96,7 +97,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;Un singur fișier&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Îl descarci, îi dai drept de rulare și îl deschizi. Se adaugă singur în meniul de aplicații.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.0/Lanruj-0.6.0-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.1/Lanruj-0.6.1-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Merge pe Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch și pe distribuțiile mai noi.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;

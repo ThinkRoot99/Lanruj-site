@@ -34,7 +34,11 @@
 &lt;p&gt;Dacă îi dai voie, Lanruj verifică o dată pe zi dacă a apărut o versiune nouă. Când apare, te anunță și, doar la cererea ta, o descarcă, o verifică și o pune în locul celei vechi. Până nu spui „da”, nu se conectează nicăieri. Versiunea Flatpak se actualizează odată cu celelalte aplicații și nu are nevoie de această verificare.&lt;/p&gt;
 
 &lt;h2&gt;Instalează Lanruj&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Actualizare:&lt;/strong&gt; versiunea 0.6.1, apărută în aceeași zi, repară numele activităților, care se vedeau tăiate când unul dintre ele era mai lung. Butoanele de mai jos instalează versiunea cea mai nouă.&lt;/p&gt;
+&lt;p&gt;Între timp au apărut două versiuni mici, iar butoanele de mai jos o instalează pe cea mai nouă:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;0.6.1&lt;/strong&gt; repară numele activităților, care se vedeau tăiate când unul dintre ele era mai lung.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;0.6.2&lt;/strong&gt; te lasă în secțiunea în care ești când apeși „Azi”: în Monitorizare, de exemplu, se deschide luna aceasta, nu pagina zilei.&lt;/li&gt;
+&lt;/ul&gt;
 &lt;div class=&quot;optiuni&quot;&gt;
   &lt;div class=&quot;optiune recomandat&quot;&gt;
     &lt;p class=&quot;eyebrow&quot;&gt;Recomandat&lt;/p&gt;
@@ -47,7 +51,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;Un singur fișier&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Îl descarci, îi dai drept de rulare și îl deschizi. Se adaugă singur în meniul de aplicații.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.1/Lanruj-0.6.1-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.2/Lanruj-0.6.2-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Merge pe Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch și pe distribuțiile mai noi.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;
@@ -97,7 +101,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;Un singur fișier&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Îl descarci, îi dai drept de rulare și îl deschizi. Se adaugă singur în meniul de aplicații.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.1/Lanruj-0.6.1-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.2/Lanruj-0.6.2-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Merge pe Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch și pe distribuțiile mai noi.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;

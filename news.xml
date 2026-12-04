@@ -34,7 +34,11 @@
 &lt;p&gt;If you allow it, Lanruj checks once a day whether a new version is out. When there is one, it tells you and, only when you ask, downloads it, checks it and puts it in place of the old one. Until you say &quot;yes&quot;, it does not connect to anything. The Flatpak version is updated together with your other apps and does not need this check.&lt;/p&gt;
 
 &lt;h2&gt;Install Lanruj&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Update:&lt;/strong&gt; version 0.6.1, released the same day, fixes the activity names, which were cut off when one of them was long. The buttons below install the latest version.&lt;/p&gt;
+&lt;p&gt;Two small versions have come out since, and the buttons below install the latest one:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;0.6.1&lt;/strong&gt; fixes the activity names, which were cut off when one of them was long.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;0.6.2&lt;/strong&gt; keeps you in the section you are in when you press &quot;Today&quot;: in Tracking, for example, it opens this month instead of the day page.&lt;/li&gt;
+&lt;/ul&gt;
 &lt;div class=&quot;optiuni&quot;&gt;
   &lt;div class=&quot;optiune recomandat&quot;&gt;
     &lt;p class=&quot;eyebrow&quot;&gt;Recommended&lt;/p&gt;
@@ -47,7 +51,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;A single file&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Download it, make it executable and open it. It adds itself to the applications menu.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.1/Lanruj-0.6.1-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.2/Lanruj-0.6.2-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Runs on Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch and newer distributions.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;
@@ -97,7 +101,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;A single file&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Download it, make it executable and open it. It adds itself to the applications menu.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.1/Lanruj-0.6.1-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.2/Lanruj-0.6.2-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Runs on Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch and newer distributions.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;

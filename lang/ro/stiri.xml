@@ -5,8 +5,36 @@
   <link href="https://lanruj.thinkopen.ro/lang/ro/stiri.html"/>
   <link rel="self" href="https://lanruj.thinkopen.ro/lang/ro/stiri.xml"/>
   <id>https://lanruj.thinkopen.ro/lang/ro/stiri.html</id>
-  <updated>2026-12-04T12:00:00Z</updated>
+  <updated>2026-12-05T12:00:00Z</updated>
   <author><name>Lanruj</name></author>
+  <entry>
+    <title>Lanruj 0.7.0: mai multă liniște pe pagină</title>
+    <link href="https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-7-0.html"/>
+    <id>https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-7-0.html</id>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <summary>Biletele nu mai acoperă textul, bara Jurnalului încape pe un singur rând, iar meniul e mult mai scurt.</summary>
+    <content type="html">&lt;p&gt;Un caiet bun nu îți stă în cale. În versiunea 0.7.0 am făcut ordine, ca pe pagină să rămână ce ai scris tu.&lt;/p&gt;
+
+&lt;h2&gt;Biletele au locul lor&lt;/h2&gt;
+&lt;p&gt;Biletele galbene stau acum în bara laterală, între meniu și calendar. Le vezi din orice secțiune și nu mai acoperă textul. Dacă vrei unul chiar pe pagină, îl tragi acolo, apoi îl poți trage înapoi în bară. Biletele pe care le-ai mutat deja rămân unde le-ai pus.&lt;/p&gt;
+
+&lt;h2&gt;O bară mai simplă în Jurnal&lt;/h2&gt;
+&lt;figure class=&quot;shot&quot;&gt;&lt;img src=&quot;https://lanruj.thinkopen.ro/assets/img/ro/bara-jurnal-1280.webp&quot; srcset=&quot;../../../assets/img/ro/bara-jurnal-640.webp 640w, ../../../assets/img/ro/bara-jurnal-960.webp 960w, ../../../assets/img/ro/bara-jurnal-1280.webp 1280w&quot; sizes=&quot;(max-width: 880px) calc(100vw - 40px), 720px&quot; width=&quot;1280&quot; height=&quot;800&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; alt=&quot;Jurnalul din Lanruj 0.7.0, cu bara de scris pe un singur rând&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;Bara Jurnalului are un singur rând. Ce folosești des e la vedere, iar restul stă în meniuri cu nume clare. Scurtăturile de taste au rămas aceleași.&lt;/p&gt;
+
+&lt;h2&gt;Un meniu de șapte rânduri&lt;/h2&gt;
+&lt;p&gt;Meniul principal (☰) avea 18 rânduri. Acum are șapte, iar celelalte acțiuni sunt grupate în „Pagina”, „Fereastra”, „Exportă și tipărește” și „Ajutor”.&lt;/p&gt;
+
+&lt;h2&gt;Pagini goale care te invită să scrii&lt;/h2&gt;
+&lt;figure class=&quot;shot&quot;&gt;&lt;img src=&quot;https://lanruj.thinkopen.ro/assets/img/ro/pagina-goala.webp&quot; width=&quot;928&quot; height=&quot;580&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; alt=&quot;O pagină goală din Lanruj 0.7.0: desenul unei căni și întrebarea „Ce ai de făcut azi?”&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;Pagina de azi, Jurnalul și celelalte secțiuni te întâmpină cu un desen mic și o întrebare. Desenul dispare când începi să scrii și nu apare pe foile tipărite.&lt;/p&gt;
+
+&lt;h2&gt;Cum treci la versiunea nouă&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Flatpak:&lt;/strong&gt; vine odată cu actualizările celorlalte aplicații.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; dacă i-ai dat voie să caute versiuni noi, Lanruj te anunță și se actualizează la cererea ta. Altfel, descarci AppImage-ul de pe &lt;a href=&quot;https://lanruj.thinkopen.ro/lang/ro/index.html#descarca&quot;&gt;prima pagină&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Lanruj 0.6.2: „Azi” te lasă unde ești</title>
     <link href="https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-6-2.html"/>
@@ -80,7 +108,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;Un singur fișier&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Îl descarci, îi dai drept de rulare și îl deschizi. Se adaugă singur în meniul de aplicații.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.2/Lanruj-0.6.2-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.7.0/Lanruj-0.7.0-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Merge pe Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch și pe distribuțiile mai noi.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;
@@ -130,7 +158,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;Un singur fișier&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Îl descarci, îi dai drept de rulare și îl deschizi. Se adaugă singur în meniul de aplicații.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.2/Lanruj-0.6.2-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.7.0/Lanruj-0.7.0-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Merge pe Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch și pe distribuțiile mai noi.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;

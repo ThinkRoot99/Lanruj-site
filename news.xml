@@ -5,8 +5,36 @@
   <link href="https://lanruj.thinkopen.ro/news.html"/>
   <link rel="self" href="https://lanruj.thinkopen.ro/news.xml"/>
   <id>https://lanruj.thinkopen.ro/news.html</id>
-  <updated>2026-12-04T12:00:00Z</updated>
+  <updated>2026-12-05T12:00:00Z</updated>
   <author><name>Lanruj</name></author>
+  <entry>
+    <title>Lanruj 0.7.0: a quieter page</title>
+    <link href="https://lanruj.thinkopen.ro/news/lanruj-0-7-0.html"/>
+    <id>https://lanruj.thinkopen.ro/news/lanruj-0-7-0.html</id>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <summary>Notes no longer cover your text, the Journal toolbar fits on a single row, and the menu is much shorter.</summary>
+    <content type="html">&lt;p&gt;A good notebook stays out of your way. Version 0.7.0 tidies things up, so that what you wrote is what you see.&lt;/p&gt;
+
+&lt;h2&gt;Notes have their own place&lt;/h2&gt;
+&lt;p&gt;The yellow notes are now in the sidebar, between the menu and the calendar. You can see them from every section and they no longer cover your text. If you want one right on the page, drag it there; you can always drag it back. Notes you have already moved stay where you put them.&lt;/p&gt;
+
+&lt;h2&gt;A simpler Journal toolbar&lt;/h2&gt;
+&lt;figure class=&quot;shot&quot;&gt;&lt;img src=&quot;https://lanruj.thinkopen.ro/assets/img/en/bara-jurnal-1280.webp&quot; srcset=&quot;../assets/img/en/bara-jurnal-640.webp 640w, ../assets/img/en/bara-jurnal-960.webp 960w, ../assets/img/en/bara-jurnal-1280.webp 1280w&quot; sizes=&quot;(max-width: 880px) calc(100vw - 40px), 720px&quot; width=&quot;1280&quot; height=&quot;800&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; alt=&quot;The Journal in Lanruj 0.7.0, with the toolbar on a single row&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;The Journal toolbar is a single row. What you use often is in sight, and the rest is in menus with clear names. The keyboard shortcuts are the same.&lt;/p&gt;
+
+&lt;h2&gt;A menu with seven rows&lt;/h2&gt;
+&lt;p&gt;The main menu (☰) had 18 rows. It now has seven, and the other actions are grouped under &quot;Page&quot;, &quot;Window&quot;, &quot;Export and print&quot; and &quot;Help&quot;.&lt;/p&gt;
+
+&lt;h2&gt;Empty pages that invite you to write&lt;/h2&gt;
+&lt;figure class=&quot;shot&quot;&gt;&lt;img src=&quot;https://lanruj.thinkopen.ro/assets/img/en/pagina-goala.webp&quot; width=&quot;928&quot; height=&quot;580&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; alt=&quot;An empty page in Lanruj 0.7.0: a drawing of a cup and the question &amp;quot;What&#x27;s on for today?&amp;quot;&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;Today&#x27;s page, the Journal and the other sections greet you with a small drawing and a question. The drawing goes away when you start writing and is never printed.&lt;/p&gt;
+
+&lt;h2&gt;How to get the new version&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Flatpak:&lt;/strong&gt; it arrives together with the updates for your other apps.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; if you allowed it to look for new versions, Lanruj tells you and updates itself when you ask it to. Otherwise, download the AppImage from the &lt;a href=&quot;https://lanruj.thinkopen.ro/index.html#download&quot;&gt;home page&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Lanruj 0.6.2: Today keeps you where you are</title>
     <link href="https://lanruj.thinkopen.ro/news/lanruj-0-6-2.html"/>
@@ -80,7 +108,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;A single file&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Download it, make it executable and open it. It adds itself to the applications menu.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.2/Lanruj-0.6.2-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.7.0/Lanruj-0.7.0-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Runs on Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch and newer distributions.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;
@@ -130,7 +158,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;A single file&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Download it, make it executable and open it. It adds itself to the applications menu.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.2/Lanruj-0.6.2-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.7.0/Lanruj-0.7.0-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Runs on Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch and newer distributions.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;

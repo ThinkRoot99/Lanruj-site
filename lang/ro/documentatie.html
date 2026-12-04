@@ -68,8 +68,8 @@
   <h3>AppImage</h3>
   <p>AppImage-ul e un singur fișier care are în el tot ce-i trebuie; nu mai trebuie instalat nimic altceva.</p>
   <ol>
-    <li><a href="https://github.com/ThinkRoot99/Lanruj/releases/download/v0.5.0/Lanruj-0.5.0-x86_64.AppImage">Descarcă AppImage-ul</a> și pune-l unde vrei să-l păstrezi, de exemplu într-un dosar numit <code>Aplicații</code> din dosarul tău personal.</li>
-    <li>Dă-i drept de rulare: clic dreapta pe el, Proprietăți, apoi Permisiuni, și bifează că poate fi rulat ca program. Din terminal, același lucru se face cu <code>chmod +x Lanruj-0.5.0-x86_64.AppImage</code>.</li>
+    <li><a href="https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.0/Lanruj-0.6.0-x86_64.AppImage">Descarcă AppImage-ul</a> și pune-l unde vrei să-l păstrezi, de exemplu într-un dosar numit <code>Aplicații</code> din dosarul tău personal.</li>
+    <li>Dă-i drept de rulare: clic dreapta pe el, Proprietăți, apoi Permisiuni, și bifează că poate fi rulat ca program. Din terminal, același lucru se face cu <code>chmod +x Lanruj-0.6.0-x86_64.AppImage</code>.</li>
     <li>Deschide-l cu dublu clic.</li>
   </ol>
   <p>La fiecare pornire, Lanruj se adaugă singur în meniul de aplicații, așa că după prima pornire îl poți deschide de acolo. Dacă muți fișierul, lansatorul din meniu îl urmează la pornirea următoare.</p>
@@ -81,7 +81,7 @@
   </ul>
   <p>Unde e instalat GNOME Software sau Discover, poți și să deschizi <a href="https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref">fișierul de instalare</a> și să apeși „Instalează”. Depozitul se adaugă singur, cu numele „thinkopen”. Dacă Lanruj nu apare în meniul de aplicații după prima ta instalare Flatpak doar pentru tine, ieși din sesiune și intră din nou; pe Cinnamon (Linux Mint) ajunge să apeși Ctrl+Alt+Esc.</p>
   <h2 id="actualizare">Actualizarea</h2>
-  <p><strong>AppImage:</strong> descarci versiunea nouă, o pornești o dată, apoi ștergi fișierul vechi. <strong>Flatpak:</strong> versiunile noi vin singure, din depozit: în GNOME Software, Discover, Managerul de actualizări din Linux Mint sau cu <code>flatpak update</code>. Jurnalul și setările rămân neatinse.</p>
+  <p><strong>AppImage:</strong> la prima pornire, Lanruj te întreabă dacă vrei să verifice o dată pe zi versiunile noi. Dacă accepți, te anunță când apare una și, la cererea ta, o descarcă, o verifică și înlocuiește fișierul. Poți și să o descarci tu, să o pornești o dată și să ștergi fișierul vechi; până la 0.5.0 inclusiv, acesta este singurul mod. <strong>Flatpak:</strong> versiunile noi vin singure, din depozit: în GNOME Software, Discover, Managerul de actualizări din Linux Mint sau cu <code>flatpak update</code>. Jurnalul și setările rămân neatinse.</p>
   <p>Dacă ai instalat Lanruj din fișierul <code>lanruj.flatpak</code>, până la versiunea 0.5.0, instalarea aceea nu află de versiunile noi. Dezinstalează-l o dată, <em>fără</em> <code>--delete-data</code> (<code>flatpak uninstall io.github.ThinkRoot99.Lanruj</code>), și instalează-l din depozit, ca mai sus. Jurnalul rămâne la locul lui.</p>
   <h2 id="dezinstalare">Dezinstalarea</h2>
   <p>Dezinstalarea scoate aplicația, nu și jurnalul. Dacă le-ai pornit, oprește întâi din Setări <em>Pornește odată cu calculatorul</em> și <em>Ține minte parola pe acest calculator</em>, ca să nu rămână nimic în programele de pornire sau în portofelul de chei.</p>
@@ -103,7 +103,7 @@
   <h3>Jurnalul</h3>
   <p>Jurnalul e pentru scris pe larg, câte o pagină pe zi. Poți folosi titluri, liste, citate, culori și fonturi diferite și poți lega o bucată de text de o zi, de o sarcină sau de Monitorizare. Ctrl+Shift+O începe o însemnare nouă cu ora de acum.</p>
   <h3>Monitorizarea</h3>
-  <p>Monitorizarea urmărește obiceiurile și activitățile tale, somnul și zilele de serviciu, lună de lună, cu grafice și foi de tipărit.</p>
+  <p>Monitorizarea urmărește obiceiurile și activitățile tale, somnul și zilele de serviciu, lună de lună, cu grafice, totaluri și foi de tipărit. O activitate se bifează, se numără sau se măsoară în timp; când nu știi cantitatea, scrii <code>x</code>. Clic pe numele unei activități ca s-o editezi, s-o muți sau s-o scoți, iar cu „+” faci file în care le grupezi.</p>
   <h3>Indexul, căutarea și biletele</h3>
   <p>Indexul păstrează zilele și paginile pe care vrei să le regăsești; Ctrl+I adaugă ziua pe care o vezi. Ctrl+F caută peste tot. Ctrl+N deschide un bilet: o hârtiuță pentru o idee rapidă, care rămâne pe fiecare pagină până o ștergi.</p>
   <h3>Copiile de siguranță, blocarea și criptarea</h3>

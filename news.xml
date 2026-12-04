@@ -5,8 +5,60 @@
   <link href="https://lanruj.thinkopen.ro/news.html"/>
   <link rel="self" href="https://lanruj.thinkopen.ro/news.xml"/>
   <id>https://lanruj.thinkopen.ro/news.html</id>
-  <updated>2026-12-01T12:00:00Z</updated>
+  <updated>2026-12-04T12:00:00Z</updated>
   <author><name>Lanruj</name></author>
+  <entry>
+    <title>Lanruj 0.6.0: Tracking, made to fit you</title>
+    <link href="https://lanruj.thinkopen.ro/news/lanruj-0-6-0.html"/>
+    <id>https://lanruj.thinkopen.ro/news/lanruj-0-6-0.html</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>Edit, move and group your activities in tabs, and see the total hours you slept each month. The AppImage can tell you when a new version is out.</summary>
+    <content type="html">&lt;p&gt;No two people keep track of their days in the same way. Some count glasses of water, some count minutes of reading, and some just want to tick off a walk. Lanruj 0.6.0 turns Tracking into a place you arrange around your own life.&lt;/p&gt;
+
+&lt;h2&gt;Your activities, in your order&lt;/h2&gt;
+&lt;p&gt;Click the name of an activity to edit it: its name, its unit, the way you record it. You choose whether the change applies to this month only, from this month on or to every month.&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Tabs of your own.&lt;/strong&gt; Press &quot;+&quot; to make tabs such as Health, Sport or Home, then drag your activities into them.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Room for as many as you like.&lt;/strong&gt; The table scrolls sideways, while the days and the names of the activities always stay in view.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Time in minutes.&lt;/strong&gt; For reading or walking, just type &lt;code&gt;44&lt;/code&gt;, and Lanruj adds up the hours.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;When you are not sure, type x&lt;/h2&gt;
+&lt;p&gt;Lost count of the glasses of water? Type &lt;code&gt;x&lt;/code&gt; instead of an amount and decide what it means: &quot;unknown amount&quot;, &quot;too much&quot; or anything else. Days with an x are counted separately, so the total and the average stay right.&lt;/p&gt;
+
+&lt;h2&gt;How much you really slept&lt;/h2&gt;
+&lt;figure class=&quot;shot&quot;&gt;&lt;img src=&quot;https://lanruj.thinkopen.ro/assets/img/en/somn-1280.webp&quot; srcset=&quot;../assets/img/en/somn-640.webp 640w, ../assets/img/en/somn-960.webp 960w, ../assets/img/en/somn-1280.webp 1280w&quot; sizes=&quot;(max-width: 880px) calc(100vw - 40px), 720px&quot; width=&quot;1280&quot; height=&quot;800&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; alt=&quot;Sleep in Lanruj 0.6.0: the total of each day, the chart of the month and the total hours slept&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;Next to the chart of the month, you now see the total hours you slept, at night and during the day, as well as the total of each day. The printed sheet shows them too.&lt;/p&gt;
+
+&lt;h2&gt;The AppImage knows about new versions&lt;/h2&gt;
+&lt;p&gt;If you allow it, Lanruj checks once a day whether a new version is out. When there is one, it tells you and, only when you ask, downloads it, checks it and puts it in place of the old one. Until you say &quot;yes&quot;, it does not connect to anything. The Flatpak version is updated together with your other apps and does not need this check.&lt;/p&gt;
+
+&lt;h2&gt;Install Lanruj 0.6.0&lt;/h2&gt;
+&lt;div class=&quot;optiuni&quot;&gt;
+  &lt;div class=&quot;optiune recomandat&quot;&gt;
+    &lt;p class=&quot;eyebrow&quot;&gt;Recommended&lt;/p&gt;
+    &lt;h3&gt;Flatpak&lt;/h3&gt;
+    &lt;p&gt;Installs from the signed ThinkOpen repository. New versions arrive by themselves, together with the updates for your other apps.&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button primary&quot; href=&quot;https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref&quot;&gt;Install with Flatpak&lt;/a&gt;&lt;/p&gt;
+    &lt;p class=&quot;mic&quot;&gt;Prefer the terminal? The commands are in the &lt;a href=&quot;https://lanruj.thinkopen.ro/news/flatpak-repository.html&quot;&gt;article about the repository&lt;/a&gt;.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;optiune&quot;&gt;
+    &lt;p class=&quot;eyebrow&quot;&gt;A single file&lt;/p&gt;
+    &lt;h3&gt;AppImage&lt;/h3&gt;
+    &lt;p&gt;Download it, make it executable and open it. It adds itself to the applications menu.&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.0/Lanruj-0.6.0-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p class=&quot;mic&quot;&gt;Runs on Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch and newer distributions.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h2&gt;Already using Lanruj?&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Flatpak installed from the repository:&lt;/strong&gt; nothing to do. The new version shows up in your Update Manager, in GNOME Software or with &lt;code&gt;flatpak update&lt;/code&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Flatpak installed from the &lt;code&gt;lanruj.flatpak&lt;/code&gt; file, before the repository:&lt;/strong&gt; move it to the repository once. The steps are in the &lt;a href=&quot;https://lanruj.thinkopen.ro/news/flatpak-repository.html&quot;&gt;article about the repository&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; download 0.6.0, start it once and delete the old file. From the next version on, Lanruj can do this for you.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Everything you have recorded so far stays as it is. The full list of changes is in the &lt;a href=&quot;https://github.com/ThinkRoot99/Lanruj/blob/main/CHANGELOG.md&quot;&gt;CHANGELOG&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Lanruj 0.5.0: closer to paper</title>
     <link href="https://lanruj.thinkopen.ro/news/lanruj-0-5-0.html"/>
@@ -44,7 +96,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;A single file&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Download it, make it executable and open it. It adds itself to the applications menu.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.5.0/Lanruj-0.5.0-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.0/Lanruj-0.6.0-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Runs on Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch and newer distributions.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;

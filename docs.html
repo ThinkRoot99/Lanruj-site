@@ -68,8 +68,8 @@
   <h3>AppImage</h3>
   <p>The AppImage is a single file that carries everything it needs; nothing else has to be installed.</p>
   <ol>
-    <li><a href="https://github.com/ThinkRoot99/Lanruj/releases/download/v0.5.0/Lanruj-0.5.0-x86_64.AppImage">Download the AppImage</a> and put it where you want to keep it, for example in a folder called <code>Applications</code> in your home folder.</li>
-    <li>Make it executable: right-click it, open Properties, then Permissions, and allow running it as a program. In a terminal, the same is <code>chmod +x Lanruj-0.5.0-x86_64.AppImage</code>.</li>
+    <li><a href="https://github.com/ThinkRoot99/Lanruj/releases/download/v0.6.0/Lanruj-0.6.0-x86_64.AppImage">Download the AppImage</a> and put it where you want to keep it, for example in a folder called <code>Applications</code> in your home folder.</li>
+    <li>Make it executable: right-click it, open Properties, then Permissions, and allow running it as a program. In a terminal, the same is <code>chmod +x Lanruj-0.6.0-x86_64.AppImage</code>.</li>
     <li>Double-click it.</li>
   </ol>
   <p>At every start, Lanruj adds itself to the applications menu, so after the first start you can open it from there. If you move the file, the menu entry follows it at the next start.</p>
@@ -81,7 +81,7 @@
   </ul>
   <p>Where GNOME Software or Discover is installed, you can also open the <a href="https://flatpak.thinkopen.ro/io.github.ThinkRoot99.Lanruj.flatpakref">install file</a> and press "Install". The repository is added by itself, as "thinkopen". If Lanruj does not appear in the applications menu after your first Flatpak installation for yourself, log out and back in; on Cinnamon (Linux Mint), pressing Ctrl+Alt+Esc is enough.</p>
   <h2 id="update">Updating</h2>
-  <p><strong>AppImage:</strong> download the new version, start it once, then delete the old file. <strong>Flatpak:</strong> new versions arrive by themselves from the repository: in GNOME Software, Discover, the Linux Mint Update Manager or with <code>flatpak update</code>. Your journal and your settings stay as they are.</p>
+  <p><strong>AppImage:</strong> at the first start, Lanruj asks whether it may check once a day for new versions. If you say yes, it tells you when one is out and, when you ask it to, downloads it, checks it and replaces the file. You can also download it yourself, start it once and delete the old file; up to and including 0.5.0, that is the only way. <strong>Flatpak:</strong> new versions arrive by themselves from the repository: in GNOME Software, Discover, the Linux Mint Update Manager or with <code>flatpak update</code>. Your journal and your settings stay as they are.</p>
   <p>If you installed Lanruj from the <code>lanruj.flatpak</code> file, up to version 0.5.0, that installation never hears about new versions. Uninstall it once, <em>without</em> <code>--delete-data</code> (<code>flatpak uninstall io.github.ThinkRoot99.Lanruj</code>), and install it from the repository as above. Your journal stays where it is.</p>
   <h2 id="uninstall">Uninstalling</h2>
   <p>Uninstalling removes the app, not your journal. If you turned them on, first turn off <em>Start with the computer</em> and <em>Remember the password on this computer</em> in Preferences, so nothing is left in your startup programs or in your keyring.</p>
@@ -103,7 +103,7 @@
   <h3>Journal</h3>
   <p>The journal is for writing at length, one page per day. You can use headings, lists, quotes, colours and different fonts, and link a piece of text to a day, a task or Tracking. Ctrl+Shift+O starts a new entry with the current time.</p>
   <h3>Tracking</h3>
-  <p>Tracking follows your habits and activities, your sleep and your work days, month by month, with charts and sheets you can print.</p>
+  <p>Tracking follows your habits and activities, your sleep and your work days, month by month, with charts, totals and sheets you can print. An activity can be ticked, counted or timed; when you do not know the amount, type <code>x</code>. Click an activity's name to edit, move or remove it, and press "+" to make tabs that group them.</p>
   <h3>Index, search and notes</h3>
   <p>The Index keeps the days and pages you want to find again; Ctrl+I adds the day you are looking at. Ctrl+F searches everywhere. Ctrl+N opens a note: a small slip for a quick idea, which stays on every page until you delete it.</p>
   <h3>Backups, lock and encryption</h3>

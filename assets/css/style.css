@@ -168,8 +168,8 @@ footer { padding: 44px 0 56px; border-top: 1px solid var(--line); color: var(--m
 footer nav { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-bottom: 22px; }
 footer nav a { color: var(--text); text-decoration: none; padding: 6px 0; }
 footer nav a:hover { text-decoration: underline; }
-footer .sign { font: 600 1.45rem/1.2 var(--hand); color: var(--ink); margin: 0 0 14px; }
-footer .legal { font-size: 0.88rem; margin: 0; }
+footer .legal { font-size: 0.88rem; margin: 4px 0; }
+footer .legal a { color: inherit; }
 .copyleft { display: inline-block; transform: scaleX(-1); } /* un „©” oglindit, merge cu orice font */
 
 /* ---- Paginile Documentație, Despre, Contact, Confidențialitate ---- */

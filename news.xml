@@ -5,8 +5,27 @@
   <link href="https://lanruj.thinkopen.ro/news.html"/>
   <link rel="self" href="https://lanruj.thinkopen.ro/news.xml"/>
   <id>https://lanruj.thinkopen.ro/news.html</id>
-  <updated>2026-12-05T12:00:00Z</updated>
+  <updated>2026-12-10T12:00:00Z</updated>
   <author><name>Lanruj</name></author>
+  <entry>
+    <title>Lanruj 0.7.1: two fixes</title>
+    <link href="https://lanruj.thinkopen.ro/news/lanruj-0-7-1.html"/>
+    <id>https://lanruj.thinkopen.ro/news/lanruj-0-7-1.html</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <summary>A task scheduled on the wrong day can be brought to an earlier day, and Enter in Sleep no longer jumps to the 1st of the month.</summary>
+    <content type="html">&lt;p&gt;Version 0.7.1 fixes two things that got in the way:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;A task scheduled on the wrong day can be moved to an earlier day.&lt;/strong&gt; Until now, Move → On a specific day refused any day before the task&#x27;s page. Now the task moves there whole, with its notes, and leaves nothing behind on the later page. The ↻ count stays the same.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Enter in Tracking → Sleep stays where you are.&lt;/strong&gt; After the night hours, Enter takes you to the same day&#x27;s daytime box; after the daytime hours, it keeps you there. Before, it jumped to the first box of the month.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Also, the contact address is now &lt;a href=&quot;mailto:contact@thinkopen.ro&quot;&gt;contact@thinkopen.ro&lt;/a&gt;, the same for all ThinkOpen projects.&lt;/p&gt;
+
+&lt;h2&gt;How to get the new version&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Flatpak:&lt;/strong&gt; it arrives together with the updates for your other apps.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; if you allowed it to look for new versions, Lanruj tells you and updates itself when you ask it to. Otherwise, download the AppImage from the &lt;a href=&quot;https://lanruj.thinkopen.ro/index.html#download&quot;&gt;home page&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Lanruj 0.7.0: a quieter page</title>
     <link href="https://lanruj.thinkopen.ro/news/lanruj-0-7-0.html"/>
@@ -108,7 +127,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;A single file&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Download it, make it executable and open it. It adds itself to the applications menu.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.7.0/Lanruj-0.7.0-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.7.1/Lanruj-0.7.1-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Runs on Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch and newer distributions.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;
@@ -158,7 +177,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;A single file&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Download it, make it executable and open it. It adds itself to the applications menu.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.7.0/Lanruj-0.7.0-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.7.1/Lanruj-0.7.1-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Runs on Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch and newer distributions.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;

@@ -5,8 +5,27 @@
   <link href="https://lanruj.thinkopen.ro/lang/ro/stiri.html"/>
   <link rel="self" href="https://lanruj.thinkopen.ro/lang/ro/stiri.xml"/>
   <id>https://lanruj.thinkopen.ro/lang/ro/stiri.html</id>
-  <updated>2026-12-05T12:00:00Z</updated>
+  <updated>2026-12-10T12:00:00Z</updated>
   <author><name>Lanruj</name></author>
+  <entry>
+    <title>Lanruj 0.7.1: două reparații</title>
+    <link href="https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-7-1.html"/>
+    <id>https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-7-1.html</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <summary>O sarcină programată pe o zi greșită se poate aduce pe o zi mai devreme, iar Enter la Somn nu mai sare pe 1 al lunii.</summary>
+    <content type="html">&lt;p&gt;Versiunea 0.7.1 repară două lucruri care încurcau:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;O sarcină programată pe o zi greșită se poate muta pe o zi mai devreme.&lt;/strong&gt; Până acum, Mută → Pe o zi anume refuza orice zi dinaintea paginii sarcinii. Acum sarcina se mută acolo întreagă, cu notițele ei, și nu lasă nimic în urmă pe ziua de mai târziu. Numărul ↻ rămâne același.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Enter la Monitorizare → Somn te lasă unde ești.&lt;/strong&gt; După orele de noapte, Enter te duce la căsuța de zi a aceleiași zile; după orele de zi, rămâi acolo. Înainte, sărea la prima căsuță a lunii.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;În plus, adresa de contact e acum &lt;a href=&quot;mailto:contact@thinkopen.ro&quot;&gt;contact@thinkopen.ro&lt;/a&gt;, aceeași pentru toate proiectele ThinkOpen.&lt;/p&gt;
+
+&lt;h2&gt;Cum treci la versiunea nouă&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Flatpak:&lt;/strong&gt; vine odată cu actualizările celorlalte aplicații.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; dacă i-ai dat voie să caute versiuni noi, Lanruj te anunță și se actualizează la cererea ta. Altfel, descarci AppImage-ul de pe &lt;a href=&quot;https://lanruj.thinkopen.ro/lang/ro/index.html#descarca&quot;&gt;prima pagină&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Lanruj 0.7.0: mai multă liniște pe pagină</title>
     <link href="https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-7-0.html"/>
@@ -108,7 +127,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;Un singur fișier&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Îl descarci, îi dai drept de rulare și îl deschizi. Se adaugă singur în meniul de aplicații.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.7.0/Lanruj-0.7.0-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.7.1/Lanruj-0.7.1-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Merge pe Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch și pe distribuțiile mai noi.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;
@@ -158,7 +177,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;Un singur fișier&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Îl descarci, îi dai drept de rulare și îl deschizi. Se adaugă singur în meniul de aplicații.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.7.0/Lanruj-0.7.0-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.7.1/Lanruj-0.7.1-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Merge pe Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch și pe distribuțiile mai noi.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;

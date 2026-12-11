@@ -5,8 +5,33 @@
   <link href="https://lanruj.thinkopen.ro/lang/ro/stiri.html"/>
   <link rel="self" href="https://lanruj.thinkopen.ro/lang/ro/stiri.xml"/>
   <id>https://lanruj.thinkopen.ro/lang/ro/stiri.html</id>
-  <updated>2026-12-10T12:00:00Z</updated>
+  <updated>2026-12-11T12:00:00Z</updated>
   <author><name>Lanruj</name></author>
+  <entry>
+    <title>Lanruj 0.8.0: etichete și în jurnal</title>
+    <link href="https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-8-0.html"/>
+    <id>https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-8-0.html</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <summary>Paginile de jurnal primesc etichete, ca zilele, iar textele aplicației stau acum în fișiere de limbă, gata de corecturi și traduceri.</summary>
+    <content type="html">&lt;p&gt;Versiunea 0.8.0 aduce etichetele și în jurnal și mută toate textele aplicației în fișiere de limbă.&lt;/p&gt;
+
+&lt;h2&gt;Etichete în jurnal&lt;/h2&gt;
+&lt;p&gt;Sub foaia jurnalului e acum un &lt;strong&gt;+ etichetă&lt;/strong&gt;, ca sub pagina zilei. Scrii una sau mai multe, despărțite prin virgulă, iar ele apar ca bulinuțe; un clic pe una o scoate. În fișierul jurnalului sunt un rând &lt;code&gt;Etichete: carte, film&lt;/code&gt; la sfârșit, ușor de citit și în orice alt program.&lt;/p&gt;
+&lt;p&gt;În Index, etichetele jurnalului stau în aceeași listă cu cele ale zilelor. Cele din jurnal au în față iconița jurnalului, iar un clic deschide jurnalul zilei respective. Căutarea (Ctrl+F) le găsește și pe ele.&lt;/p&gt;
+
+&lt;h2&gt;Etichetele pe care le folosești deja&lt;/h2&gt;
+&lt;p&gt;Când adaugi o etichetă, sub câmp apar cele folosite deja, cele mai folosite primele. Un clic o adaugă, fără să o mai scrii. Asta merge și la pagina zilei, și în jurnal.&lt;/p&gt;
+
+&lt;h2&gt;Textele în fișiere de limbă&lt;/h2&gt;
+&lt;p&gt;Toate textele aplicației, cu tot cu ghidul (F1), stau acum în două fișiere, unul pentru română și unul pentru engleză, în formatul Fluent. O greșeală de scriere se poate repara fără să atingi programul, iar o limbă nouă se adaugă mult mai ușor. Cum se face e scris în &lt;a href=&quot;https://github.com/ThinkRoot99/Lanruj/blob/main/i18n/README.md&quot;&gt;i18n/README.md&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Textele sunt aceleași ca înainte, cu o excepție: pluralul e corect în mai multe locuri, de exemplu „102 zile” în loc de „102 de zile”.&lt;/p&gt;
+
+&lt;h2&gt;Cum treci la versiunea nouă&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Flatpak:&lt;/strong&gt; vine odată cu actualizările celorlalte aplicații.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; dacă i-ai dat voie să caute versiuni noi, Lanruj te anunță și se actualizează la cererea ta. Altfel, descarci AppImage-ul de pe &lt;a href=&quot;https://lanruj.thinkopen.ro/lang/ro/index.html#descarca&quot;&gt;prima pagină&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Lanruj 0.7.1: două reparații</title>
     <link href="https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-7-1.html"/>
@@ -127,7 +152,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;Un singur fișier&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Îl descarci, îi dai drept de rulare și îl deschizi. Se adaugă singur în meniul de aplicații.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.7.1/Lanruj-0.7.1-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.8.0/Lanruj-0.8.0-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Merge pe Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch și pe distribuțiile mai noi.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;
@@ -177,7 +202,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;Un singur fișier&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Îl descarci, îi dai drept de rulare și îl deschizi. Se adaugă singur în meniul de aplicații.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.7.1/Lanruj-0.7.1-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.8.0/Lanruj-0.8.0-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Merge pe Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch și pe distribuțiile mai noi.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;

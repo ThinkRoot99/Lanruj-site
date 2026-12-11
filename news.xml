@@ -5,8 +5,33 @@
   <link href="https://lanruj.thinkopen.ro/news.html"/>
   <link rel="self" href="https://lanruj.thinkopen.ro/news.xml"/>
   <id>https://lanruj.thinkopen.ro/news.html</id>
-  <updated>2026-12-10T12:00:00Z</updated>
+  <updated>2026-12-11T12:00:00Z</updated>
   <author><name>Lanruj</name></author>
+  <entry>
+    <title>Lanruj 0.8.0: tags in the journal too</title>
+    <link href="https://lanruj.thinkopen.ro/news/lanruj-0-8-0.html"/>
+    <id>https://lanruj.thinkopen.ro/news/lanruj-0-8-0.html</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <summary>Journal pages get tags, just like days, and the texts of the app now live in language files, ready for corrections and translations.</summary>
+    <content type="html">&lt;p&gt;Version 0.8.0 brings tags to the journal and moves all the texts of the app into language files.&lt;/p&gt;
+
+&lt;h2&gt;Tags in the journal&lt;/h2&gt;
+&lt;p&gt;Under the journal sheet there is now a &lt;strong&gt;+ tag&lt;/strong&gt; button, like under the day page. Type one or more, separated by commas, and they appear as small chips; click one to remove it. In the journal file they are a &lt;code&gt;Tags: book, film&lt;/code&gt; line at the end, easy to read in any other program.&lt;/p&gt;
+&lt;p&gt;In the Index, journal tags sit in the same list as the day tags. The journal ones have the journal icon in front, and a click opens the journal of that day. Search (Ctrl+F) finds them too.&lt;/p&gt;
+
+&lt;h2&gt;The tags you already use&lt;/h2&gt;
+&lt;p&gt;When you add a tag, the ones you already use appear under the field, most used first. One click adds a tag without typing it. This works on the day page and in the journal.&lt;/p&gt;
+
+&lt;h2&gt;Texts in language files&lt;/h2&gt;
+&lt;p&gt;All the texts of the app, including the guide (F1), now live in two files, one for English and one for Romanian, in the Fluent format. A typo can be fixed without touching the program, and a new language is much easier to add. How to do it is explained in &lt;a href=&quot;https://github.com/ThinkRoot99/Lanruj/blob/main/i18n/README.md&quot;&gt;i18n/README.md&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The texts are the same as before, with one exception: plurals are right in more places, for example &quot;1 file&quot; instead of &quot;1 file(s)&quot;.&lt;/p&gt;
+
+&lt;h2&gt;How to get the new version&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Flatpak:&lt;/strong&gt; it arrives together with the updates for your other apps.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; if you allowed it to look for new versions, Lanruj tells you and updates itself when you ask it to. Otherwise, download the AppImage from the &lt;a href=&quot;https://lanruj.thinkopen.ro/index.html#download&quot;&gt;home page&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Lanruj 0.7.1: two fixes</title>
     <link href="https://lanruj.thinkopen.ro/news/lanruj-0-7-1.html"/>
@@ -127,7 +152,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;A single file&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Download it, make it executable and open it. It adds itself to the applications menu.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.7.1/Lanruj-0.7.1-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.8.0/Lanruj-0.8.0-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Runs on Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch and newer distributions.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;
@@ -177,7 +202,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;A single file&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Download it, make it executable and open it. It adds itself to the applications menu.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.7.1/Lanruj-0.7.1-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.8.0/Lanruj-0.8.0-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Runs on Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch and newer distributions.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;

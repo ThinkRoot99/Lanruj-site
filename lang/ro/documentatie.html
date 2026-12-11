@@ -57,8 +57,8 @@
   <h3>AppImage</h3>
   <p>AppImage-&#8288;ul e un singur fișier care are în el tot ce-i trebuie; nu mai trebuie instalat nimic altceva.</p>
   <ol>
-    <li><a href="https://github.com/ThinkRoot99/Lanruj/releases/download/v0.8.0/Lanruj-0.8.0-x86_64.AppImage">Descarcă AppImage-&#8288;ul</a> și pune-l unde vrei să-l păstrezi, de exemplu într-un dosar numit <code>Aplicații</code> din dosarul tău personal.</li>
-    <li>Dă-i drept de rulare: clic dreapta pe el, Proprietăți, apoi Permisiuni, și bifează că poate fi rulat ca program. Din terminal, același lucru se face cu <code>chmod +x Lanruj-0.8.0-x86_64.AppImage</code>.</li>
+    <li><a href="https://github.com/ThinkRoot99/Lanruj/releases/download/v0.9.0/Lanruj-0.9.0-x86_64.AppImage">Descarcă AppImage-&#8288;ul</a> și pune-l unde vrei să-l păstrezi, de exemplu într-un dosar numit <code>Aplicații</code> din dosarul tău personal.</li>
+    <li>Dă-i drept de rulare: clic dreapta pe el, Proprietăți, apoi Permisiuni, și bifează că poate fi rulat ca program. Din terminal, același lucru se face cu <code>chmod +x Lanruj-0.9.0-x86_64.AppImage</code>.</li>
     <li>Deschide-l cu dublu clic.</li>
   </ol>
   <p>La fiecare pornire, Lanruj se adaugă singur în meniul de aplicații, așa că după prima pornire îl poți deschide de acolo. Dacă muți fișierul, lansatorul din meniu îl urmează la pornirea următoare.</p>
@@ -73,7 +73,7 @@
   <p><strong>AppImage:</strong> la prima pornire, Lanruj te întreabă dacă vrei să verifice o dată pe zi versiunile noi. Dacă accepți, te anunță când apare una și, la cererea ta, o descarcă, o verifică și înlocuiește fișierul. Poți și să o descarci tu, să o pornești o dată și să ștergi fișierul vechi; până la 0.5.0 inclusiv, acesta este singurul mod. <strong>Flatpak:</strong> versiunile noi vin singure, din depozit: în GNOME Software, Discover, Managerul de actualizări din Linux Mint sau cu <code>flatpak update</code>. Jurnalul și setările rămân neatinse.</p>
   <p>Dacă ai instalat Lanruj din fișierul <code>lanruj.flatpak</code>, până la versiunea 0.5.0, instalarea aceea nu află de versiunile noi. Dezinstalează-l o dată, <em>fără</em> <code>--delete-data</code> (<code>flatpak uninstall io.github.ThinkRoot99.Lanruj</code>), și instalează-l din depozit, ca mai sus. Jurnalul rămâne la locul lui.</p>
   <h2 id="dezinstalare">Dezinstalarea</h2>
-  <p>Dezinstalarea scoate aplicația, nu și jurnalul. Dacă le-ai pornit, oprește întâi din Setări <em>Pornește odată cu calculatorul</em> și <em>Ține minte parola pe acest calculator</em>, ca să nu rămână nimic în programele de pornire sau în portofelul de chei.</p>
+  <p>Dezinstalarea scoate aplicația, nu și jurnalul. Dacă le-ai pornit, oprește întâi din Setări <em>Pornește odată cu calculatorul</em> și <em>Deschide fără parolă pe acest calculator</em>, ca să nu rămână nimic în programele de pornire sau în portofelul de chei.</p>
   <p><strong>AppImage:</strong> ștergi fișierul, apoi lansatorul din meniu și iconițele:</p>
   <ul>
     <li><code>rm ~/.local/share/applications/io.github.ThinkRoot99.Lanruj.desktop</code></li>
@@ -95,8 +95,8 @@
   <p>Monitorizarea urmărește obiceiurile și activitățile tale, somnul și zilele de serviciu, lună de lună, cu grafice, totaluri și foi de tipărit. O activitate se bifează, se numără sau se măsoară în timp; când nu știi cantitatea, scrii <code>x</code>. Clic pe numele unei activități ca s-o editezi, s-o muți sau s-o scoți, iar cu „+” faci file în care le grupezi.</p>
   <h3>Indexul, căutarea și biletele</h3>
   <p>Indexul păstrează zilele și paginile pe care vrei să le regăsești; Ctrl+I adaugă ziua pe care o vezi. Etichetele (+ etichetă, sub pagina zilei sau sub foaia jurnalului) adună zilele și paginile de jurnal despre același lucru; Indexul le arată și pe ele. Ctrl+F caută peste tot. Ctrl+N deschide un bilet: o hârtiuță pentru o idee rapidă, care rămâne în bara laterală până o ștergi.</p>
-  <h3>Copiile de siguranță, blocarea și criptarea</h3>
-  <p>Lanruj face singur copii de siguranță ale jurnalului. Din Setări, la Siguranță, poți bloca aplicația cu o parolă sau un PIN, o poți bloca odată cu ecranul și poți cripta tot jurnalul.</p>
+  <h3>Copiile de siguranță și protecția</h3>
+  <p>Lanruj face singur copii de siguranță ale jurnalului. Din Setări, la Siguranță, poți proteja jurnalul cu o parolă: e criptat tot și se blochează odată cu ecranul. Dacă vrei, după blocarea ecranului îl deschizi cu un PIN de 4 cifre, iar pe calculatorul tău îl poți deschide și fără parolă.</p>
   <h3>Scurtăturile de taste</h3>
   <p>Aproape totul se poate face de la tastatură. Ctrl+? arată în aplicație toate scurtăturile, iar <a href="scurtaturi-de-taste.html">pagina cu scurtăturile de taste</a> le explică pe fiecare.</p>
 </div></section>

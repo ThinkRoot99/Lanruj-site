@@ -8,6 +8,36 @@
   <updated>2026-12-11T12:00:00Z</updated>
   <author><name>Lanruj</name></author>
   <entry>
+    <title>Lanruj 0.9.0: o protecție mai simplă</title>
+    <link href="https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-9-0.html"/>
+    <id>https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-9-0.html</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <summary>Un singur comutator în Setări: jurnalul protejat e criptat, se blochează odată cu ecranul și se poate redeschide cu un PIN.</summary>
+    <content type="html">&lt;p&gt;Versiunea 0.9.0 face protecția jurnalului mai simplă: un singur comutator în loc de mai multe setări, care se puteau încurca între ele.&lt;/p&gt;
+
+&lt;h2&gt;Un comutator&lt;/h2&gt;
+&lt;p&gt;În &lt;strong&gt;Setări → Siguranță&lt;/strong&gt; e acum un singur comutator, &lt;strong&gt;Protejează jurnalul cu parolă&lt;/strong&gt;. Când îl pornești, Lanruj criptează tot jurnalul, cu o parolă și o cheie de recuperare, ca până acum. Un jurnal protejat se poate citi doar cu Lanruj și cu parola, iar aplicația se blochează odată cu ecranul.&lt;/p&gt;
+&lt;p&gt;Sub comutator sunt trei lucruri pe care le alegi doar dacă vrei:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Deschide fără parolă pe acest calculator&lt;/strong&gt;: parola stă în portofelul de chei, iar Lanruj nu o mai cere la pornire.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;PIN după blocarea ecranului&lt;/strong&gt;: 4 cifre în loc de parola lungă, când te întorci la calculator. La pornire se cere tot parola.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Schimbă parola&lt;/strong&gt;: cheia de recuperare rămâne aceeași.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;Dacă foloseai blocarea fără criptare&lt;/h2&gt;
+&lt;p&gt;Până acum puteai pune o parolă sau un PIN de deschidere fără să criptezi jurnalul. Ele doar ascundeau fereastra: fișierele se puteau citi cu orice alt program. Blocarea aceasta nu mai există.&lt;/p&gt;
+&lt;p&gt;Dacă o foloseai, Lanruj te întreabă o singură dată, la prima pornire după actualizare, ce vrei: &lt;strong&gt;Criptează jurnalul&lt;/strong&gt; sau &lt;strong&gt;Renunță la parolă&lt;/strong&gt;. Dacă închizi întrebarea fără să alegi, o vezi din nou data viitoare. Dacă jurnalul era deja criptat, nu te întreabă nimic: parola de deschidere separată dispare, iar la pornire se cere parola jurnalului.&lt;/p&gt;
+
+&lt;h2&gt;Și în rest&lt;/h2&gt;
+&lt;p&gt;Ghidul din aplicație (F1) are acum un singur capitol, Protecția, în loc de Criptarea și Blocarea. Codul aplicației e mai ordonat, fără schimbări pe care să le vezi. A dispărut și mutarea datelor din Inkday, numele pe care Lanruj l-a avut înainte de prima versiune publică.&lt;/p&gt;
+
+&lt;h2&gt;Cum treci la versiunea nouă&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Flatpak:&lt;/strong&gt; vine odată cu actualizările celorlalte aplicații.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; dacă i-ai dat voie să caute versiuni noi, Lanruj te anunță și se actualizează la cererea ta. Altfel, descarci AppImage-ul de pe &lt;a href=&quot;https://lanruj.thinkopen.ro/lang/ro/index.html#descarca&quot;&gt;prima pagină&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
     <title>Lanruj 0.8.0: etichete și în jurnal</title>
     <link href="https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-8-0.html"/>
     <id>https://lanruj.thinkopen.ro/lang/ro/stiri/lanruj-0-8-0.html</id>
@@ -152,7 +182,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;Un singur fișier&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Îl descarci, îi dai drept de rulare și îl deschizi. Se adaugă singur în meniul de aplicații.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.8.0/Lanruj-0.8.0-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.9.0/Lanruj-0.9.0-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Merge pe Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch și pe distribuțiile mai noi.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;
@@ -202,7 +232,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;Un singur fișier&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Îl descarci, îi dai drept de rulare și îl deschizi. Se adaugă singur în meniul de aplicații.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.8.0/Lanruj-0.8.0-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.9.0/Lanruj-0.9.0-x86_64.AppImage&quot;&gt;Descarcă AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Merge pe Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch și pe distribuțiile mai noi.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;

@@ -57,8 +57,8 @@
   <h3>AppImage</h3>
   <p>The AppImage is a single file that carries everything it needs; nothing else has to be installed.</p>
   <ol>
-    <li><a href="https://github.com/ThinkRoot99/Lanruj/releases/download/v0.8.0/Lanruj-0.8.0-x86_64.AppImage">Download the AppImage</a> and put it where you want to keep it, for example in a folder called <code>Applications</code> in your home folder.</li>
-    <li>Make it executable: right-click it, open Properties, then Permissions, and allow running it as a program. In a terminal, the same is <code>chmod +x Lanruj-0.8.0-x86_64.AppImage</code>.</li>
+    <li><a href="https://github.com/ThinkRoot99/Lanruj/releases/download/v0.9.0/Lanruj-0.9.0-x86_64.AppImage">Download the AppImage</a> and put it where you want to keep it, for example in a folder called <code>Applications</code> in your home folder.</li>
+    <li>Make it executable: right-click it, open Properties, then Permissions, and allow running it as a program. In a terminal, the same is <code>chmod +x Lanruj-0.9.0-x86_64.AppImage</code>.</li>
     <li>Double-click it.</li>
   </ol>
   <p>At every start, Lanruj adds itself to the applications menu, so after the first start you can open it from there. If you move the file, the menu entry follows it at the next start.</p>
@@ -73,7 +73,7 @@
   <p><strong>AppImage:</strong> at the first start, Lanruj asks whether it may check once a day for new versions. If you say yes, it tells you when one is out and, when you ask it to, downloads it, checks it and replaces the file. You can also download it yourself, start it once and delete the old file; up to and including 0.5.0, that is the only way. <strong>Flatpak:</strong> new versions arrive by themselves from the repository: in GNOME Software, Discover, the Linux Mint Update Manager or with <code>flatpak update</code>. Your journal and your settings stay as they are.</p>
   <p>If you installed Lanruj from the <code>lanruj.flatpak</code> file, up to version 0.5.0, that installation never hears about new versions. Uninstall it once, <em>without</em> <code>--delete-data</code> (<code>flatpak uninstall io.github.ThinkRoot99.Lanruj</code>), and install it from the repository as above. Your journal stays where it is.</p>
   <h2 id="uninstall">Uninstalling</h2>
-  <p>Uninstalling removes the app, not your journal. If you turned them on, first turn off <em>Start with the computer</em> and <em>Remember the password on this computer</em> in Preferences, so nothing is left in your startup programs or in your keyring.</p>
+  <p>Uninstalling removes the app, not your journal. If you turned them on, first turn off <em>Start with the computer</em> and <em>Open without the password on this computer</em> in Preferences, so nothing is left in your startup programs or in your keyring.</p>
   <p><strong>AppImage:</strong> delete the file, then its menu entry and icons:</p>
   <ul>
     <li><code>rm ~/.local/share/applications/io.github.ThinkRoot99.Lanruj.desktop</code></li>
@@ -95,8 +95,8 @@
   <p>Tracking follows your habits and activities, your sleep and your work days, month by month, with charts, totals and sheets you can print. An activity can be ticked, counted or timed; when you do not know the amount, type <code>x</code>. Click an activity's name to edit, move or remove it, and press "+" to make tabs that group them.</p>
   <h3>Index, search and notes</h3>
   <p>The Index keeps the days and pages you want to find again; Ctrl+I adds the day you are looking at. Tags (+ tag, under the day page or the journal sheet) gather days and journal pages on the same subject; the Index lists them too. Ctrl+F searches everywhere. Ctrl+N opens a note: a small slip for a quick idea, which stays in the sidebar until you delete it.</p>
-  <h3>Backups, lock and encryption</h3>
-  <p>Lanruj makes backups of your journal on its own. In Preferences, under Security, you can lock the app with a password or a PIN, lock it when the screen locks, and encrypt the whole journal.</p>
+  <h3>Backups and protection</h3>
+  <p>Lanruj makes backups of your journal on its own. In Preferences, under Security, you can protect the journal with a password: all of it is encrypted, and it locks when the screen locks. If you like, after the screen locks you open it with a 4-digit PIN, and on your own computer you can open it without the password.</p>
   <h3>Keyboard shortcuts</h3>
   <p>Almost everything can be done from the keyboard. Ctrl+? shows all the shortcuts in the app, and the <a href="keyboard-shortcuts.html">keyboard shortcuts page</a> explains each one.</p>
 </div></section>

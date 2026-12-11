@@ -8,6 +8,36 @@
   <updated>2026-12-11T12:00:00Z</updated>
   <author><name>Lanruj</name></author>
   <entry>
+    <title>Lanruj 0.9.0: simpler protection</title>
+    <link href="https://lanruj.thinkopen.ro/news/lanruj-0-9-0.html"/>
+    <id>https://lanruj.thinkopen.ro/news/lanruj-0-9-0.html</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <summary>One switch in Preferences: a protected journal is encrypted, locks with the screen and can be reopened with a PIN.</summary>
+    <content type="html">&lt;p&gt;Version 0.9.0 makes protecting your journal simpler: one switch instead of several settings that could get in each other&#x27;s way.&lt;/p&gt;
+
+&lt;h2&gt;One switch&lt;/h2&gt;
+&lt;p&gt;In &lt;strong&gt;Preferences → Security&lt;/strong&gt; there is now a single switch, &lt;strong&gt;Protect the journal with a password&lt;/strong&gt;. When you turn it on, Lanruj encrypts the whole journal, with a password and a recovery key, as before. A protected journal can be read only with Lanruj and the password, and the app locks when the screen locks.&lt;/p&gt;
+&lt;p&gt;Under the switch there are three things you choose only if you want them:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Open without the password on this computer&lt;/strong&gt;: the password is kept in your keyring, and Lanruj no longer asks for it at startup.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;PIN after the screen locks&lt;/strong&gt;: 4 digits instead of the long password when you come back to your computer. At startup the password is still asked.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Change password&lt;/strong&gt;: the recovery key stays the same.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;If you used the lock without encryption&lt;/h2&gt;
+&lt;p&gt;Until now you could set an opening password or PIN without encrypting the journal. They only hid the window: the files could be read with any other program. This lock is gone.&lt;/p&gt;
+&lt;p&gt;If you used it, Lanruj asks you once, the first time it starts after the update, what you want: &lt;strong&gt;Encrypt the journal&lt;/strong&gt; or &lt;strong&gt;Drop the password&lt;/strong&gt;. If you close the question without choosing, you will see it again next time. If your journal was already encrypted, it asks nothing: the separate opening password goes away, and at startup Lanruj asks for the journal password.&lt;/p&gt;
+
+&lt;h2&gt;And the rest&lt;/h2&gt;
+&lt;p&gt;The guide in the app (F1) now has one chapter, Protection, instead of Encryption and Lock. The code of the app is better organized, with no changes you would notice. The moving of data from Inkday, the name Lanruj had before its first public version, is gone too.&lt;/p&gt;
+
+&lt;h2&gt;How to get the new version&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Flatpak:&lt;/strong&gt; it arrives together with the updates for your other apps.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;AppImage:&lt;/strong&gt; if you allowed it to look for new versions, Lanruj tells you and updates itself when you ask it to. Otherwise, download the AppImage from the &lt;a href=&quot;https://lanruj.thinkopen.ro/index.html#download&quot;&gt;home page&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
     <title>Lanruj 0.8.0: tags in the journal too</title>
     <link href="https://lanruj.thinkopen.ro/news/lanruj-0-8-0.html"/>
     <id>https://lanruj.thinkopen.ro/news/lanruj-0-8-0.html</id>
@@ -152,7 +182,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;A single file&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Download it, make it executable and open it. It adds itself to the applications menu.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.8.0/Lanruj-0.8.0-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.9.0/Lanruj-0.9.0-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Runs on Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch and newer distributions.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;
@@ -202,7 +232,7 @@
     &lt;p class=&quot;eyebrow&quot;&gt;A single file&lt;/p&gt;
     &lt;h3&gt;AppImage&lt;/h3&gt;
     &lt;p&gt;Download it, make it executable and open it. It adds itself to the applications menu.&lt;/p&gt;
-    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.8.0/Lanruj-0.8.0-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;button&quot; href=&quot;https://github.com/ThinkRoot99/Lanruj/releases/download/v0.9.0/Lanruj-0.9.0-x86_64.AppImage&quot;&gt;Download the AppImage&lt;/a&gt;&lt;/p&gt;
     &lt;p class=&quot;mic&quot;&gt;Runs on Debian 13, Ubuntu 24.04, Linux Mint 22, Fedora, openSUSE, Arch and newer distributions.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;
